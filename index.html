@@ -18,10 +18,13 @@
           },
           colors: {
             brand: {
-              navy: '#0B1120',
-              slate: '#1E293B',
-              red: '#E11D48',
-              redDark: '#BE123C',
+              navy: '#0E2C40',       // 鉄紺 Tetsukon (PMS 2965C)
+              shikkoku: '#101820',   // 漆黒 Shikkoku (PMS Black 6C)
+              geppaku: '#E9E7EC',    // 月白 Geppaku (PMS 663C)
+              geppakuSoft: '#F6F5F8',
+              red: '#AF272F',        // 茜色 Akane-iro (PMS 1805C)
+              redDark: '#8F1E25',
+              ai: '#114B73',         // 藍色 Ai-iro (PMS 7693C)
               emerald: '#10B981',
             }
           }
@@ -44,15 +47,23 @@
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
     }
+    /* Wagara Kikko (motif heksagonal tempurung kura-kura Jepang) untuk section gelap */
+    .pattern-seigaiha {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='34.64' viewBox='0 0 60 34.64'%3E%3Cpath d='M15 0h20l10 17.32-10 17.32H15L5 17.32zM45 17.32h15M0 17.32h5' fill='none' stroke='%23E9E7EC' stroke-opacity='0.085' stroke-width='1'/%3E%3C/svg%3E");
+    }
+    /* Wagara Shippou (motif tujuh permata / lingkaran saling bertaut khas Jepang) untuk card & section terang */
+    .pattern-asanoha {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%230E2C40' stroke-opacity='0.06' stroke-width='1'%3E%3Ccircle cx='20' cy='20' r='20'/%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Ccircle cx='40' cy='0' r='20'/%3E%3Ccircle cx='0' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3C/g%3E%3C/svg%3E");
+    }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-red selection:text-white">
+<body class="bg-brand-geppakuSoft text-brand-shikkoku font-sans antialiased selection:bg-brand-red selection:text-white">
 
   <!-- Navbar -->
   <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-lg border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-navy to-slate-700 text-white flex items-center justify-center font-extrabold text-sm tracking-tight shadow-md group-hover:scale-105 transition">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-navy to-brand-ai text-white flex items-center justify-center font-extrabold text-sm tracking-tight shadow-md border border-white/10 group-hover:scale-105 transition">
           TSK
         </div>
         <div>
@@ -64,7 +75,7 @@
       <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
         <a href="#layanan" class="hover:text-slate-950 transition">Layanan</a>
         <a href="#jalur" class="hover:text-slate-950 transition">Jalur Program</a>
-        <a href="#kyujin" class="hover:text-slate-950 transition">Kyujin Aktif</a>
+        <a href="./kyujin.html" class="hover:text-slate-950 transition">Kyujin Aktif</a>
         <a href="#alur" class="hover:text-slate-950 transition">Alur Proses</a>
         <a href="#faq" class="hover:text-slate-950 transition">FAQ</a>
       </nav>
@@ -76,70 +87,44 @@
     </div>
   </header>
 
-  <!-- Hero Section (Modern Split + Floating Showcase) -->
+  <!-- Hero Section (Full-bleed Japanese Background) -->
   <section class="relative overflow-hidden bg-brand-navy text-white">
-    <!-- Subtle Aurora Glows -->
-    <div class="absolute -top-24 -left-24 w-96 h-96 bg-rose-600/20 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+    <img src="./images/hero-japan-bg.jpg" alt="Pemandangan Gunung Fuji dan kota modern di Jepang"
+      class="absolute inset-0 w-full h-full object-cover opacity-40" />
+    <div class="absolute inset-0 bg-gradient-to-b from-brand-shikkoku/85 via-brand-navy/80 to-brand-shikkoku/95 pattern-seigaiha"></div>
 
-    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 lg:py-24 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-      <!-- Left Content -->
-      <div class="lg:col-span-7 text-center lg:text-left">
-        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 text-slate-100 text-xs font-semibold px-3.5 py-1.5 rounded-full mb-6">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span>Organisasi Pendukung Terdaftar (Tōroku Shien Kikan)</span>
-        </div>
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-16 sm:py-24 lg:py-28 text-center">
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] mb-5">
+        Karier Resmi di Jepang, <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-amber-300">Terarah &amp; Terlindungi</span>
+      </h1>
 
-        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.15] mb-5">
-          Karier Resmi di Jepang, <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-amber-300">Terarah &amp; Terlindungi</span>
-        </h1>
+      <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-9">
+        Penyaluran dan pendampingan resmi visa <strong>Tokutei Ginou (SSW)</strong> untuk talenta Indonesia—baik persiapan keberangkatan dari tanah air maupun proses <em>Tenshoku</em> (pindah perusahaan) di Jepang.
+      </p>
 
-        <p class="text-slate-300 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed mb-8">
-          Penyaluran dan pendampingan resmi visa <strong>Tokutei Ginou (SSW)</strong> untuk talenta Indonesia—baik persiapan keberangkatan dari tanah air maupun proses <em>Tenshoku</em> (pindah perusahaan) di Jepang.
-        </p>
-
-        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
-          <a href="#kyujin" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redDark text-white font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-rose-900/40 transition text-sm sm:text-base">
-            <span>Eksplor Kyujin Aktif</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-          </a>
-          <a href="#daftar" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-7 py-3.5 rounded-xl transition text-sm sm:text-base">
-            Konsultasi &amp; Daftar
-          </a>
-        </div>
-
-        <!-- Mini Stats -->
-        <div class="mt-10 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 text-left max-w-lg mx-auto lg:mx-0">
-          <div>
-            <div class="text-lg sm:text-xl font-extrabold text-white">TSK Resmi</div>
-            <div class="text-xs text-slate-400 mt-0.5">No. Reg: [Isi No. Reg]</div>
-          </div>
-          <div>
-            <div class="text-lg sm:text-xl font-extrabold text-emerald-400">Indo &amp; Jepang</div>
-            <div class="text-xs text-slate-400 mt-0.5">Penempatan &amp; Tenshoku</div>
-          </div>
-          <div>
-            <div class="text-lg sm:text-xl font-extrabold text-white">Full Support</div>
-            <div class="text-xs text-slate-400 mt-0.5">Tim B. Indonesia</div>
-          </div>
-        </div>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <a href="./kyujin.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redDark text-white font-bold px-8 py-3.5 rounded-xl shadow-lg shadow-rose-950/50 transition text-sm sm:text-base">
+          <span>Lihat Daftar Kyujin Aktif</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </a>
+        <a href="#daftar" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white font-semibold px-8 py-3.5 rounded-xl transition text-sm sm:text-base">
+          Konsultasi &amp; Daftar
+        </a>
       </div>
 
-      <!-- Right Visual Showcase -->
-      <div class="lg:col-span-5">
-        <div class="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl bg-slate-900">
-          <img src="./images/hero-japan.jpg" alt="Karier profesional di Jepang bersama TSK Job Team"
-            class="w-full h-72 sm:h-96 object-cover" />
-          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
-
-          <!-- Floating Glass Info -->
-          <div class="absolute bottom-4 left-4 right-4 glass-card border border-white/20 rounded-2xl p-4 text-white">
-            <div class="flex items-center justify-between gap-2 mb-1.5">
-              <span class="text-xs font-bold uppercase tracking-wider text-emerald-300">Pendampingan TSK</span>
-              <span class="text-[11px] bg-white/15 px-2.5 py-0.5 rounded-full font-semibold">🇯🇵 Jepang</span>
-            </div>
-            <p class="text-sm font-bold leading-snug">Jemput bandara, urus apartemen, rekening bank &amp; konsultasi kerja.</p>
-          </div>
+      <!-- Mini Stats -->
+      <div class="mt-12 pt-8 border-t border-white/15 grid grid-cols-3 gap-4 max-w-xl mx-auto text-center">
+        <div>
+          <div class="text-base sm:text-xl font-extrabold text-white">TSK Resmi</div>
+          <div class="text-xs text-slate-300 mt-0.5">No. Reg: [Isi No. Reg]</div>
+        </div>
+        <div>
+          <div class="text-base sm:text-xl font-extrabold text-emerald-400">Indo &amp; Jepang</div>
+          <div class="text-xs text-slate-300 mt-0.5">Penempatan &amp; Tenshoku</div>
+        </div>
+        <div>
+          <div class="text-base sm:text-xl font-extrabold text-white">Full Support</div>
+          <div class="text-xs text-slate-300 mt-0.5">Tim B. Indonesia</div>
         </div>
       </div>
     </div>
@@ -189,7 +174,7 @@
   </section>
 
   <!-- Jalur Program -->
-  <section id="jalur" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-slate-200/80 reveal">
+  <section id="jalur" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-brand-geppaku pattern-asanoha reveal">
     <div class="max-w-6xl mx-auto">
       <div class="text-center max-w-2xl mx-auto mb-12">
         <span class="inline-block text-xs font-bold uppercase tracking-widest text-slate-600 bg-slate-100 px-3 py-1 rounded-full">Jalur Penempatan</span>
@@ -198,34 +183,34 @@
 
       <div class="grid md:grid-cols-2 gap-6">
         <!-- Card Indo -->
-        <div class="relative overflow-hidden rounded-3xl p-7 sm:p-9 bg-gradient-to-br from-slate-50 to-white border border-slate-200 shadow-sm hover:shadow-md transition">
-          <div class="inline-flex items-center gap-2 bg-rose-100 text-brand-red text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
+        <div class="relative overflow-hidden rounded-3xl p-7 sm:p-9 bg-gradient-to-br from-brand-navy to-brand-shikkoku text-white shadow-lg hover:shadow-xl transition pattern-seigaiha">
+          <div class="inline-flex items-center gap-2 bg-rose-500/20 text-rose-300 text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
             🇮🇩 Kandidat di Indonesia
           </div>
-          <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-3">Tokutei Ginou (SSW) &amp; Ex-Magang</h3>
-          <p class="text-sm text-slate-600 mb-5">Untuk kandidat yang berada di Indonesia dan sudah memenuhi kualifikasi bahasa serta keterampilan.</p>
-          <ul class="space-y-3 text-sm text-slate-700 mb-7">
+          <h3 class="text-xl sm:text-2xl font-extrabold mb-3">Tokutei Ginou (SSW) &amp; Ex-Magang</h3>
+          <p class="text-sm text-slate-300 mb-5">Untuk kandidat yang berada di Indonesia dan sudah memenuhi kualifikasi bahasa serta keterampilan.</p>
+          <ul class="space-y-3 text-sm text-slate-200 mb-7">
             <li class="flex items-start gap-3">
-              <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
               <span>Memiliki sertifikat bahasa <strong>JFT-Basic A2</strong> atau <strong>JLPT N4</strong> (minimal).</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
               <span>Memiliki <strong>sertifikat keterampilan SSW</strong> sesuai bidang yang dilamar.</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
               <span>Atau <strong>Ex-Magang (Ex-Kenshusei)</strong> dengan surat keterangan tamat magang 3 tahun.</span>
             </li>
           </ul>
-          <a href="#daftar" onclick="presetLocation('Di Indonesia')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-red hover:gap-3 transition-all">
+          <a href="#daftar" onclick="presetLocation('Di Indonesia')" class="inline-flex items-center gap-2 text-sm font-bold text-rose-400 hover:gap-3 transition-all">
             <span>Daftar Jalur Indonesia</span>
             <span>→</span>
           </a>
         </div>
 
         <!-- Card Jepang -->
-        <div class="relative overflow-hidden rounded-3xl p-7 sm:p-9 bg-gradient-to-br from-brand-navy to-slate-800 text-white shadow-lg">
+        <div class="relative overflow-hidden rounded-3xl p-7 sm:p-9 bg-gradient-to-br from-brand-navy to-brand-shikkoku text-white shadow-lg hover:shadow-xl transition pattern-seigaiha">
           <div class="inline-flex items-center gap-2 bg-white/15 text-white text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
             🇯🇵 Sudah di Jepang (Kokunai)
           </div>
@@ -274,10 +259,17 @@
     <div id="kyujinGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <!-- Diisi otomatis dari KYUJIN_LIST -->
     </div>
+
+    <div class="mt-10 text-center">
+      <a href="./kyujin.html" class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 border border-slate-300 text-slate-900 font-bold text-sm px-6 py-3 rounded-xl shadow-sm transition">
+        <span>Lihat Semua Kyujin</span>
+        <span>→</span>
+      </a>
+    </div>
   </section>
 
   <!-- Alur Proses (Connected Stepper) -->
-  <section id="alur" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-slate-200/80 reveal">
+  <section id="alur" class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-brand-geppaku pattern-asanoha reveal">
     <div class="max-w-6xl mx-auto">
       <div class="text-center max-w-2xl mx-auto mb-12">
         <span class="inline-block text-xs font-bold uppercase tracking-widest text-slate-600 bg-slate-100 px-3 py-1 rounded-full">Alur Pendaftaran</span>
@@ -315,8 +307,8 @@
   </section>
 
   <!-- Form Pendaftaran + FAQ Split Section -->
-  <section id="daftar" class="py-16 sm:py-20 px-4 sm:px-6 bg-brand-navy text-white relative overflow-hidden">
-    <div class="absolute top-0 right-0 w-96 h-96 bg-rose-600/15 rounded-full blur-3xl pointer-events-none"></div>
+  <section id="daftar" class="py-16 sm:py-20 px-4 sm:px-6 bg-brand-navy text-white relative overflow-hidden pattern-seigaiha">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-brand-red/15 rounded-full blur-3xl pointer-events-none"></div>
 
     <div class="relative z-10 max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
       <!-- Left: FAQ Accordion & Info -->
@@ -423,7 +415,7 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-slate-950 text-slate-400 py-10 px-4 text-center text-xs sm:text-sm border-t border-slate-800">
+  <footer class="bg-brand-shikkoku text-slate-400 py-10 px-4 text-center text-xs sm:text-sm border-t border-slate-800">
     <div class="max-w-6xl mx-auto">
       <div class="font-extrabold text-white text-lg mb-1">TSK Job Team</div>
       <p>Tōroku Shien Kikan • Penyaluran &amp; Pendampingan Pekerja Tokutei Ginou (SSW) Jepang</p>
@@ -432,29 +424,29 @@
   </footer>
 
   <!-- Modal Detail Kyujin -->
-  <div id="kyujinModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4" onclick="if(event.target===this) closeKyujinModal()">
-    <div class="bg-white w-full max-w-2xl max-h-[90vh] rounded-3xl shadow-2xl overflow-hidden flex flex-col">
+  <div id="kyujinModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-brand-shikkoku/80 backdrop-blur-sm p-4" onclick="if(event.target===this) closeKyujinModal()">
+    <div class="bg-white w-full max-w-2xl max-h-[90vh] rounded-3xl shadow-2xl border border-brand-geppaku overflow-hidden flex flex-col">
       <!-- Banner Gambar Modal -->
-      <div class="relative h-44 sm:h-52 bg-slate-900 shrink-0">
-        <img id="modalGambar" src="" alt="Foto Kyujin" class="w-full h-full object-cover opacity-85" />
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/40 to-transparent"></div>
+      <div class="relative h-44 sm:h-52 bg-brand-navy shrink-0">
+        <img id="modalGambar" src="" alt="Foto Kyujin" class="w-full h-full object-cover opacity-80" />
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-shikkoku/95 via-brand-navy/50 to-transparent pattern-seigaiha"></div>
         <button type="button" onclick="closeKyujinModal()" aria-label="Tutup"
-          class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/40 hover:bg-black/60 text-white flex items-center justify-center text-xl font-bold backdrop-blur transition">&times;</button>
+          class="absolute top-3 right-3 w-9 h-9 rounded-full bg-brand-shikkoku/60 hover:bg-brand-shikkoku text-white flex items-center justify-center text-xl font-bold backdrop-blur border border-white/15 transition">&times;</button>
         <div class="absolute bottom-4 left-6 right-6 text-white">
           <div class="flex flex-wrap items-center gap-2 mb-1.5">
-            <span id="modalKode" class="bg-white/20 backdrop-blur text-xs font-bold px-2.5 py-0.5 rounded-md"></span>
-            <span id="modalStatus" class="bg-emerald-500 text-white text-xs font-bold px-2.5 py-0.5 rounded-md"></span>
+            <span id="modalKode" class="bg-brand-ai/85 backdrop-blur text-xs font-bold px-2.5 py-0.5 rounded-md border border-white/15"></span>
+            <span id="modalStatus" class="bg-emerald-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-md"></span>
           </div>
           <h3 id="modalJudul" class="text-xl sm:text-2xl font-extrabold leading-snug"></h3>
-          <p id="modalLokasi" class="text-xs sm:text-sm text-slate-200 mt-0.5"></p>
+          <p id="modalLokasi" class="text-xs sm:text-sm text-brand-geppaku mt-0.5"></p>
         </div>
       </div>
 
       <!-- Body Modal (Scrollable) -->
-      <div id="modalBody" class="p-6 overflow-y-auto space-y-5 text-sm text-slate-700"></div>
+      <div id="modalBody" class="p-6 overflow-y-auto space-y-4 text-sm text-brand-shikkoku bg-brand-geppakuSoft pattern-asanoha"></div>
 
       <!-- Footer Modal -->
-      <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-end gap-3 shrink-0">
+      <div class="px-6 py-4 bg-white border-t border-brand-geppaku flex flex-col sm:flex-row items-center justify-end gap-3 shrink-0">
         <button type="button" onclick="closeKyujinModal()" class="w-full sm:w-auto px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-100 transition">
           Tutup
         </button>
@@ -465,87 +457,8 @@
     </div>
   </div>
 
+  <script src="./kyujin-data.js"></script>
   <script>
-    // GANTI NOMOR WHATSAPP DI SINI (format 628xxx tanpa tanda + atau spasi)
-    const ADMIN_WHATSAPP = "6281234567890";
-
-    // DAFTAR KYUJIN AKTIF — cukup update daftar ini kapan saja ada loker baru
-    const KYUJIN_LIST = [
-      {
-        id: "#00193 - Peternakan Sapi Perah (Hokkaido)",
-        kode: "Kyujin #00193",
-        kategori: "jepang",
-        gambar: "./images/kyujin-rakunou.jpg",
-        status: "Open • Kuota 2 Pria",
-        prefektur: "Kamikawa-gun, Hokkaido",
-        judul: "Peternakan Sapi Perah (Rakunou)",
-        deskripsi: "Peternakan modern (900 ekor sapi, mesin perah & robot). Asrama ¥5.000/bln (include listrik/air/gas) + support SSW 2.",
-        gaji: "¥260.000 (Bersih ~¥210.000)",
-        syarat: "Pria • N4 + B. Inggris dasar",
-        target: "Sudah di Jepang (Kokunai)",
-        presetLokasi: "Sudah di Jepang (Tenshoku)",
-        detail: {
-          poinUnggulan: [
-            "Peternakan sapi perah skala besar (900 ekor sapi, perah ~420 ekor/hari).",
-            "Ada dukungan lanjut ke visa Tokutei Ginou 2 (SSW Tipe 2).",
-            "Sebagian besar kerja sudah mekanisasi (milking parlor & robot menyusui anak sapi).",
-            "Terbuka untuk WNI pria (kuota 2 orang, masuk kerja fleksibel / kapan saja)."
-          ],
-          jamKerja: "05:00 – 19:00 (Total istirahat 300 menit / 5 jam di tengah hari). Libur 1 hari/minggu + cuti berbayar (Yukyu) 10 hari di tahun pertama.",
-          gajiRinci: "Gaji kotor ¥260.000/bulan (upah/jam ¥1.131; hitungan 6 hari kerja, lembur 1 jam/hari, tunjangan malam 30 menit/hari). Gaji bersih (Tedori) ~¥210.000/bulan. Kenaikan gaji 1x/tahun (ada pekerja SSW yang mencapai ¥400.000/bulan). Bonus: Tidak ada.",
-          asrama: "Asrama lajang (kamar ~6 jou; mandi/toilet/dapur bersama). Biaya hanya ¥5.000/bulan SUDAH termasuk listrik, air & gas. Tersedia perabot/elektronik & sepeda. Jalan kaki 2 menit ke tempat kerja. Seminggu sekali diantar senior ke supermarket (punya SIM mobil dipinjamkan mobil gratis).",
-          syaratLengkap: "Pria, posisi saat ini di Jepang (Kokunai), bahasa Jepang minimal JLPT N4 + bahasa Inggris percakapan sehari-hari. Wajib konsultasi awal sebelum mensetsu."
-        }
-      },
-      {
-        id: "Pengolahan Makanan (Inshokuryo)",
-        kode: "Contoh Kyujin",
-        kategori: "indo",
-        gambar: "./images/kyujin-food.jpg",
-        status: "Buka Mensetsu",
-        prefektur: "Pref. [Isi Prefektur]",
-        judul: "Pengolahan Makanan (Inshokuryo)",
-        deskripsi: "Produksi & pengemasan makanan di pabrik bersih berstandar higienis Jepang.",
-        gaji: "¥180.000 – ¥200.000",
-        syarat: "SSW Makanan + JFT/N4",
-        target: "Indo & Jepang",
-        presetLokasi: "",
-        detail: {
-          poinUnggulan: [
-            "Bekerja di pabrik pengolahan/pengemasan makanan berstandar higienis Jepang.",
-            "Lingkungan kerja indoor dengan suhu ruangan terkontrol."
-          ],
-          jamKerja: "8 jam kerja/hari (shift pagi/siang menyesuaikan lini produksi), libur sesuai kalender perusahaan.",
-          gajiRinci: "Estimasi gaji pokok ¥180.000 – ¥200.000/bulan (belum termasuk lembur).",
-          asrama: "Tersedia apartemen/asrama perusahaan yang dibantu pengurusannya oleh TSK Job Team.",
-          syaratLengkap: "Memiliki sertifikat SSW Pengolahan Makanan + JFT-Basic A2 / JLPT N4 (atau Ex-Magang bidang terkait)."
-        }
-      },
-      {
-        id: "Perawat Lansia (Kaigo)",
-        kode: "Contoh Kyujin",
-        kategori: "indo",
-        gambar: "./images/kyujin-kaigo.jpg",
-        status: "Buka Mensetsu",
-        prefektur: "Pref. [Isi Prefektur]",
-        judul: "Perawat Lansia (Kaigo)",
-        deskripsi: "Pendampingan lansia di fasilitas panti modern dengan tunjangan shift lengkap.",
-        gaji: "¥190.000 – ¥220.000",
-        syarat: "SSW Kaigo + JFT/N4",
-        target: "Indo & Jepang",
-        presetLokasi: "",
-        detail: {
-          poinUnggulan: [
-            "Fasilitas panti lansia modern dengan dukungan tim & tunjangan shift malam.",
-            "Peluang karier jangka panjang hingga jenjang Kaigo Fukushishi."
-          ],
-          jamKerja: "Sistem shift (pagi, siang, malam) dengan hari libur teratur setiap bulan.",
-          gajiRinci: "Estimasi gaji pokok ¥190.000 – ¥220.000/bulan (belum termasuk tunjangan shift & lembur).",
-          asrama: "Apartemen disediakan dekat lokasi fasilitas kerja, dibantu pengurusan oleh TSK Job Team.",
-          syaratLengkap: "Memiliki sertifikat SSW Kaigo + JFT-Basic A2 / JLPT N4 + Sertifikat Bahasa Jepang Kaigo."
-        }
-      }
-    ];
 
     let activeFilter = "all";
 
@@ -559,7 +472,7 @@
 
       grid.innerHTML = filtered.map((job) => `
         <div onclick="openKyujinModal(${job.originalIdx})" role="button" tabindex="0"
-          class="cursor-pointer group rounded-2xl border border-slate-200/90 overflow-hidden hover:border-slate-400 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white">
+          class="cursor-pointer group rounded-2xl border border-brand-geppaku overflow-hidden hover:border-brand-navy hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white pattern-asanoha">
           <div>
             <div class="relative h-48 bg-slate-200 overflow-hidden">
               <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
@@ -613,28 +526,31 @@
 
       const d = job.detail;
       document.getElementById("modalBody").innerHTML = `
-        <div>
-          <h4 class="font-extrabold text-slate-900 mb-2">Poin Unggulan &amp; Pekerjaan</h4>
-          <ul class="list-disc pl-5 space-y-1.5 text-slate-600">
+        <div class="bg-white border border-brand-geppaku rounded-2xl p-4 sm:p-5 shadow-sm">
+          <h4 class="font-extrabold text-brand-navy mb-2.5 flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-brand-red inline-block"></span>
+            Poin Unggulan &amp; Deskripsi Kerja
+          </h4>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-700 leading-relaxed">
             ${d.poinUnggulan.map((item) => `<li>${item}</li>`).join("")}
           </ul>
         </div>
         <div class="grid sm:grid-cols-2 gap-4">
-          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
-            <div class="text-xs font-bold uppercase text-slate-500 mb-1">Gaji &amp; Tunjangan</div>
+          <div class="bg-white border border-brand-geppaku rounded-2xl p-4 shadow-sm">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brand-ai mb-1.5">Gaji &amp; Tunjangan</div>
             <p class="text-slate-700 leading-relaxed">${d.gajiRinci}</p>
           </div>
-          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
-            <div class="text-xs font-bold uppercase text-slate-500 mb-1">Jam Kerja &amp; Libur</div>
+          <div class="bg-white border border-brand-geppaku rounded-2xl p-4 shadow-sm">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brand-ai mb-1.5">Jam Kerja &amp; Libur</div>
             <p class="text-slate-700 leading-relaxed">${d.jamKerja}</p>
           </div>
         </div>
-        <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4">
-          <div class="text-xs font-bold uppercase text-emerald-800 mb-1">Asrama &amp; Fasilitas Hidup</div>
+        <div class="bg-brand-navy/5 border border-brand-navy/15 rounded-2xl p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-navy mb-1.5">Asrama &amp; Fasilitas Hidup</div>
           <p class="text-slate-700 leading-relaxed">${d.asrama}</p>
         </div>
-        <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-4">
-          <div class="text-xs font-bold uppercase text-amber-900 mb-1">Syarat Kandidat</div>
+        <div class="bg-brand-red/5 border border-brand-red/20 rounded-2xl p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-red mb-1.5">Syarat Kandidat</div>
           <p class="text-slate-700 leading-relaxed">${d.syaratLengkap}</p>
         </div>
       `;
@@ -734,6 +650,16 @@
     document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
 
     renderKyujin();
+
+    // Auto-prefill jika diarahkan dari halaman kyujin.html
+    (function applyQueryParams() {
+      const params = new URLSearchParams(window.location.search);
+      const kyujinParam = params.get("kyujin");
+      const lokasiParam = params.get("lokasi");
+      if (kyujinParam) {
+        selectKyujin(kyujinParam, lokasiParam || "");
+      }
+    })();
   </script>
 </body>
 </html>

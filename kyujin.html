@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Kyujin Aktif — TSK Job Team</title>
+  <meta name="description" content="Daftar lowongan kerja (Kyujin) Tokutei Ginou / SSW Jepang yang sedang aktif di TSK Job Team. Tersedia untuk kandidat di Indonesia dan Tenshoku di Jepang." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#0E2C40',       // 鉄紺 Tetsukon (PMS 2965C)
+              shikkoku: '#101820',   // 漆黒 Shikkoku (PMS Black 6C)
+              geppaku: '#E9E7EC',    // 月白 Geppaku (PMS 663C)
+              geppakuSoft: '#F6F5F8',
+              red: '#AF272F',        // 茜色 Akane-iro (PMS 1805C)
+              redDark: '#8F1E25',
+              ai: '#114B73',         // 藍色 Ai-iro (PMS 7693C)
+              emerald: '#10B981',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .pattern-seigaiha {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='34.64' viewBox='0 0 60 34.64'%3E%3Cpath d='M15 0h20l10 17.32-10 17.32H15L5 17.32zM45 17.32h15M0 17.32h5' fill='none' stroke='%23E9E7EC' stroke-opacity='0.085' stroke-width='1'/%3E%3C/svg%3E");
+    }
+    .pattern-asanoha {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%230E2C40' stroke-opacity='0.06' stroke-width='1'%3E%3Ccircle cx='20' cy='20' r='20'/%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Ccircle cx='40' cy='0' r='20'/%3E%3Ccircle cx='0' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3C/g%3E%3C/svg%3E");
+    }
+  </style>
+</head>
+<body class="bg-brand-geppakuSoft text-brand-shikkoku font-sans antialiased selection:bg-brand-red selection:text-white min-h-screen flex flex-col pattern-asanoha">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-lg border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="./index.html" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-navy to-brand-ai text-white flex items-center justify-center font-extrabold text-sm tracking-tight shadow-md border border-white/10 group-hover:scale-105 transition">
+          TSK
+        </div>
+        <div>
+          <div class="font-extrabold text-slate-900 leading-none text-base sm:text-lg tracking-tight">TSK Job Team</div>
+          <div class="text-[11px] text-slate-500 font-medium mt-0.5">登録支援機関 • Support Resmi SSW Jepang</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="./index.html#layanan" class="hover:text-slate-950 transition">Layanan</a>
+        <a href="./index.html#jalur" class="hover:text-slate-950 transition">Jalur Program</a>
+        <a href="./kyujin.html" class="text-brand-red font-bold">Kyujin Aktif</a>
+        <a href="./index.html#alur" class="hover:text-slate-950 transition">Alur Proses</a>
+        <a href="./index.html#faq" class="hover:text-slate-950 transition">FAQ</a>
+      </nav>
+
+      <a href="./index.html#daftar" class="inline-flex items-center gap-1.5 bg-brand-red hover:bg-brand-redDark text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm shadow-rose-500/20 transition">
+        <span>Daftar Sekarang</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="bg-brand-navy text-white py-12 sm:py-16 px-4 sm:px-6 relative overflow-hidden">
+    <img src="./images/hero-japan-bg.jpg" alt="Pemandangan Gunung Fuji dan kota modern di Jepang"
+      class="absolute inset-0 w-full h-full object-cover opacity-40" />
+    <div class="absolute inset-0 bg-gradient-to-b from-brand-shikkoku/85 via-brand-navy/80 to-brand-shikkoku/95 pattern-seigaiha"></div>
+    <div class="max-w-6xl mx-auto relative z-10">
+      <a href="./index.html" class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-white mb-4 transition">
+        ← Kembali ke Beranda
+      </a>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-300 bg-emerald-500/15 border border-emerald-400/20 px-3 py-1 rounded-full mb-3">
+            Update Lowongan SSW
+          </span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Daftar Kyujin Aktif</h1>
+          <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
+            Klik salah satu lowongan di bawah untuk membaca rincian gaji, jam kerja, fasilitas asrama, dan syarat lengkap sebelum mendaftar.
+          </p>
+        </div>
+        <div class="text-xs sm:text-sm bg-white/10 border border-white/15 rounded-2xl px-4 py-3 text-slate-200 shrink-0">
+          Total Kyujin Aktif: <strong id="kyujinCount" class="text-white text-base">0</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search & Filter Bar -->
+  <section class="max-w-6xl w-full mx-auto px-4 sm:px-6 -mt-6 relative z-20">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-lg p-4 sm:p-5 flex flex-col md:flex-row gap-4 items-stretch md:items-center justify-between">
+      <!-- Search -->
+      <div class="relative flex-1">
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+        </svg>
+        <input id="searchInput" type="text" oninput="applyFilters()" placeholder="Cari bidang, prefektur (misal: Hokkaido), atau kode kyujin..."
+          class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy text-sm transition" />
+      </div>
+
+      <!-- Filter Pills -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" onclick="setCategory('all', this)" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-navy text-white transition">Semua</button>
+        <button type="button" onclick="setCategory('jepang', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Sudah di Jepang</button>
+        <button type="button" onclick="setCategory('indo', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Indo &amp; Jepang</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kyujin Grid -->
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-12 flex-1">
+    <div id="kyujinGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <div id="emptyState" class="hidden text-center py-16 bg-white rounded-3xl border border-slate-200">
+      <div class="text-3xl mb-2">🔍</div>
+      <h3 class="text-lg font-extrabold text-slate-900">Kyujin tidak ditemukan</h3>
+      <p class="text-sm text-slate-500 mt-1">Coba kata kunci lain atau pilih filter "Semua".</p>
+    </div>
+
+    <!-- Riwayat Kyujin yang Telah Ditutup -->
+    <section class="mt-16 pt-12 border-t border-slate-200">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-slate-600 bg-slate-200/70 px-3 py-1 rounded-full">Arsip Penempatan</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mt-2.5">Kyujin yang Telah Ditutup</h2>
+          <p class="text-slate-600 text-sm mt-1">Rekam jejak lowongan kerja SSW yang kuotanya sudah terpenuhi melalui TSK Job Team.</p>
+        </div>
+        <span class="text-xs font-semibold text-slate-500 bg-white border border-slate-200 px-3.5 py-2 rounded-xl">
+          Total Ditutup: <strong id="closedCount" class="text-slate-800">0</strong>
+        </span>
+      </div>
+
+      <div id="closedKyujinGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-brand-shikkoku text-slate-400 py-10 px-4 text-center text-xs sm:text-sm border-t border-slate-800">
+    <div class="max-w-6xl mx-auto">
+      <div class="font-extrabold text-white text-lg mb-1">TSK Job Team</div>
+      <p>Tōroku Shien Kikan • Penyaluran &amp; Pendampingan Pekerja Tokutei Ginou (SSW) Jepang</p>
+      <p class="mt-2 text-slate-500">No. Registrasi TSK: [Isi Nomor Registrasi] • Alamat Kantor: [Isi Alamat di Jepang]</p>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Kyujin -->
+  <div id="kyujinModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-brand-shikkoku/80 backdrop-blur-sm p-4" onclick="if(event.target===this) closeKyujinModal()">
+    <div class="bg-white w-full max-w-2xl max-h-[90vh] rounded-3xl shadow-2xl border border-brand-geppaku overflow-hidden flex flex-col">
+      <!-- Banner Gambar Modal -->
+      <div class="relative h-44 sm:h-52 bg-brand-navy shrink-0">
+        <img id="modalGambar" src="" alt="Foto Kyujin" class="w-full h-full object-cover opacity-80" />
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-shikkoku/95 via-brand-navy/50 to-transparent pattern-seigaiha"></div>
+        <button type="button" onclick="closeKyujinModal()" aria-label="Tutup"
+          class="absolute top-3 right-3 w-9 h-9 rounded-full bg-brand-shikkoku/60 hover:bg-brand-shikkoku text-white flex items-center justify-center text-xl font-bold backdrop-blur border border-white/15 transition">&times;</button>
+        <div class="absolute bottom-4 left-6 right-6 text-white">
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span id="modalKode" class="bg-brand-ai/85 backdrop-blur text-xs font-bold px-2.5 py-0.5 rounded-md border border-white/15"></span>
+            <span id="modalStatus" class="bg-emerald-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-md"></span>
+          </div>
+          <h3 id="modalJudul" class="text-xl sm:text-2xl font-extrabold leading-snug"></h3>
+          <p id="modalLokasi" class="text-xs sm:text-sm text-brand-geppaku mt-0.5"></p>
+        </div>
+      </div>
+
+      <!-- Body Modal -->
+      <div id="modalBody" class="p-6 overflow-y-auto space-y-4 text-sm text-brand-shikkoku bg-brand-geppakuSoft pattern-asanoha"></div>
+
+      <!-- Footer Modal -->
+      <div class="px-6 py-4 bg-white border-t border-brand-geppaku flex flex-col sm:flex-row items-center justify-end gap-3 shrink-0">
+        <button type="button" onclick="closeKyujinModal()" class="w-full sm:w-auto px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-100 transition">
+          Tutup
+        </button>
+        <button id="modalApplyBtn" type="button" class="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-brand-red hover:bg-brand-redDark text-white font-bold text-sm shadow-sm transition">
+          Daftar Kyujin Ini →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./kyujin-data.js"></script>
+  <script>
+    let currentCategory = "all";
+
+    function setCategory(cat, btnEl) {
+      currentCategory = cat;
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.className = "filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition";
+      });
+      btnEl.className = "filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-navy text-white transition";
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const grid = document.getElementById("kyujinGrid");
+      const empty = document.getElementById("emptyState");
+
+      const filtered = KYUJIN_LIST
+        .map((job, idx) => ({ ...job, originalIdx: idx }))
+        .filter((job) => {
+          const matchCat = currentCategory === "all" || job.kategori === currentCategory;
+          const haystack = `${job.judul} ${job.prefektur} ${job.kode} ${job.deskripsi} ${job.syarat}`.toLowerCase();
+          const matchSearch = !q || haystack.includes(q);
+          return matchCat && matchSearch;
+        });
+
+      document.getElementById("kyujinCount").textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+
+      empty.classList.add("hidden");
+      grid.innerHTML = filtered.map((job) => `
+        <div onclick="openKyujinModal(${job.originalIdx})" role="button" tabindex="0"
+          class="cursor-pointer group rounded-2xl border border-brand-geppaku overflow-hidden hover:border-brand-navy hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white pattern-asanoha">
+          <div>
+            <div class="relative h-48 bg-slate-200 overflow-hidden">
+              <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-bold px-2.5 py-1 rounded-lg shadow-sm">${job.status}</span>
+              <span class="absolute bottom-3 left-3 text-white text-xs font-semibold flex items-center gap-1">📍 ${job.prefektur}</span>
+            </div>
+            <div class="p-6 pb-0">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">${job.kode}</div>
+              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-brand-red transition">${job.judul}</h3>
+              <p class="text-sm text-slate-600 mt-2">${job.deskripsi}</p>
+              <div class="mt-4 pt-4 border-t border-slate-100 space-y-2 text-sm">
+                <div class="flex justify-between gap-2"><span class="text-slate-500 shrink-0">Gaji:</span> <span class="font-bold text-slate-900 text-right">${job.gaji}</span></div>
+                <div class="flex justify-between gap-2"><span class="text-slate-500 shrink-0">Syarat:</span> <span class="font-semibold text-slate-800 text-right">${job.syarat}</span></div>
+                <div class="flex justify-between gap-2"><span class="text-slate-500 shrink-0">Target:</span> <span class="font-semibold text-slate-800 text-right">${job.target}</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 pt-5">
+            <span class="block w-full text-center bg-slate-900 group-hover:bg-brand-red text-white font-bold text-sm py-3 rounded-xl transition">
+              Lihat Detail Kyujin →
+            </span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openKyujinModal(idx) {
+      const job = KYUJIN_LIST[idx];
+      if (!job) return;
+
+      document.getElementById("modalGambar").src = job.gambar;
+      document.getElementById("modalKode").textContent = job.kode;
+      document.getElementById("modalStatus").textContent = job.status;
+      document.getElementById("modalJudul").textContent = job.judul;
+      document.getElementById("modalLokasi").textContent = `📍 ${job.prefektur} • Target: ${job.target}`;
+
+      const d = job.detail;
+      document.getElementById("modalBody").innerHTML = `
+        <div class="bg-white border border-brand-geppaku rounded-2xl p-4 sm:p-5 shadow-sm">
+          <h4 class="font-extrabold text-brand-navy mb-2.5 flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-brand-red inline-block"></span>
+            Poin Unggulan &amp; Deskripsi Kerja
+          </h4>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-700 leading-relaxed">
+            ${d.poinUnggulan.map((item) => `<li>${item}</li>`).join("")}
+          </ul>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="bg-white border border-brand-geppaku rounded-2xl p-4 shadow-sm">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brand-ai mb-1.5">Gaji &amp; Tunjangan</div>
+            <p class="text-slate-700 leading-relaxed">${d.gajiRinci}</p>
+          </div>
+          <div class="bg-white border border-brand-geppaku rounded-2xl p-4 shadow-sm">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brand-ai mb-1.5">Jam Kerja &amp; Libur</div>
+            <p class="text-slate-700 leading-relaxed">${d.jamKerja}</p>
+          </div>
+        </div>
+        <div class="bg-brand-navy/5 border border-brand-navy/15 rounded-2xl p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-navy mb-1.5">Asrama &amp; Fasilitas Hidup</div>
+          <p class="text-slate-700 leading-relaxed">${d.asrama}</p>
+        </div>
+        <div class="bg-brand-red/5 border border-brand-red/20 rounded-2xl p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-red mb-1.5">Syarat Kandidat</div>
+          <p class="text-slate-700 leading-relaxed">${d.syaratLengkap}</p>
+        </div>
+      `;
+
+      document.getElementById("modalApplyBtn").onclick = function () {
+        const params = new URLSearchParams({
+          kyujin: job.id,
+          lokasi: job.presetLokasi || ""
+        });
+        window.location.href = `./index.html?${params.toString()}#daftar`;
+      };
+
+      const modal = document.getElementById("kyujinModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.classList.add("overflow-hidden");
+    }
+
+    function closeKyujinModal() {
+      const modal = document.getElementById("kyujinModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.classList.remove("overflow-hidden");
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeKyujinModal();
+    });
+
+    function renderClosedKyujin() {
+      const closedGrid = document.getElementById("closedKyujinGrid");
+      const list = typeof CLOSED_KYUJIN_LIST !== "undefined" ? CLOSED_KYUJIN_LIST : [];
+      document.getElementById("closedCount").textContent = list.length;
+
+      closedGrid.innerHTML = list.map((job) => `
+        <div class="rounded-2xl border border-brand-geppaku overflow-hidden bg-white/85 pattern-asanoha flex flex-col justify-between opacity-90">
+          <div>
+            <div class="relative h-44 bg-slate-200 overflow-hidden">
+              <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover grayscale-[55%]" />
+              <div class="absolute inset-0 bg-slate-950/35"></div>
+              <span class="absolute top-3 left-3 bg-slate-900/90 text-slate-100 text-xs font-bold px-2.5 py-1 rounded-lg shadow-sm">${job.status}</span>
+              <span class="absolute bottom-3 left-3 text-white text-xs font-semibold flex items-center gap-1">📍 ${job.prefektur}</span>
+            </div>
+            <div class="p-6 pb-0">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">${job.kode}</span>
+                <span class="text-[11px] font-semibold text-slate-500">${job.closedDate || ""}</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-700">${job.judul}</h3>
+              <p class="text-sm text-slate-500 mt-2">${job.deskripsi}</p>
+              <div class="mt-4 pt-4 border-t border-slate-100 space-y-2 text-sm">
+                <div class="flex justify-between gap-2"><span class="text-slate-400 shrink-0">Gaji:</span> <span class="font-bold text-slate-700 text-right">${job.gaji}</span></div>
+                <div class="flex justify-between gap-2"><span class="text-slate-400 shrink-0">Syarat:</span> <span class="font-semibold text-slate-600 text-right">${job.syarat}</span></div>
+                <div class="flex justify-between gap-2"><span class="text-slate-400 shrink-0">Kuota:</span> <span class="font-semibold text-slate-600 text-right">${job.target}</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 pt-5">
+            <span class="block w-full text-center bg-slate-200 text-slate-500 font-bold text-sm py-3 rounded-xl cursor-not-allowed">
+              Kuota Sudah Terpenuhi
+            </span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    applyFilters();
+    renderClosedKyujin();
+  </script>
+</body>
+</html>
