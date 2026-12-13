@@ -63,7 +63,7 @@
         <a href="./index.html#faq" class="hover:text-slate-950 transition">FAQ</a>
       </nav>
 
-      <a href="./index.html#daftar" class="inline-flex items-center gap-1.5 bg-brand-red hover:bg-brand-redDark text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm shadow-rose-500/20 transition">
+      <a href="./daftar.html" class="inline-flex items-center gap-1.5 bg-brand-red hover:bg-brand-redDark text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm shadow-rose-500/20 transition">
         <span>Daftar Sekarang</span>
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
       </a>
@@ -243,6 +243,7 @@
               <div class="mt-4 pt-4 border-t border-slate-100 space-y-2 text-sm">
                 <div class="flex justify-between gap-2"><span class="text-slate-500 shrink-0">Gaji:</span> <span class="font-bold text-slate-900 text-right">${job.gaji}</span></div>
                 <div class="flex justify-between gap-2"><span class="text-slate-500 shrink-0">Syarat:</span> <span class="font-semibold text-slate-800 text-right">${job.syarat}</span></div>
+                <div class="flex justify-between gap-2"><span class="text-slate-500 shrink-0">Gender:</span> <span class="font-semibold text-slate-800 text-right">${job.gender || "Pria / Wanita"}</span></div>
                 <div class="flex justify-between gap-2"><span class="text-slate-500 shrink-0">Target:</span> <span class="font-semibold text-slate-800 text-right">${job.target}</span></div>
               </div>
             </div>
@@ -264,7 +265,7 @@
       document.getElementById("modalKode").textContent = job.kode;
       document.getElementById("modalStatus").textContent = job.status;
       document.getElementById("modalJudul").textContent = job.judul;
-      document.getElementById("modalLokasi").textContent = `📍 ${job.prefektur} • Target: ${job.target}`;
+      document.getElementById("modalLokasi").textContent = `📍 ${job.prefektur} • ${job.gender || "Pria / Wanita"} • Target: ${job.target}`;
 
       const d = job.detail;
       document.getElementById("modalBody").innerHTML = `
@@ -321,7 +322,7 @@
           kyujin: job.id,
           lokasi: job.presetLokasi || ""
         });
-        window.location.href = `./index.html?${params.toString()}#daftar`;
+        window.location.href = `./daftar.html?${params.toString()}`;
       };
 
       const modal = document.getElementById("kyujinModal");
