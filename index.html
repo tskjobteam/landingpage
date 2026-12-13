@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TSK Job Team — Penyaluran &amp; Pendampingan Resmi SSW Jepang</title>
+  <link rel="icon" type="image/png" href="./images/logo-tsk.png" />
   <meta name="description" content="TSK Job Team (Tōroku Shien Kikan) resmi di Jepang untuk penyaluran kerja Tokutei Ginou (SSW) dan proses pindah perusahaan (Tenshoku) bagi tenaga kerja Indonesia." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -63,9 +64,7 @@
   <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-lg border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-navy to-brand-ai text-white flex items-center justify-center font-extrabold text-sm tracking-tight shadow-md border border-white/10 group-hover:scale-105 transition">
-          TSK
-        </div>
+        <img src="./images/logo-tsk.png" alt="Logo TSK Job Team" class="w-11 h-11 rounded-full object-cover shadow-sm border border-slate-200 group-hover:scale-105 transition" />
         <div>
           <div class="font-extrabold text-slate-900 leading-none text-base sm:text-lg tracking-tight">TSK Job Team</div>
           <div class="text-[11px] text-slate-500 font-medium mt-0.5">登録支援機関 • Support Resmi SSW Jepang</div>
@@ -244,7 +243,7 @@
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
       <div>
         <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-red bg-rose-50 px-3 py-1 rounded-full">Lowongan Kerja Jepang</span>
-        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-3">Daftar Kyujin SSW Aktif</h2>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-3">Daftar Kyujin Aktif</h2>
         <p class="text-slate-600 text-sm sm:text-base mt-2">Klik salah satu kartu untuk membaca rincian gaji, jam kerja, asrama, dan syarat lengkapnya.</p>
       </div>
 
@@ -362,13 +361,27 @@
         <form id="screeningForm" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-5 border border-slate-100">
           <div class="border-b border-slate-100 pb-4">
             <h3 class="text-xl font-extrabold text-slate-900">Formulir Seleksi Kandidat</h3>
-            <p class="text-xs sm:text-sm text-slate-500 mt-1">Data otomatis dikirim ke WhatsApp Admin TSK Job Team.</p>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1">Data otomatis tercatat di sistem kami &amp; terhubung ke WhatsApp Admin TSK Job Team.</p>
           </div>
 
           <div>
             <label class="block text-sm font-bold text-slate-700 mb-1.5" for="nama">Nama Lengkap</label>
             <input id="nama" type="text" required placeholder="Contoh: Budi Santoso"
               class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy text-sm transition" />
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5" for="whatsapp">Nomor WhatsApp Aktif</label>
+              <input id="whatsapp" type="tel" required placeholder="Contoh: 081234567890 / +81..."
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy text-sm transition" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5" for="usia">Usia (Tahun)</label>
+              <input id="usia" type="number" min="18" max="60" required placeholder="Contoh: 24"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy text-sm transition" />
+            </div>
           </div>
 
           <div class="grid sm:grid-cols-2 gap-4">
@@ -404,11 +417,45 @@
             <strong>Informasi:</strong> Untuk mendaftar penempatan kerja melalui TSK Job Team, kandidat wajib memiliki sertifikat bahasa (JFT-Basic A2 / JLPT N4) + sertifikat SSW, atau surat tamat magang Jepang.
           </div>
 
+          <div>
+            <label class="block text-sm font-bold text-slate-700 mb-1.5" for="pengalaman">Pengalaman Kerja</label>
+            <textarea id="pengalaman" rows="2" required
+              placeholder="Contoh: 3 tahun magang/kerja di bidang pertanian Jepang, atau 2 tahun operator pabrik makanan"
+              class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy text-sm transition"></textarea>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5" for="statusKerja">Apakah Masih Bekerja Saat Ini?</label>
+              <select id="statusKerja" required onchange="toggleTempatKerja()"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy text-sm transition">
+                <option value="Masih bekerja">Ya, masih bekerja</option>
+                <option value="Tidak sedang bekerja">Tidak sedang bekerja</option>
+              </select>
+            </div>
+
+            <div id="tempatKerjaWrapper">
+              <label class="block text-sm font-bold text-slate-700 mb-1.5" for="tempatKerja">Saat Ini Bekerja di Mana?</label>
+              <input id="tempatKerja" type="text" required
+                placeholder="Contoh: PT / Kumiai / Pabrik di Aichi"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy text-sm transition" />
+            </div>
+          </div>
+
           <button id="submitBtn" type="submit"
             class="w-full bg-brand-red hover:bg-brand-redDark text-white font-bold py-4 rounded-xl shadow-lg shadow-rose-500/25 transition text-sm sm:text-base flex items-center justify-center gap-2">
-            <span>Kirim Data &amp; Lanjut ke WhatsApp Admin</span>
+            <span>Kirim Pendaftaran &amp; Lanjut ke WhatsApp</span>
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
           </button>
+
+          <div id="formSuccessAlert" class="hidden bg-emerald-50 border border-emerald-300 text-emerald-900 rounded-xl p-4 text-xs sm:text-sm space-y-2">
+            <div class="font-bold">Data pendaftaran Anda sudah tercatat!</div>
+            <p>Jika halaman WhatsApp belum terbuka otomatis, silakan klik tombol di bawah untuk konfirmasi ke Admin:</p>
+            <a id="waFallbackLink" href="#" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2 rounded-lg transition">
+              Buka WhatsApp Admin →
+            </a>
+          </div>
         </form>
       </div>
     </div>
@@ -417,6 +464,7 @@
   <!-- Footer -->
   <footer class="bg-brand-shikkoku text-slate-400 py-10 px-4 text-center text-xs sm:text-sm border-t border-slate-800">
     <div class="max-w-6xl mx-auto">
+      <img src="./images/logo-tsk-white.png" alt="Logo TSK Job Team" class="w-14 h-14 mx-auto mb-3 opacity-95" />
       <div class="font-extrabold text-white text-lg mb-1">TSK Job Team</div>
       <p>Tōroku Shien Kikan • Penyaluran &amp; Pendampingan Pekerja Tokutei Ginou (SSW) Jepang</p>
       <p class="mt-2 text-slate-500">No. Registrasi TSK: [Isi Nomor Registrasi] • Alamat Kantor: [Isi Alamat di Jepang]</p>
@@ -432,6 +480,7 @@
         <div class="absolute inset-0 bg-gradient-to-t from-brand-shikkoku/95 via-brand-navy/50 to-transparent pattern-seigaiha"></div>
         <button type="button" onclick="closeKyujinModal()" aria-label="Tutup"
           class="absolute top-3 right-3 w-9 h-9 rounded-full bg-brand-shikkoku/60 hover:bg-brand-shikkoku text-white flex items-center justify-center text-xl font-bold backdrop-blur border border-white/15 transition">&times;</button>
+        <img src="./images/logo-tsk-white.png" alt="" aria-hidden="true" class="absolute bottom-3 right-4 w-12 h-12 opacity-75 drop-shadow pointer-events-none select-none" />
         <div class="absolute bottom-4 left-6 right-6 text-white">
           <div class="flex flex-wrap items-center gap-2 mb-1.5">
             <span id="modalKode" class="bg-brand-ai/85 backdrop-blur text-xs font-bold px-2.5 py-0.5 rounded-md border border-white/15"></span>
@@ -479,6 +528,7 @@
               <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
               <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-bold px-2.5 py-1 rounded-lg shadow-sm">${job.status}</span>
+              <img src="./images/logo-tsk-white.png" alt="" aria-hidden="true" class="absolute top-2.5 right-2.5 w-10 h-10 opacity-80 drop-shadow-md pointer-events-none select-none" />
               <span class="absolute bottom-3 left-3 text-white text-xs font-semibold flex items-center gap-1">📍 ${job.prefektur}</span>
             </div>
             <div class="p-6 pb-0">
@@ -639,23 +689,85 @@
       }
     }
 
-    document.getElementById("screeningForm").addEventListener("submit", function (e) {
+    function toggleTempatKerja() {
+      const status = document.getElementById("statusKerja").value;
+      const wrapper = document.getElementById("tempatKerjaWrapper");
+      const input = document.getElementById("tempatKerja");
+      if (status === "Masih bekerja") {
+        wrapper.classList.remove("hidden");
+        input.required = true;
+      } else {
+        wrapper.classList.add("hidden");
+        input.required = false;
+        input.value = "";
+      }
+    }
+
+    const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfz7sTSFlGYgek2FmszqsQ_qYbr-2TfbcXEvp5ubRmhdZ5-kg/formResponse";
+
+    document.getElementById("screeningForm").addEventListener("submit", async function (e) {
       e.preventDefault();
       const nama = document.getElementById("nama").value.trim();
+      const whatsapp = document.getElementById("whatsapp").value.trim();
+      const usia = document.getElementById("usia").value.trim();
       const lokasi = document.getElementById("lokasi").value;
       const bidang = document.getElementById("bidang").value;
       const sertifikat = document.getElementById("sertifikat").value;
+      const pengalaman = document.getElementById("pengalaman").value.trim();
+      const statusKerja = document.getElementById("statusKerja").value;
+      const tempatKerja = document.getElementById("tempatKerja").value.trim();
 
       if (sertifikat === "Belum punya sertifikat") return;
 
+      const infoKerja = statusKerja === "Masih bekerja"
+        ? `Masih bekerja di ${tempatKerja}`
+        : "Tidak sedang bekerja";
+
+      const btn = document.getElementById("submitBtn");
+      const origBtnHtml = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = `<span>Mengirim data pendaftaran...</span>`;
+
+      try {
+        const formData = new URLSearchParams();
+        formData.append("entry.485774433", nama);
+        formData.append("entry.17166059", whatsapp);
+        formData.append("entry.1535461828", whatsapp);
+        formData.append("entry.564959985", usia);
+        formData.append("entry.1707116651", lokasi);
+        formData.append("entry.486386741", infoKerja);
+        formData.append("entry.44266178", pengalaman);
+        formData.append("entry.2085085962", bidang);
+        formData.append("entry.1986433718", sertifikat);
+
+        await fetch(GOOGLE_FORM_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/x-www-form-urlencoded" },
+          body: formData.toString()
+        });
+      } catch (err) {
+        console.warn("Google Form submit warning:", err);
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = origBtnHtml;
+      }
+
       const text = `Halo Admin TSK Job Team, saya ingin mendaftar seleksi Kyujin SSW:%0A%0A` +
         `• Nama: ${encodeURIComponent(nama)}%0A` +
+        `• No. WhatsApp: ${encodeURIComponent(whatsapp)}%0A` +
+        `• Usia: ${encodeURIComponent(usia)} tahun%0A` +
         `• Domisili: ${encodeURIComponent(lokasi)}%0A` +
         `• Status Sertifikat: ${encodeURIComponent(sertifikat)}%0A` +
-        `• Bidang Diminati: ${encodeURIComponent(bidang)}%0A%0A` +
+        `• Bidang Diminati: ${encodeURIComponent(bidang)}%0A` +
+        `• Pengalaman Kerja: ${encodeURIComponent(pengalaman)}%0A` +
+        `• Status Kerja Saat Ini: ${encodeURIComponent(infoKerja)}%0A%0A` +
         `Mohon info jadwal mensetsu dan berkas yang perlu saya kirimkan. Terima kasih.`;
 
-      window.open(`https://wa.me/${ADMIN_WHATSAPP}?text=${text}`, "_blank");
+      const waUrl = `https://wa.me/${ADMIN_WHATSAPP}?text=${text}`;
+      document.getElementById("waFallbackLink").href = waUrl;
+      document.getElementById("formSuccessAlert").classList.remove("hidden");
+      window.open(waUrl, "_blank");
     });
 
     // Scroll reveal animation

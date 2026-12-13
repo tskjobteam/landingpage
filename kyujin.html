@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Daftar Kyujin Aktif — TSK Job Team</title>
+  <link rel="icon" type="image/png" href="./images/logo-tsk.png" />
   <meta name="description" content="Daftar lowongan kerja (Kyujin) Tokutei Ginou / SSW Jepang yang sedang aktif di TSK Job Team. Tersedia untuk kandidat di Indonesia dan Tenshoku di Jepang." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -47,9 +48,7 @@
   <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-lg border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="./index.html" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-navy to-brand-ai text-white flex items-center justify-center font-extrabold text-sm tracking-tight shadow-md border border-white/10 group-hover:scale-105 transition">
-          TSK
-        </div>
+        <img src="./images/logo-tsk.png" alt="Logo TSK Job Team" class="w-11 h-11 rounded-full object-cover shadow-sm border border-slate-200 group-hover:scale-105 transition" />
         <div>
           <div class="font-extrabold text-slate-900 leading-none text-base sm:text-lg tracking-tight">TSK Job Team</div>
           <div class="text-[11px] text-slate-500 font-medium mt-0.5">登録支援機関 • Support Resmi SSW Jepang</div>
@@ -148,6 +147,7 @@
   <!-- Footer -->
   <footer class="bg-brand-shikkoku text-slate-400 py-10 px-4 text-center text-xs sm:text-sm border-t border-slate-800">
     <div class="max-w-6xl mx-auto">
+      <img src="./images/logo-tsk-white.png" alt="Logo TSK Job Team" class="w-14 h-14 mx-auto mb-3 opacity-95" />
       <div class="font-extrabold text-white text-lg mb-1">TSK Job Team</div>
       <p>Tōroku Shien Kikan • Penyaluran &amp; Pendampingan Pekerja Tokutei Ginou (SSW) Jepang</p>
       <p class="mt-2 text-slate-500">No. Registrasi TSK: [Isi Nomor Registrasi] • Alamat Kantor: [Isi Alamat di Jepang]</p>
@@ -163,6 +163,7 @@
         <div class="absolute inset-0 bg-gradient-to-t from-brand-shikkoku/95 via-brand-navy/50 to-transparent pattern-seigaiha"></div>
         <button type="button" onclick="closeKyujinModal()" aria-label="Tutup"
           class="absolute top-3 right-3 w-9 h-9 rounded-full bg-brand-shikkoku/60 hover:bg-brand-shikkoku text-white flex items-center justify-center text-xl font-bold backdrop-blur border border-white/15 transition">&times;</button>
+        <img src="./images/logo-tsk-white.png" alt="" aria-hidden="true" class="absolute bottom-3 right-4 w-12 h-12 opacity-75 drop-shadow pointer-events-none select-none" />
         <div class="absolute bottom-4 left-6 right-6 text-white">
           <div class="flex flex-wrap items-center gap-2 mb-1.5">
             <span id="modalKode" class="bg-brand-ai/85 backdrop-blur text-xs font-bold px-2.5 py-0.5 rounded-md border border-white/15"></span>
@@ -232,6 +233,7 @@
               <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
               <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-bold px-2.5 py-1 rounded-lg shadow-sm">${job.status}</span>
+              <img src="./images/logo-tsk-white.png" alt="" aria-hidden="true" class="absolute top-2.5 right-2.5 w-10 h-10 opacity-80 drop-shadow-md pointer-events-none select-none" />
               <span class="absolute bottom-3 left-3 text-white text-xs font-semibold flex items-center gap-1">📍 ${job.prefektur}</span>
             </div>
             <div class="p-6 pb-0">
@@ -351,6 +353,7 @@
               <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover grayscale-[55%]" />
               <div class="absolute inset-0 bg-slate-950/35"></div>
               <span class="absolute top-3 left-3 bg-slate-900/90 text-slate-100 text-xs font-bold px-2.5 py-1 rounded-lg shadow-sm">${job.status}</span>
+              <img src="./images/logo-tsk-white.png" alt="" aria-hidden="true" class="absolute top-2.5 right-2.5 w-10 h-10 opacity-70 drop-shadow-md pointer-events-none select-none" />
               <span class="absolute bottom-3 left-3 text-white text-xs font-semibold flex items-center gap-1">📍 ${job.prefektur}</span>
             </div>
             <div class="p-6 pb-0">
