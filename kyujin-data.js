@@ -4,29 +4,133 @@ const ADMIN_WHATSAPP = "6281234567890";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
-    id: "Pertanian Naganegi (Saitama)",
-    kode: "Kyujin Pertanian • Saitama",
-    kategori: "jepang",
-    gambar: "./images/kyujin-pertanian-negi.jpg",
-    status: "Open • Kuota 1 Pria",
-    prefektur: "Miyoshi-machi, Saitama",
-    judul: "Pertanian Daun Bawang (Naganegi)",
-    deskripsi: "Budidaya dan panen daun bawang panjang (Naganegi) dengan kontrak langsung (Chokusetsu Koyou). Mulai kerja awal Feb 2027.",
-    gaji: "¥215.280 (¥1.196/jam)",
-    syarat: "Pria • Visa SSW Pertanian",
-    target: "Sudah di Jepang (Tenshoku)",
-    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    id: "#14403 - Konstruksi Waterproofing (Bousui)",
+    kode: "Kyujin #14403",
+    kategori: "indo",
+    gambar: "./images/kyujin-14403-waterproofing.jpg",
+    status: "Open • Tiket Pesawat Ditanggung",
+    prefektur: "Jepang (Info Lokasi saat Mensetsu)",
+    judul: "Konstruksi Kedap Air / Waterproofing (Bousui)",
+    deskripsi: "Pekerjaan waterproofing, FRP, dan sealing bangunan. Gaji kotor ¥302.000/bln (bersih ~¥221.083) + kenaikan gaji & bonus.",
+    gaji: "¥302.000 (Bersih ~¥221.083)",
+    syarat: "SSW Konstruksi • Indonesia",
+    target: "Indo & Jepang",
+    presetLokasi: "",
     detail: {
       poinUnggulan: [
-        "Budidaya dan panen hasil pertanian, terutama daun bawang panjang (Naganegi).",
-        "Kontrak langsung (Chokusetsu Koyou) di Iruma-gun, Miyoshi-machi, Saitama — dekat area Kanto/Tokyo.",
-        "Mulai bekerja awal Februari 2027 (kuota 1 orang pria, tanpa batasan usia).",
-        "Terdaftar jaminan sosial Kokumin Nenkin, Kokumin Kenko Hoken, dan asuransi kecelakaan kerja (Rosai)."
+        "Bidang Konstruksi Bangunan: pekerjaan kedap air (Waterproofing / Bousui), FRP, dan sealing.",
+        "Tiket pesawat keberangkatan dari luar Jepang (Indonesia) ditanggung perusahaan.",
+        "Tersedia kenaikan gaji dan bonus tahunan.",
+        "Terdaftar lengkap asuransi sosial (Kousei Nenkin, Kenko Hoken, Koyo Hoken, dan Rosai)."
       ],
-      jamKerja: "09:00 – 17:00 JST (dapat dikonsultasikan & menyesuaikan musim, istirahat sesuai aturan). Lembur ada (menyesuaikan musim). Libur ±1 hari/minggu.",
-      gajiRinci: "Gaji pokok ¥215.280/bulan (upah per jam ¥1.196 × jam kerja estimasi, sudah termasuk lembur tetap hingga total 180 jam kerja; sebelum potongan pajak wajib).",
-      asrama: "Tersedia tempat tinggal (detail lokasi menyusul). Biaya sewa tempat tinggal + listrik, air & gas: ¥32.000/bulan. Perlengkapan kerja (baju panjang, boots, topi, jas hujan, sarung tangan, kotak bekal, botol minum) disiapkan mandiri.",
-      syaratLengkap: "Pria yang sudah memegang visa Tokutei Ginou (SSW) bidang Pertanian (berdomisili di Jepang), cekatan/terampil, dan tinggi badan minimal 170 cm (dapat dikonsultasikan). Tanpa batasan usia."
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Libur hari Minggu dan hari libur kalender perusahaan (68 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥280.000/bulan + tunjangan mengemudi ¥10.000 (jika menyetir ≥10 hari/bln) + tunjangan rajin ¥10.000 + tunjangan masuk hari libur ¥2.000. Total gaji kotor ¥302.000/bulan (gaji bersih ±¥221.083/bulan).",
+      asrama: "Biaya air dan listrik dibebankan sesuai pemakaian aktual (detail tempat tinggal diinformasikan saat mensetsu).",
+      syaratLengkap: "Kandidat Indonesia dengan visa/sertifikat Tokutei Ginou (SSW) Konstruksi (Waterproofing). Tidak ada syarat lisensi khusus."
+    }
+  },
+  {
+    id: "#14889 - Konstruksi Alat Berat & Pembongkaran (Kanto)",
+    kode: "Kyujin #14889",
+    kategori: "indo",
+    gambar: "./images/kyujin-14889-demolition-machinery.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Saitama, Chiba, Tokyo, Kanagawa",
+    judul: "Alat Berat & Pembongkaran (Kaitai)",
+    deskripsi: "Pekerjaan pembongkaran bangunan (50%) & eksterior alat berat (50%) di area Kanto. Tiket pesawat & seragam/alat kerja ditanggung.",
+    gaji: "¥270.000 (Bersih ~¥196.640)",
+    syarat: "SSW Konstruksi • Indo & Jepang",
+    target: "Indo & Jepang (国外OK)",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pembongkaran bangunan (kayu, beton/RC, interior) 50% dan pekerjaan eksterior/alat berat 50%.",
+        "Lokasi kerja di area Kanto (Saitama, Chiba, Tokyo, Kanagawa). Sudah ada rekan kerja asal Indonesia, Filipina, dan Vietnam.",
+        "Terbuka untuk kandidat dari Indonesia (国外OK) dengan tiket pesawat ditanggung perusahaan.",
+        "Seluruh peralatan dan seragam kerja dipinjamkan/disediakan perusahaan, serta ada kenaikan gaji & bonus."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Estimasi lembur ±10 jam/bulan. Libur Minggu, Golden Week, Tahun Baru, dan Obon (68 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥270.000/bulan (gaji bersih ±¥196.640/bulan). Terdaftar asuransi sosial lengkap (Doken Kokuho, Kousei Nenkin, Koyo Hoken, Rosai).",
+      asrama: "Tersedia asrama perusahaan (kamar/hunian bersama). Biaya air dan listrik sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat Indonesia yang memiliki sertifikat/pengalaman SSW Konstruksi (Alat Berat / Pembongkaran). Tidak ada syarat lisensi khusus."
+    }
+  },
+  {
+    id: "#15137 - Konstruksi Waterproofing (Tokyo & Kanagawa)",
+    kode: "Kyujin #15137",
+    kategori: "indo",
+    gambar: "./images/kyujin-15137-waterproofing-tokyo.jpg",
+    status: "Open • Libur 105 Hari/Thn",
+    prefektur: "Tokyo, Kanagawa",
+    judul: "Konstruksi Waterproofing & Sealing (Bousui)",
+    deskripsi: "Pekerjaan pelapisan kedap air & sealing (100%) gedung/apartemen di Tokyo & Kanagawa. Libur 105 hari/tahun + tiket pesawat ditanggung.",
+    gaji: "¥299.000 (Bersih ~¥213.211)",
+    syarat: "SSW Konstruksi • Full Harness",
+    target: "Indo & Jepang (国外OK)",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan 100% pelapisan kedap air (rubber sheet, PVC sheet, urethane) & sealing pada gedung, apartemen, pabrik, dan fasilitas umum.",
+        "Sudah ada pekerja Indonesia dan Vietnam di perusahaan. Alat kerja & seragam disediakan seluruhnya.",
+        "Terbuka untuk pelamar dari Indonesia (国外OK) dengan tiket pesawat ditanggung perusahaan.",
+        "Tersedia kenaikan gaji dan bonus tahunan serta jaminan asuransi sosial lengkap."
+      ],
+      jamKerja: "08:00 – 18:00 JST (istirahat 120 menit). Libur Sabtu, Minggu, Golden Week, Tahun Baru, dan libur musim panas (105 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥294.000/bulan + tunjangan komunikasi ¥5.000/bulan (wajib memiliki HP untuk telepon). Total gaji kotor ¥299.000/bulan (bersih ±¥213.211/bulan).",
+      asrama: "Tersedia asrama perusahaan (hunian bersama; detail biaya diinformasikan saat mensetsu).",
+      syaratLengkap: "Kandidat Indonesia bidang SSW Konstruksi (Waterproofing) dan wajib memiliki sertifikat pelatihan khusus Full Harness (sabuk pengaman seluruh tubuh)."
+    }
+  },
+  {
+    id: "#14971 - Konstruksi Pembesian & Las (Tokyo)",
+    kode: "Kyujin #14971",
+    kategori: "indo",
+    gambar: "./images/kyujin-14971-rebar-welding.jpg",
+    status: "Open • Asrama Ditanggung",
+    prefektur: "Tokyo",
+    judul: "Konstruksi Pembesian & Pengelasan (Tekkin & Yosetsu)",
+    deskripsi: "Pekerjaan pembesian (80%) & las (20%) proyek gedung/apartemen baru di Tokyo. Biaya asrama & tiket pesawat ditanggung perusahaan.",
+    gaji: "¥300.000 (Bersih ~¥219.310)",
+    syarat: "SSW Konstruksi • Indonesia",
+    target: "Indo & Jepang (国外OK)",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pembesian/perakitan besi beton (80%) dan pengelasan (20%) di proyek gedung baru, apartemen, dan gudang di Tokyo.",
+        "Sudah ada pekerja Indonesia di perusahaan. Seluruh alat kerja & seragam disediakan perusahaan.",
+        "Terbuka untuk kandidat dari Indonesia (国外OK) dengan tiket pesawat ditanggung perusahaan.",
+        "Tersedia kenaikan gaji tahunan dan asuransi sosial lengkap (Kenko Hoken, Kousei Nenkin, Koyo Hoken, Rosai)."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Estimasi lembur sangat ringan (±5 jam/bulan). Libur Minggu, tanggal merah, Tahun Baru, dan Obon (77 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥300.000/bulan (gaji bersih ±¥219.310/bulan). Bonus: Tidak ada.",
+      asrama: "Tersedia asrama perusahaan dan biaya asrama ditanggung oleh perusahaan.",
+      syaratLengkap: "Kandidat Indonesia dengan sertifikat/pengalaman SSW Konstruksi (Pembesian / Pekerjaan Besi / Pengelasan). Tidak ada syarat lisensi khusus."
+    }
+  },
+  {
+    id: "#13611 - Pekerjaan Tanah & Tukang Kayu (Hokkaido)",
+    kode: "Kyujin #13611",
+    kategori: "indo",
+    gambar: "./images/kyujin-13611-carpentry-hokkaido.jpg",
+    status: "Open • Libur 114 Hari/Thn",
+    prefektur: "Hokkaido",
+    judul: "Pekerjaan Tanah & Tukang Kayu (Dokou & Daiku)",
+    deskripsi: "Konstruksi rumah kayu, apartemen & toko di Hokkaido. Libur 114 hari/thn, ada bonus, tunjangan pensiun & tiket pesawat ditanggung.",
+    gaji: "¥285.000 (Bersih ~¥203.078)",
+    syarat: "SSW Konstruksi • All OK",
+    target: "Indo & Jepang (国外OK)",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pertukangan kayu (Daiku) dan pekerjaan tanah/sipil pada rumah tinggal, apartemen, dan toko di Hokkaido.",
+        "Terbuka untuk kandidat dari Indonesia (国外OK) dengan tiket pesawat ditanggung perusahaan.",
+        "Fasilitas lengkap: kenaikan gaji, bonus, tunjangan pensiun (Taishokukin), serta alat & seragam disediakan.",
+        "Terdaftar lengkap asuransi sosial (Kenko Hoken, Kousei Nenkin, Koyo Hoken, Rosai)."
+      ],
+      jamKerja: "07:00 – 17:00 JST (istirahat 120 menit). Libur Sabtu, Minggu, dan sesuai kalender perusahaan (114 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥270.000/bulan + tunjangan mengemudi ¥15.000/bulan (jika menyetir ke lokasi kerja). Total gaji kotor ¥285.000/bulan (bersih ±¥203.078/bulan).",
+      asrama: "Tersedia asrama lajang (rumah kayu perusahaan). Biaya air dan listrik sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Tukang Kayu / Daiku atau Pekerjaan Tanah / Dokou). Tidak ada syarat lisensi khusus."
     }
   },
   {
@@ -53,54 +157,6 @@ const KYUJIN_LIST = [
       gajiRinci: "Gaji kotor ¥260.000/bulan (upah per jam ¥1.131; estimasi 6 hari kerja, lembur 1 jam/hari, tunjangan malam 30 menit/hari). Gaji bersih (Tedori) ±¥210.000/bulan. Kenaikan gaji 1×/tahun (pekerja berprestasi bisa mencapai ¥400.000/bulan). Bonus: Tidak ada.",
       asrama: "Asrama lajang (kamar ±6 jou; kamar mandi, toilet, dan dapur bersama). Biaya sewa ¥5.000/bulan sudah termasuk listrik, air, dan gas. Dilengkapi perabot, elektronik, serta pinjaman sepeda. Jarak 2 menit jalan kaki ke lokasi kerja. Diantar senior ke supermarket 1×/minggu, dan tersedia pinjaman mobil gratis bagi pemilik SIM Jepang.",
       syaratLengkap: "Pria yang saat ini berdomisili di Jepang (Kokunai), kemampuan bahasa Jepang minimal setara JLPT N4, serta bahasa Inggris percakapan sehari-hari. Wajib mengikuti sesi konsultasi awal sebelum mensetsu."
-    }
-  },
-  {
-    id: "Pengolahan Makanan (Inshokuryo)",
-    kode: "Contoh Kyujin",
-    kategori: "indo",
-    gambar: "./images/kyujin-food.jpg",
-    status: "Buka Mensetsu",
-    prefektur: "Pref. [Isi Prefektur]",
-    judul: "Pengolahan Makanan (Inshokuryo)",
-    deskripsi: "Produksi & pengemasan makanan di pabrik bersih berstandar higienis Jepang.",
-    gaji: "¥180.000 – ¥200.000",
-    syarat: "SSW Makanan + JFT/N4",
-    target: "Indo & Jepang",
-    presetLokasi: "",
-    detail: {
-      poinUnggulan: [
-        "Bekerja di pabrik pengolahan/pengemasan makanan berstandar higienis Jepang.",
-        "Lingkungan kerja indoor dengan suhu ruangan terkontrol."
-      ],
-      jamKerja: "8 jam kerja/hari (shift pagi/siang menyesuaikan lini produksi), libur sesuai kalender perusahaan.",
-      gajiRinci: "Estimasi gaji pokok ¥180.000 – ¥200.000/bulan (belum termasuk lembur).",
-      asrama: "Tersedia apartemen/asrama perusahaan yang dibantu pengurusannya oleh TSK Job Team.",
-      syaratLengkap: "Memiliki sertifikat SSW Pengolahan Makanan + JFT-Basic A2 / JLPT N4 (atau Ex-Magang bidang terkait)."
-    }
-  },
-  {
-    id: "Perawat Lansia (Kaigo)",
-    kode: "Contoh Kyujin",
-    kategori: "indo",
-    gambar: "./images/kyujin-kaigo.jpg",
-    status: "Buka Mensetsu",
-    prefektur: "Pref. [Isi Prefektur]",
-    judul: "Perawat Lansia (Kaigo)",
-    deskripsi: "Pendampingan lansia di fasilitas panti modern dengan tunjangan shift lengkap.",
-    gaji: "¥190.000 – ¥220.000",
-    syarat: "SSW Kaigo + JFT/N4",
-    target: "Indo & Jepang",
-    presetLokasi: "",
-    detail: {
-      poinUnggulan: [
-        "Fasilitas panti lansia modern dengan dukungan tim & tunjangan shift malam.",
-        "Peluang karier jangka panjang hingga jenjang Kaigo Fukushishi."
-      ],
-      jamKerja: "Sistem shift (pagi, siang, malam) dengan hari libur teratur setiap bulan.",
-      gajiRinci: "Estimasi gaji pokok ¥190.000 – ¥220.000/bulan (belum termasuk tunjangan shift & lembur).",
-      asrama: "Apartemen disediakan dekat lokasi fasilitas kerja, dibantu pengurusan oleh TSK Job Team.",
-      syaratLengkap: "Memiliki sertifikat SSW Kaigo + JFT-Basic A2 / JLPT N4 + Sertifikat Bahasa Jepang Kaigo."
     }
   }
 ];
