@@ -4,6 +4,32 @@ const ADMIN_WHATSAPP = "6281234567890";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "Pertanian Naganegi (Saitama)",
+    kode: "Kyujin Pertanian • Saitama",
+    kategori: "jepang",
+    gambar: "./images/kyujin-pertanian-negi.jpg",
+    status: "Open • Kuota 1 Pria",
+    prefektur: "Miyoshi-machi, Saitama",
+    judul: "Pertanian Daun Bawang (Naganegi)",
+    deskripsi: "Budidaya dan panen daun bawang panjang (Naganegi) dengan kontrak langsung (Chokusetsu Koyou). Mulai kerja awal Feb 2027.",
+    gaji: "¥215.280 (¥1.196/jam)",
+    syarat: "Pria • Visa SSW Pertanian",
+    target: "Sudah di Jepang (Tenshoku)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    detail: {
+      poinUnggulan: [
+        "Budidaya dan panen hasil pertanian, terutama daun bawang panjang (Naganegi).",
+        "Kontrak langsung (Chokusetsu Koyou) di Iruma-gun, Miyoshi-machi, Saitama — dekat area Kanto/Tokyo.",
+        "Mulai bekerja awal Februari 2027 (kuota 1 orang pria, tanpa batasan usia).",
+        "Terdaftar jaminan sosial Kokumin Nenkin, Kokumin Kenko Hoken, dan asuransi kecelakaan kerja (Rosai)."
+      ],
+      jamKerja: "09:00 – 17:00 JST (dapat dikonsultasikan & menyesuaikan musim, istirahat sesuai aturan). Lembur ada (menyesuaikan musim). Libur ±1 hari/minggu.",
+      gajiRinci: "Gaji pokok ¥215.280/bulan (upah per jam ¥1.196 × jam kerja estimasi, sudah termasuk lembur tetap hingga total 180 jam kerja; sebelum potongan pajak wajib).",
+      asrama: "Tersedia tempat tinggal (detail lokasi menyusul). Biaya sewa tempat tinggal + listrik, air & gas: ¥32.000/bulan. Perlengkapan kerja (baju panjang, boots, topi, jas hujan, sarung tangan, kotak bekal, botol minum) disiapkan mandiri.",
+      syaratLengkap: "Pria yang sudah memegang visa Tokutei Ginou (SSW) bidang Pertanian (berdomisili di Jepang), cekatan/terampil, dan tinggi badan minimal 170 cm (dapat dikonsultasikan). Tanpa batasan usia."
+    }
+  },
+  {
     id: "#00193 - Peternakan Sapi Perah (Hokkaido)",
     kode: "Kyujin #00193",
     kategori: "jepang",

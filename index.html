@@ -468,7 +468,8 @@
 
       const filtered = KYUJIN_LIST
         .map((job, idx) => ({ ...job, originalIdx: idx }))
-        .filter((job) => filter === "all" || job.kategori === filter);
+        .filter((job) => filter === "all" || job.kategori === filter)
+        .slice(0, 3);
 
       grid.innerHTML = filtered.map((job) => `
         <div onclick="openKyujinModal(${job.originalIdx})" role="button" tabindex="0"
@@ -553,6 +554,25 @@
           <div class="text-xs font-extrabold uppercase tracking-wider text-brand-red mb-1.5">Syarat Kandidat</div>
           <p class="text-slate-700 leading-relaxed">${d.syaratLengkap}</p>
         </div>
+        ${Array.isArray(job.lampiran) && job.lampiran.length > 0 ? `
+        <div class="bg-white border border-brand-geppaku rounded-2xl p-4 sm:p-5 shadow-sm">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-navy mb-3">Lampiran Gambar &amp; Persyaratan (${job.lampiran.length})</div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            ${job.lampiran.map((item) => {
+              const src = typeof item === "string" ? item : item.src;
+              const caption = typeof item === "string" ? "Lampiran Kyujin" : (item.caption || "Lampiran Kyujin");
+              return `
+                <a href="${src}" target="_blank" rel="noopener noreferrer"
+                   class="group block rounded-xl overflow-hidden border border-slate-200 hover:border-brand-red transition bg-slate-50">
+                  <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+                    <img src="${src}" alt="${caption}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                  </div>
+                  <div class="px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 truncate">${caption}</div>
+                </a>
+              `;
+            }).join("")}
+          </div>
+        </div>` : ""}
       `;
 
       document.getElementById("modalApplyBtn").onclick = function () {
