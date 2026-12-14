@@ -4,6 +4,33 @@ const ADMIN_WHATSAPP = "6285692237050";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#14770 - Pembongkaran Bangunan, Pengelasan & Konstruksi (Kyoto)",
+    kode: "Kyujin #14770",
+    kategori: "indo",
+    gambar: "./images/kyujin-14770-demolition-kyoto.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Kyoto",
+    judul: "Pembongkaran Bangunan, Pengelasan & Konstruksi",
+    deskripsi: "Pembongkaran bangunan kayu, RC & interior (90%), scaffolding (10%), dan pengelasan di Kyoto. Gaji ¥285.000/bulan (bersih ~¥203.780).",
+    gaji: "¥285.000 (Bersih ~¥203.780)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Jenis pekerjaan meliputi pemasangan/pembongkaran scaffolding (10%), pembongkaran bangunan kayu, beton bertulang (RC), interior (90%), serta pengelasan (welding).",
+        "Jenis proyek berupa rumah tinggal dan apartemen bertingkat rendah di Prefektur Kyoto.",
+        "Gaji pokok ¥285.000/bulan dengan estimasi gaji bersih ¥203.780/bulan.",
+        "Terbuka untuk kandidat pemegang visa Tokutei Ginou (SSW) Konstruksi."
+      ],
+      jamKerja: "08:30 – 17:00 JST (istirahat 90 menit). Rata-rata lembur: 0 jam/bulan (sesuai informasi perusahaan).",
+      gajiRinci: "Gaji pokok ¥285.000/bulan (tunjangan: tidak ada). Total gaji ¥285.000/bulan (estimasi gaji bersih ¥203.780/bulan).",
+      asrama: "Biaya asrama, air, dan listrik belum dicantumkan secara terperinci dalam informasi lowongan.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi — Pembongkaran Bangunan, Pengelasan & Konstruksi (ID Lowongan: 14770)."
+    }
+  },
+  {
     id: "#14103 - Konstruksi Pembongkaran Bekisting (Chiba)",
     kode: "Kyujin #14103",
     kategori: "indo",
