@@ -4,6 +4,33 @@ const ADMIN_WHATSAPP = "6285692237050";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#15115 - Konstruksi Eksterior (Chiba & Tokyo)",
+    kode: "Kyujin #15115",
+    kategori: "indo",
+    gambar: "./images/kyujin-15115-exterior-chiba-tokyo.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Chiba & Tokyo",
+    judul: "Pekerja Konstruksi Eksterior",
+    deskripsi: "Pekerjaan konstruksi eksterior (100%) untuk bangunan baru & renovasi di Chiba & Tokyo. Total gaji ¥300.000/bulan (bersih ~¥219.490), libur 105 hari/tahun.",
+    gaji: "¥300.000 (Bersih ~¥219.490)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan konstruksi eksterior (100%) meliputi proyek pembangunan baru serta perbaikan/renovasi bangunan.",
+        "Jenis bangunan meliputi rumah tinggal, apartemen bertingkat rendah, kondominium, dan bangunan komersial di Chiba dan Tokyo.",
+        "Gaji pokok ¥280.000/bulan + tunjangan SIM ¥20.000/bulan (khusus pemilik SIM domestik). Total gaji ¥300.000/bulan (estimasi bersih ¥219.490/bulan).",
+        "Total hari libur tahunan mencapai 105 hari (Minggu, Golden Week, Tahun Baru, dan ketentuan perusahaan)."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 60 menit). Libur setiap hari Minggu, Golden Week, Libur Tahun Baru, dan hari libur perusahaan (total 105 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥280.000/bulan + tunjangan SIM ¥20.000/bulan (khusus pemegang SIM domestik sesuai ketentuan perusahaan). Total gaji ¥300.000/bulan (estimasi gaji bersih ¥219.490/bulan).",
+      asrama: "Biaya air dan listrik dibebankan sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi — Pekerja Konstruksi Eksterior (ID Lowongan: 15115)."
+    }
+  },
+  {
     id: "#14623 - Perawatan Lansia / Kaigo (Seluruh Jepang)",
     kode: "Kyujin #14623",
     kategori: "indo",
