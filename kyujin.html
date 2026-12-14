@@ -38,7 +38,10 @@
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='34.64' viewBox='0 0 60 34.64'%3E%3Cpath d='M15 0h20l10 17.32-10 17.32H15L5 17.32zM45 17.32h15M0 17.32h5' fill='none' stroke='%23E9E7EC' stroke-opacity='0.085' stroke-width='1'/%3E%3C/svg%3E");
     }
     .pattern-asanoha {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%230E2C40' stroke-opacity='0.06' stroke-width='1'%3E%3Ccircle cx='20' cy='20' r='20'/%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Ccircle cx='40' cy='0' r='20'/%3E%3Ccircle cx='0' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3C/g%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%230E2C40' stroke-opacity='0.055' stroke-width='1'%3E%3Ccircle cx='20' cy='20' r='20'/%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Ccircle cx='40' cy='0' r='20'/%3E%3Ccircle cx='0' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .pattern-card {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg stroke='%23114B73' stroke-opacity='0.045' stroke-width='0.9' fill='none'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath d='M24 0V48M0 24H48M0 0L48 48M48 0L0 48'/%3E%3C/g%3E%3C/svg%3E");
     }
   </style>
 </head>
@@ -81,8 +84,9 @@
       </a>
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
-          <span class="inline-block text-xs font-bold uppercase tracking-widest text-emerald-300 bg-emerald-500/15 border border-emerald-400/20 px-3 py-1 rounded-full mb-3">
-            Update Lowongan SSW
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-emerald-300 bg-emerald-500/15 border border-emerald-400/20 px-3 py-1 rounded-full mb-3">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Di-update Setiap Minggu</span>
           </span>
           <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Daftar Kyujin Aktif</h1>
           <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
@@ -150,7 +154,7 @@
       <img src="./images/logo-tsk-white.png" alt="Logo TSK Job Team" class="w-14 h-14 mx-auto mb-3 opacity-95" />
       <div class="font-extrabold text-white text-lg mb-1">TSK Job Team</div>
       <p>Tōroku Shien Kikan • Penyaluran &amp; Pendampingan Pekerja Tokutei Ginou (SSW) Jepang</p>
-      <p class="mt-2 text-slate-500">No. Registrasi TSK: [Isi Nomor Registrasi] • Alamat Kantor: [Isi Alamat di Jepang]</p>
+      <p class="mt-2 text-slate-500">Shinjuku Front Tower Lt. 28, 2-21-1 Kitashinjuku, Shinjuku-ku, Tokyo 169-0074, Jepang</p>
     </div>
   </footer>
 
@@ -227,7 +231,7 @@
       empty.classList.add("hidden");
       grid.innerHTML = filtered.map((job) => `
         <div onclick="openKyujinModal(${job.originalIdx})" role="button" tabindex="0"
-          class="cursor-pointer group rounded-2xl border border-brand-geppaku overflow-hidden hover:border-brand-navy hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white pattern-asanoha">
+          class="cursor-pointer group rounded-2xl border border-brand-geppaku overflow-hidden hover:border-brand-navy hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white pattern-card">
           <div>
             <div class="relative h-48 bg-slate-200 overflow-hidden">
               <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
@@ -348,7 +352,7 @@
       document.getElementById("closedCount").textContent = list.length;
 
       closedGrid.innerHTML = list.map((job) => `
-        <div class="rounded-2xl border border-brand-geppaku overflow-hidden bg-white/85 pattern-asanoha flex flex-col justify-between opacity-90">
+        <div class="rounded-2xl border border-brand-geppaku overflow-hidden bg-white/85 pattern-card flex flex-col justify-between opacity-90">
           <div>
             <div class="relative h-44 bg-slate-200 overflow-hidden">
               <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover grayscale-[55%]" />

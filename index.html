@@ -52,9 +52,13 @@
     .pattern-seigaiha {
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='34.64' viewBox='0 0 60 34.64'%3E%3Cpath d='M15 0h20l10 17.32-10 17.32H15L5 17.32zM45 17.32h15M0 17.32h5' fill='none' stroke='%23E9E7EC' stroke-opacity='0.085' stroke-width='1'/%3E%3C/svg%3E");
     }
-    /* Wagara Shippou (motif tujuh permata / lingkaran saling bertaut khas Jepang) untuk card & section terang */
+    /* Wagara Shippou (motif tujuh permata / lingkaran saling bertaut khas Jepang) untuk background terang */
     .pattern-asanoha {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%230E2C40' stroke-opacity='0.06' stroke-width='1'%3E%3Ccircle cx='20' cy='20' r='20'/%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Ccircle cx='40' cy='0' r='20'/%3E%3Ccircle cx='0' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3C/g%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%230E2C40' stroke-opacity='0.055' stroke-width='1'%3E%3Ccircle cx='20' cy='20' r='20'/%3E%3Ccircle cx='0' cy='0' r='20'/%3E%3Ccircle cx='40' cy='0' r='20'/%3E%3Ccircle cx='0' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    /* Wagara Asanoha (motif geometris daun rami Jepang) khusus untuk kartu kyujin */
+    .pattern-card {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg stroke='%23114B73' stroke-opacity='0.045' stroke-width='0.9' fill='none'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath d='M24 0V48M0 24H48M0 0L48 48M48 0L0 48'/%3E%3C/g%3E%3C/svg%3E");
     }
   </style>
 </head>
@@ -114,8 +118,8 @@
       <!-- Mini Stats -->
       <div class="mt-12 pt-8 border-t border-white/15 grid grid-cols-3 gap-4 max-w-xl mx-auto text-center">
         <div>
-          <div class="text-base sm:text-xl font-extrabold text-white">TSK Resmi</div>
-          <div class="text-xs text-slate-300 mt-0.5">No. Reg: [Isi No. Reg]</div>
+          <div class="text-base sm:text-xl font-extrabold text-white">Shinjuku, Tokyo</div>
+          <div class="text-xs text-slate-300 mt-0.5">Kantor Pusat Jepang</div>
         </div>
         <div>
           <div class="text-base sm:text-xl font-extrabold text-emerald-400">Indo &amp; Jepang</div>
@@ -144,9 +148,9 @@
         <div class="w-12 h-12 rounded-2xl bg-rose-50 text-brand-red flex items-center justify-center mb-5">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
         </div>
-        <h3 class="text-lg font-extrabold text-slate-900 mb-2">Penyaluran Kyujin Resmi</h3>
+        <h3 class="text-lg font-extrabold text-slate-900 mb-2">Penyaluran Kyujin Transparan</h3>
         <p class="text-sm text-slate-600 leading-relaxed">
-          Akses langsung ke perusahaan Jepang di berbagai prefektur dengan rincian gaji pokok, tunjangan, dan potongan yang transparan sejak awal.
+          Menjembatani perusahaan Jepang dan pencari kerja secara transparan dengan info loker berbiaya sangat rendah bahkan gratis biaya <em>job</em> (seperti bidang konstruksi).
         </p>
       </div>
 
@@ -154,9 +158,9 @@
         <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
         </div>
-        <h3 class="text-lg font-extrabold text-slate-900 mb-2">Pengurusan Dokumen &amp; Visa</h3>
+        <h3 class="text-lg font-extrabold text-slate-900 mb-2">Pengurusan Berkas &amp; Keberangkatan</h3>
         <p class="text-sm text-slate-600 leading-relaxed">
-          Bantuan administrasi pengajuan COE/visa SSW baru dari Indonesia maupun pengurusan pindah perusahaan (<em>Tenshoku</em>) di Imigrasi Jepang.
+          Untuk kandidat di Jepang (<em>Kokunai</em>), berkas kami urus langsung. Untuk kandidat dari Indonesia (<em>Kokugai</em>), tersedia rekomendasi LPK/SO mitra resmi.
         </p>
       </div>
 
@@ -184,22 +188,22 @@
         <!-- Card Indo -->
         <div class="relative overflow-hidden rounded-3xl p-7 sm:p-9 bg-gradient-to-br from-brand-navy to-brand-shikkoku text-white shadow-lg hover:shadow-xl transition pattern-seigaiha">
           <div class="inline-flex items-center gap-2 bg-rose-500/20 text-rose-300 text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
-            🇮🇩 Kandidat di Indonesia
+            🇮🇩 Kandidat di Indonesia (Kokugai)
           </div>
           <h3 class="text-xl sm:text-2xl font-extrabold mb-3">Tokutei Ginou (SSW) &amp; Ex-Magang</h3>
-          <p class="text-sm text-slate-300 mb-5">Untuk kandidat yang berada di Indonesia dan sudah memenuhi kualifikasi bahasa serta keterampilan.</p>
+          <p class="text-sm text-slate-300 mb-5">Tersedia rekomendasi LPK/SO mitra untuk proses keberangkatan resmi dari Indonesia.</p>
           <ul class="space-y-3 text-sm text-slate-200 mb-7">
             <li class="flex items-start gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-              <span>Memiliki sertifikat bahasa <strong>JFT-Basic A2</strong> atau <strong>JLPT N4</strong> (minimal).</span>
+              <span>Memiliki sertifikat <strong>JFT-Basic A2</strong> / <strong>JLPT N4</strong> &amp; <strong>Sertifikat SSW</strong> (atau eks-magang).</span>
             </li>
             <li class="flex items-start gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-              <span>Memiliki <strong>sertifikat keterampilan SSW</strong> sesuai bidang yang dilamar.</span>
+              <span>Dokumen wajib: <strong>CV, Pas Foto, JFT/N4, &amp; Sertifikat SSW</strong>.</span>
             </li>
             <li class="flex items-start gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-              <span>Atau <strong>Ex-Magang (Ex-Kenshusei)</strong> dengan surat keterangan tamat magang 3 tahun.</span>
+              <span>Untuk bidang konstruksi (eks-Jepang / <em>newcomer</em>), saat ini <strong>bebas biaya <em>job</em></strong>.</span>
             </li>
           </ul>
           <a href="./daftar.html?lokasi=Di+Indonesia" class="inline-flex items-center gap-2 text-sm font-bold text-rose-400 hover:gap-3 transition-all">
@@ -214,19 +218,19 @@
             🇯🇵 Sudah di Jepang (Kokunai)
           </div>
           <h3 class="text-xl sm:text-2xl font-extrabold mb-3">Tenshoku (Pindah Perusahaan) / Ganti Visa</h3>
-          <p class="text-sm text-slate-300 mb-5">Untuk WNI yang saat ini sudah tinggal di Jepang dan ingin mencari tempat kerja yang lebih baik.</p>
+          <p class="text-sm text-slate-300 mb-5">Berkas diurus langsung oleh tim TSK kami di Jepang tanpa perantara.</p>
           <ul class="space-y-3 text-sm text-slate-200 mb-7">
             <li class="flex items-start gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-              <span>Pekerja visa <strong>SSW aktif</strong> yang ingin pindah perusahaan (<em>tenshoku</em>).</span>
+              <span>Terbuka untuk pekerja <strong>SSW aktif</strong> (<em>tenshoku</em>) maupun eks-magang di Jepang.</span>
             </li>
             <li class="flex items-start gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-              <span>Eks-magang di Jepang yang akan melanjutkan ke visa <strong>Tokutei Ginou</strong>.</span>
+              <span>Dokumen wajib: <strong>CV, Zairyu Card, Pas Foto, SSW / Senmonkyuu, Sertifikat Bahasa, &amp; Paspor</strong>.</span>
             </li>
             <li class="flex items-start gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
-              <span>Dibantu pengurusan dokumen perubahan visa Imigrasi Jepang &amp; tempat tinggal baru.</span>
+              <span>Pendampingan perubahan visa di Imigrasi Jepang hingga tempat tinggal baru.</span>
             </li>
           </ul>
           <a href="./daftar.html?lokasi=Sudah+di+Jepang+(Tenshoku)" class="inline-flex items-center gap-2 text-sm font-bold text-amber-300 hover:gap-3 transition-all">
@@ -336,11 +340,22 @@
 
           <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden">
             <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-sm text-white">
-              <span>Apa saja pendampingan yang didapat saat di Jepang?</span>
+              <span>Apakah ada biaya penempatan / biaya job?</span>
               <span class="faq-icon text-lg leading-none text-slate-400">+</span>
             </button>
             <div class="faq-answer hidden px-5 pb-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Penjemputan bandara, pengurusan kontrak apartemen, pembukaan rekening bank, registrasi balai kota/asuransi, serta konsultasi berbahasa Indonesia selama bekerja.
+              Biaya tergantung masing-masing <em>kyujin</em> dengan tarif sangat rendah dan transparan. Khusus untuk eks-Jepang maupun <em>newcomer</em> bidang konstruksi saat ini <strong>tidak ada pungutan biaya job (gratis)</strong>, sedangkan biaya administrasi pribadi ditanggung masing-masing kandidat.
+            </div>
+          </div>
+
+          <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-bold text-sm text-white">
+              <span>Dokumen apa saja yang harus disiapkan?</span>
+              <span class="faq-icon text-lg leading-none text-slate-400">+</span>
+            </button>
+            <div class="faq-answer hidden px-5 pb-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <strong>Kokunai (di Jepang):</strong> CV, Zairyu Card, Pas Foto, SSW / Senmonkyuu, Sertifikat Bahasa, dan Paspor.<br />
+              <strong>Kokugai (di Indonesia):</strong> JFT-Basic A2 / N4, Sertifikat SSW, Pas Foto, dan CV.
             </div>
           </div>
 
@@ -394,7 +409,7 @@
       <img src="./images/logo-tsk-white.png" alt="Logo TSK Job Team" class="w-14 h-14 mx-auto mb-3 opacity-95" />
       <div class="font-extrabold text-white text-lg mb-1">TSK Job Team</div>
       <p>Tōroku Shien Kikan • Penyaluran &amp; Pendampingan Pekerja Tokutei Ginou (SSW) Jepang</p>
-      <p class="mt-2 text-slate-500">No. Registrasi TSK: [Isi Nomor Registrasi] • Alamat Kantor: [Isi Alamat di Jepang]</p>
+      <p class="mt-2 text-slate-500">Shinjuku Front Tower Lt. 28, 2-21-1 Kitashinjuku, Shinjuku-ku, Tokyo 169-0074, Jepang</p>
     </div>
   </footer>
 
@@ -448,7 +463,7 @@
 
       grid.innerHTML = filtered.map((job) => `
         <div onclick="openKyujinModal(${job.originalIdx})" role="button" tabindex="0"
-          class="cursor-pointer group rounded-2xl border border-brand-geppaku overflow-hidden hover:border-brand-navy hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white pattern-asanoha">
+          class="cursor-pointer group rounded-2xl border border-brand-geppaku overflow-hidden hover:border-brand-navy hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white pattern-card">
           <div>
             <div class="relative h-48 bg-slate-200 overflow-hidden">
               <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
