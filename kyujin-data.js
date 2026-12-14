@@ -4,6 +4,33 @@ const ADMIN_WHATSAPP = "6285692237050";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#14103 - Konstruksi Pembongkaran Bekisting (Chiba)",
+    kode: "Kyujin #14103",
+    kategori: "indo",
+    gambar: "./images/kyujin-14103-bekisting-chiba.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Chiba",
+    judul: "Konstruksi: Pembongkaran Bekisting",
+    deskripsi: "Pekerjaan pembongkaran bekisting (100%) pada proyek apartemen, gedung, dan fasilitas umum di Chiba. Total gaji ¥280.000/bulan.",
+    gaji: "¥280.000 (Bersih ~¥199.890)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pembongkaran bekisting (100%) pada proyek apartemen, gedung, serta fasilitas umum (sekolah & rumah sakit) di Chiba.",
+        "Total gaji kotor ¥280.000/bulan dengan estimasi gaji bersih ¥199.890/bulan.",
+        "Tersedia tunjangan kehadiran ¥5.000, tunjangan kinerja ¥5.000–¥30.000, dan tunjangan lembur tetap ¥36.300 (20 jam).",
+        "Terbuka untuk kandidat pemegang visa Tokutei Ginou (SSW) Konstruksi."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 140 menit). Libur hari Minggu dan hari libur ketentuan perusahaan (total 75 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥233.700/bulan + tunjangan kehadiran ¥5.000 + tunjangan kinerja ¥5.000–¥30.000 + tunjangan lembur tetap ¥36.300 (20 jam). Total gaji ¥280.000/bulan (estimasi gaji bersih ¥199.890/bulan).",
+      asrama: "Biaya asrama belum dicantumkan. Biaya air, listrik, gas, dan komunikasi dipotong sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi — Pekerja Pembongkaran Bekisting (ID Lowongan: 14103)."
+    }
+  },
+  {
     id: "#14639 - Restoran & Jasa Makanan (Gifu)",
     kode: "Kyujin #14639",
     kategori: "indo",
