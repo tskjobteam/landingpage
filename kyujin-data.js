@@ -4,6 +4,34 @@ const ADMIN_WHATSAPP = "6285692237050";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#00193 - Peternakan Sapi Perah (Hokkaido)",
+    kode: "Kyujin #00193",
+    urgent: true,
+    kategori: "jepang",
+    gambar: "./images/kyujin-rakunou.jpg",
+    status: "🔥 URGENT • Kuota 2 Pria",
+    prefektur: "Kamikawa-gun, Hokkaido",
+    judul: "Peternakan Sapi Perah (Rakunou)",
+    deskripsi: "Peternakan modern (900 ekor sapi, mesin perah & robot). Asrama ¥5.000/bln (include listrik/air/gas) + support SSW 2.",
+    gaji: "¥260.000 (Bersih ~¥210.000)",
+    syarat: "N4 + B. Inggris dasar",
+    gender: "Pria",
+    target: "Sudah di Jepang (Kokunai)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    detail: {
+      poinUnggulan: [
+        "Peternakan sapi perah skala besar (900 ekor sapi, pemerahan ±420 ekor/hari).",
+        "Tersedia dukungan jalur karier ke visa Tokutei Ginou 2 (SSW Tipe 2).",
+        "Sebagian besar pekerjaan sudah menggunakan mesin (milking parlor & robot menyusui anak sapi).",
+        "Kuota 2 orang pria (terbuka untuk WNI, jadwal masuk kerja fleksibel)."
+      ],
+      jamKerja: "05:00 – 19:00 JST (total istirahat 300 menit / 5 jam di tengah hari). Libur 1 hari/minggu serta cuti berbayar (Yukyu) 10 hari di tahun pertama.",
+      gajiRinci: "Gaji kotor ¥260.000/bulan (upah per jam ¥1.131; estimasi 6 hari kerja, lembur 1 jam/hari, tunjangan malam 30 menit/hari). Gaji bersih (Tedori) ±¥210.000/bulan. Kenaikan gaji 1×/tahun (pekerja berprestasi bisa mencapai ¥400.000/bulan). Bonus: Tidak ada.",
+      asrama: "Asrama lajang (kamar ±6 jou; kamar mandi, toilet, dan dapur bersama). Biaya sewa ¥5.000/bulan sudah termasuk listrik, air, dan gas. Dilengkapi perabot, elektronik, serta pinjaman sepeda. Jarak 2 menit jalan kaki ke lokasi kerja. Diantar senior ke supermarket 1×/minggu, dan tersedia pinjaman mobil gratis bagi pemilik SIM Jepang.",
+      syaratLengkap: "Pria yang saat ini berdomisili di Jepang (Kokunai), kemampuan bahasa Jepang minimal setara JLPT N4, serta bahasa Inggris percakapan sehari-hari. Wajib mengikuti sesi konsultasi awal sebelum mensetsu."
+    }
+  },
+  {
     id: "#15115 - Konstruksi Eksterior (Chiba & Tokyo)",
     kode: "Kyujin #15115",
     kategori: "indo",
@@ -352,33 +380,6 @@ const KYUJIN_LIST = [
       gajiRinci: "Gaji pokok ¥270.000/bulan + tunjangan mengemudi ¥15.000/bulan (jika menyetir ke lokasi kerja). Total gaji kotor ¥285.000/bulan (bersih ±¥203.078/bulan).",
       asrama: "Tersedia asrama lajang (rumah kayu perusahaan). Biaya air dan listrik sesuai pemakaian aktual.",
       syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Tukang Kayu / Daiku atau Pekerjaan Tanah / Dokou). Tidak ada syarat lisensi khusus."
-    }
-  },
-  {
-    id: "#00193 - Peternakan Sapi Perah (Hokkaido)",
-    kode: "Kyujin #00193",
-    kategori: "jepang",
-    gambar: "./images/kyujin-rakunou.jpg",
-    status: "Open • Kuota 2 Pria",
-    prefektur: "Kamikawa-gun, Hokkaido",
-    judul: "Peternakan Sapi Perah (Rakunou)",
-    deskripsi: "Peternakan modern (900 ekor sapi, mesin perah & robot). Asrama ¥5.000/bln (include listrik/air/gas) + support SSW 2.",
-    gaji: "¥260.000 (Bersih ~¥210.000)",
-    syarat: "N4 + B. Inggris dasar",
-    gender: "Pria",
-    target: "Sudah di Jepang (Kokunai)",
-    presetLokasi: "Sudah di Jepang (Tenshoku)",
-    detail: {
-      poinUnggulan: [
-        "Peternakan sapi perah skala besar (900 ekor sapi, pemerahan ±420 ekor/hari).",
-        "Tersedia dukungan jalur karier ke visa Tokutei Ginou 2 (SSW Tipe 2).",
-        "Sebagian besar pekerjaan sudah menggunakan mesin (milking parlor & robot menyusui anak sapi).",
-        "Kuota 2 orang pria (terbuka untuk WNI, jadwal masuk kerja fleksibel)."
-      ],
-      jamKerja: "05:00 – 19:00 JST (total istirahat 300 menit / 5 jam di tengah hari). Libur 1 hari/minggu serta cuti berbayar (Yukyu) 10 hari di tahun pertama.",
-      gajiRinci: "Gaji kotor ¥260.000/bulan (upah per jam ¥1.131; estimasi 6 hari kerja, lembur 1 jam/hari, tunjangan malam 30 menit/hari). Gaji bersih (Tedori) ±¥210.000/bulan. Kenaikan gaji 1×/tahun (pekerja berprestasi bisa mencapai ¥400.000/bulan). Bonus: Tidak ada.",
-      asrama: "Asrama lajang (kamar ±6 jou; kamar mandi, toilet, dan dapur bersama). Biaya sewa ¥5.000/bulan sudah termasuk listrik, air, dan gas. Dilengkapi perabot, elektronik, serta pinjaman sepeda. Jarak 2 menit jalan kaki ke lokasi kerja. Diantar senior ke supermarket 1×/minggu, dan tersedia pinjaman mobil gratis bagi pemilik SIM Jepang.",
-      syaratLengkap: "Pria yang saat ini berdomisili di Jepang (Kokunai), kemampuan bahasa Jepang minimal setara JLPT N4, serta bahasa Inggris percakapan sehari-hari. Wajib mengikuti sesi konsultasi awal sebelum mensetsu."
     }
   }
 ];

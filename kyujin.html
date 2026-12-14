@@ -231,12 +231,12 @@
       empty.classList.add("hidden");
       grid.innerHTML = filtered.map((job) => `
         <div onclick="openKyujinModal(${job.originalIdx})" role="button" tabindex="0"
-          class="cursor-pointer group rounded-2xl border border-brand-geppaku overflow-hidden hover:border-brand-navy hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white pattern-card">
+          class="cursor-pointer group rounded-2xl border ${job.urgent ? "border-brand-red/60 ring-1 ring-brand-red/20" : "border-brand-geppaku"} overflow-hidden hover:border-brand-navy hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between bg-white pattern-card">
           <div>
             <div class="relative h-48 bg-slate-200 overflow-hidden">
               <img src="${job.gambar}" alt="${job.judul}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
-              <span class="absolute top-3 left-3 bg-emerald-500 text-white text-xs font-bold px-2.5 py-1 rounded-lg shadow-sm">${job.status}</span>
+              <span class="absolute top-3 left-3 ${job.urgent ? "bg-brand-red animate-pulse" : "bg-emerald-500"} text-white text-xs font-bold px-2.5 py-1 rounded-lg shadow-sm">${job.status}</span>
               <img src="./images/logo-tsk-white.png" alt="" aria-hidden="true" class="absolute top-2.5 right-2.5 w-10 h-10 opacity-80 drop-shadow-md pointer-events-none select-none" />
               <span class="absolute bottom-3 left-3 text-white text-xs font-semibold flex items-center gap-1">📍 ${job.prefektur}</span>
             </div>
@@ -267,7 +267,9 @@
 
       document.getElementById("modalGambar").src = job.gambar;
       document.getElementById("modalKode").textContent = job.kode;
-      document.getElementById("modalStatus").textContent = job.status;
+      const modalStatusEl = document.getElementById("modalStatus");
+      modalStatusEl.textContent = job.status;
+      modalStatusEl.className = `${job.urgent ? "bg-brand-red" : "bg-emerald-600"} text-white text-xs font-bold px-2.5 py-0.5 rounded-md`;
       document.getElementById("modalJudul").textContent = job.judul;
       document.getElementById("modalLokasi").textContent = `📍 ${job.prefektur} • ${job.gender || "Pria / Wanita"} • Target: ${job.target}`;
 
