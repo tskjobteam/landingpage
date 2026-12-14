@@ -4,6 +4,33 @@ const ADMIN_WHATSAPP = "6285692237050";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#14623 - Perawatan Lansia / Kaigo (Seluruh Jepang)",
+    kode: "Kyujin #14623",
+    kategori: "indo",
+    gambar: "./images/kyujin-14623-kaigo-japan.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Seluruh Jepang (Info saat proses)",
+    judul: "Perawatan Lansia (Kaigo)",
+    deskripsi: "Bidang Perawatan Lansia (Kaigo) penempatan seluruh Jepang dengan sistem shift bulanan. Total gaji ¥241.440/bulan (bersih ~¥151.543).",
+    gaji: "¥241.440 (Bersih ~¥151.543)",
+    syarat: "SSW Kaigo + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Bidang Perawatan Lansia (Kaigo) dengan penempatan di seluruh Jepang (informasi lokasi rinci diberikan saat proses).",
+        "Total gaji kotor ¥241.440/bulan (gaji pokok ¥209.740/bulan + tunjangan sesuai lampiran perusahaan) dengan estimasi gaji bersih ¥151.543/bulan.",
+        "Menggunakan sistem jam kerja variabel berdasarkan periode satu bulan dengan pembagian shift teratur.",
+        "Terbuka untuk kandidat pemegang visa Tokutei Ginou (SSW) Kaigo."
+      ],
+      jamKerja: "Sistem jam kerja variabel bulanan (Henkei Roudou Jikansei). Contoh shift: Shift 1 (08:00–17:00), Shift 2 (09:00–18:00), Shift 3 (09:30–18:30) sesuai ketentuan perusahaan.",
+      gajiRinci: "Gaji pokok ¥209.740/bulan + tunjangan sesuai rincian lampiran perusahaan. Total gaji ¥241.440/bulan (estimasi gaji bersih ¥151.543/bulan).",
+      asrama: "Biaya asrama dan utilitas belum dirinci dalam informasi lowongan.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Perawatan Lansia / Kaigo (ID Lowongan: 14623)."
+    }
+  },
+  {
     id: "#14770 - Pembongkaran Bangunan, Pengelasan & Konstruksi (Kyoto)",
     kode: "Kyujin #14770",
     kategori: "indo",
