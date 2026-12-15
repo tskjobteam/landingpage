@@ -32,6 +32,33 @@ const KYUJIN_LIST = [
     }
   },
   {
+    id: "#14784 - Sopir Truk / Transportasi (Miyagi)",
+    kode: "Kyujin #14784",
+    kategori: "jepang",
+    gambar: "./images/kyujin-14784-truck-miyagi.jpg",
+    status: "Open • Khusus di Jepang",
+    prefektur: "Miyagi",
+    judul: "Sopir Truk / Transportasi (Miyagi)",
+    deskripsi: "Sopir Truk (Direct Employment) di Miyagi. Gaji kotor ¥284.386/bln (bersih ~¥237.414), bonus 2×/tahun, kenaikan gaji & pesangon, libur 106 hari/tahun.",
+    gaji: "¥284.386 (Bersih ~¥237.414)",
+    syarat: "SSW Transportasi + Kokunai",
+    gender: "Pria / Wanita",
+    target: "Sudah di Jepang (Kokunai)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    detail: {
+      poinUnggulan: [
+        "Posisi Sopir Truk (Truck) dengan kontrak kerja langsung (Direct Employment) di Miyagi / area Tohoku.",
+        "Gaji pokok ¥178.707/bulan + tunjangan lembur tetap ¥105.679/bulan (71 jam) = Total ¥284.386/bulan (estimasi bersih ¥237.414/bulan).",
+        "Bonus 2× setahun, kenaikan gaji 1×/tahun, serta tersedia uang pesangon sesuai ketentuan perusahaan.",
+        "Asuransi sosial lengkap (Kesehatan, Pensiun Karyawan, Ketenagakerjaan, Kecelakaan Kerja); gaji dibayarkan setiap tanggal 22."
+      ],
+      jamKerja: "Shift tetap 8 jam/hari (istirahat 60 menit) — dapat memilih salah satu: ① 03:00–12:00, ② 08:00–17:00, ③ 15:00–00:00, ④ 18:00–03:00, atau ⑤ 22:00–07:00 JST. Libur 2 hari/minggu (106 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥178.707/bulan (¥1.034/jam) + tunjangan lembur tetap ¥105.679/bulan (71 jam, termasuk kerja malam 55 jam). Total gaji kotor ¥284.386/bulan (estimasi gaji bersih ¥237.414/bulan). Bonus 2×/tahun, kenaikan gaji 1×/tahun, dan uang pesangon.",
+      asrama: "Tersedia pengaturan tempat tinggal (sekitar ¥30.000/bulan + utilitas ¥15.000/bulan di cabang terkait; biaya listrik, air, gas & makan ditanggung sesuai pemakaian aktual).",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Transportasi / Sopir Truk yang saat ini sudah berada di Jepang / Kokunai (ID Lowongan: 14784)."
+    }
+  },
+  {
     id: "#00194 - Pertanian Cocok Tanam Vegecoop (Tokyo)",
     kode: "Kyujin #00194",
     kategori: "indo",
