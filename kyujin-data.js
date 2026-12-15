@@ -61,9 +61,10 @@ const KYUJIN_LIST = [
   {
     id: "#00194 - Pertanian Cocok Tanam Vegecoop (Tokyo)",
     kode: "Kyujin #00194",
+    urgent: true,
     kategori: "indo",
     gambar: "./images/kyujin-pertanian-negi.jpg",
-    status: "Open • Bisa dari Indonesia",
+    status: "🔥 URGENT • Bisa dari Indonesia",
     prefektur: "Chuo-ku, Tsukiji, Tokyo",
     judul: "Pertanian / Cocok Tanam (Vegecoop, Inc.)",
     deskripsi: "Bidang Pertanian (Cocok Tanam) di Chuo-ku, Tsukiji, Tokyo bersama Vegecoop, Inc. Gaji pokok ¥1.000/jam (kotor ±¥200.000/bln, bersih ±¥138.698/bln).",
