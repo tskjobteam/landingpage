@@ -32,6 +32,141 @@ const KYUJIN_LIST = [
     }
   },
   {
+    id: "#15119 - Pembuatan Kapal & Pengelasan Pipa (Nagasaki)",
+    kode: "Kyujin #15119",
+    kategori: "indo",
+    gambar: "./images/kyujin-14884-shipbuilding-nagasaki.jpg",
+    status: "NEW! • Bisa dari Indonesia",
+    prefektur: "Nagasaki",
+    judul: "Pembuatan Kapal & Pengelasan Pipa",
+    deskripsi: "Pekerjaan pembuatan kapal di Nagasaki: 60% pengelasan pipa semi-otomatis, 30% pekerjaan besi, 10% pengangkatan derek. Gaji ¥207.675/bln (bersih ~¥144.497).",
+    gaji: "¥207.675 (Bersih ~¥144.497)",
+    syarat: "SSW Perkapalan + JFT/N4",
+    gender: "Pria",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Bidang Pembuatan Kapal & Industri Kelautan: 60% pengelasan pipa (100% semi-otomatis), 30% pekerjaan besi, dan 10% pengangkatan di bawah derek.",
+        "Lingkungan kerja nyaman dengan rekan-rekan senior dari Indonesia.",
+        "Semua peralatan dan pakaian kerja disediakan oleh perusahaan.",
+        "Terbuka untuk kandidat dari Indonesia maupun yang sudah berada di Jepang."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 95 menit). Libur setiap hari Minggu sesuai kalender tahunan (total 85 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥207.675/bulan (estimasi gaji bersih ¥144.497/bulan). Terdaftar asuransi pensiun karyawan, kesehatan, ketenagakerjaan, dan kompensasi pekerja.",
+      asrama: "Pengaturan tempat tinggal bersama tersedia. Biaya air dan listrik ditanggung sesuai pemakaian aktual. Semua peralatan dan pakaian kerja disediakan.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Pembuatan Kapal & Kelautan — Pembuatan Kapal & Pengelasan Pipa (ID Lowongan: 15119)."
+    }
+  },
+  {
+    id: "#15133 - Pemasangan Ubin / Tairu (Tokyo & Kanagawa)",
+    kode: "Kyujin #15133",
+    kategori: "indo",
+    gambar: "./images/kyujin-15115-exterior-chiba-tokyo.jpg",
+    status: "NEW! • Bisa dari Indonesia",
+    prefektur: "Tokyo & Kanagawa",
+    judul: "Konstruksi Pemasangan Ubin (Tairu)",
+    deskripsi: "Pemasangan ubin/keramik dinding luar (100% ubin) untuk rumah tinggal, apartemen, kondominium & toko di Tokyo & Kanagawa. Gaji ¥300.000/bln (bersih ~¥220.630).",
+    gaji: "¥300.000 (Bersih ~¥220.630)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pemasangan ubin / pelapis keramik dinding luar (100% pekerjaan ubin).",
+        "Lokasi proyek di Tokyo dan Kanagawa (bangunan baru, rumah tinggal, apartemen rendah, kondominium, dan toko).",
+        "Gaji pokok ¥300.000/bulan (estimasi gaji bersih ¥220.630/bulan).",
+        "Terbuka untuk kandidat dari Indonesia maupun yang sudah berada di Jepang."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Libur hari Minggu, Golden Week, Tahun Baru, Obon, dan hari libur perusahaan (total 68 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥300.000/bulan (estimasi gaji bersih ¥220.630/bulan). Terdaftar asuransi pensiun karyawan, ketenagakerjaan, dan kompensasi pekerja.",
+      asrama: "Pengaturan tempat tinggal bersama tersedia. Biaya air dan listrik ditanggung sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi — Pemasangan Ubin / Tairu (ID Lowongan: 15133)."
+    }
+  },
+  {
+    id: "#15125 - Pengecatan Bangunan (Saitama)",
+    kode: "Kyujin #15125",
+    kategori: "indo",
+    gambar: "./images/kyujin-14518-construction-saitama.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Saitama",
+    judul: "Konstruksi Pengecatan Bangunan",
+    deskripsi: "Pekerjaan pengecatan bangunan 100% (proyek baru & renovasi rumah, gedung, pabrik, sekolah) di Saitama. Total gaji ¥306.000/bln (bersih ~¥209.534).",
+    gaji: "¥306.000 (Bersih ~¥209.534)",
+    syarat: "SSW Konstruksi + JFT/N4 + SIM AT",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pengecatan bangunan (100% cat) untuk konstruksi baru dan renovasi di Prefektur Saitama.",
+        "Mencakup rumah tinggal, apartemen, kondominium, gedung, pabrik, gudang, dan sekolah.",
+        "Gaji pokok ¥286.000 + tunjangan pengemudi ¥10.000 + tunjangan kehadiran penuh ¥10.000 (total ¥306.000/bulan, bersih ~¥209.534).",
+        "Tersedia kenaikan gaji; seluruh peralatan dan pakaian kerja disediakan."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Libur setiap hari Minggu sesuai jadwal perusahaan (total 68 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥286.000/bulan + tunjangan pengemudi ¥10.000/bulan + tunjangan kehadiran penuh ¥10.000/bulan. Total gaji ¥306.000/bulan (estimasi gaji bersih ¥209.534/bulan). Tersedia kenaikan gaji.",
+      asrama: "Pengaturan tempat tinggal bersama tersedia. Biaya air dan listrik ditanggung sesuai pemakaian aktual. Semua peralatan dan pakaian kerja disediakan.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi — Pengecatan Bangunan, memiliki SIM standar Jepang AT (ID Lowongan: 15125)."
+    }
+  },
+  {
+    id: "#15109 - Pembongkaran Bangunan (Area Kanto)",
+    kode: "Kyujin #15109",
+    kategori: "indo",
+    gambar: "./images/kyujin-14770-demolition-kyoto.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Saitama, Chiba, Tokyo, Kanagawa",
+    judul: "Konstruksi Pembongkaran Bangunan",
+    deskripsi: "Pekerjaan pembongkaran bangunan (100%) di area Kanto. Gaji ¥300.000/bln (bersih ~¥219.580), libur Sabtu–Minggu & hari nasional (126 hari/tahun).",
+    gaji: "¥300.000 (Bersih ~¥219.580)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pembongkaran bangunan (100%) di area Kanto (Saitama, Chiba, Tokyo, Kanagawa).",
+        "Hari libur sangat banyak: total 126 hari/tahun (Sabtu, Minggu, hari libur nasional, dan Tahun Baru).",
+        "Gaji pokok ¥300.000/bulan (estimasi gaji bersih ¥219.580/bulan) dengan kesempatan kenaikan gaji.",
+        "Seluruh peralatan dan pakaian kerja disediakan oleh perusahaan."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Libur hari Sabtu, Minggu, hari libur nasional, serta akhir tahun dan Tahun Baru (total 126 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥300.000/bulan (estimasi gaji bersih ¥219.580/bulan). Tersedia kenaikan gaji. Terdaftar asuransi pensiun, kesehatan, ketenagakerjaan, dan kompensasi pekerja.",
+      asrama: "Pengaturan tempat tinggal bersama tersedia. Biaya air dan listrik ditanggung sesuai pemakaian aktual. Semua peralatan dan pakaian kerja disediakan.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi — Pembongkaran Bangunan (ID Lowongan: 15109)."
+    }
+  },
+  {
+    id: "#15122 - Pembongkaran Bangunan Gaji Tinggi (Tokyo & Kanagawa)",
+    kode: "Kyujin #15122",
+    kategori: "jepang",
+    gambar: "./images/kyujin-15026-construction-highpay.jpg",
+    status: "Open • Khusus di Jepang",
+    prefektur: "Tokyo & Kanagawa",
+    judul: "Konstruksi Pembongkaran (Gaji Tinggi)",
+    deskripsi: "Pekerjaan pembongkaran bangunan (100%) di Tokyo & Kanagawa khusus kandidat di Jepang. Total gaji ¥330.000/bln (bersih ~¥242.480).",
+    gaji: "¥330.000 (Bersih ~¥242.480)",
+    syarat: "SSW Konstruksi + Kokunai",
+    gender: "Pria",
+    target: "Sudah di Jepang (Kokunai)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pembongkaran bangunan (100%) di Tokyo dan Kanagawa untuk rumah, apartemen, gedung, pabrik, dan gudang.",
+        "Gaji pokok ¥300.000/bulan + tunjangan pengemudi ¥30.000/bulan (atau ¥50.000 untuk SIM ukuran sedang). Total gaji ¥330.000/bulan.",
+        "Estimasi gaji bersih (Tedori) mencapai ±¥242.480/bulan.",
+        "Semua peralatan dan pakaian kerja disediakan oleh perusahaan."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Libur hari Minggu, hari libur nasional, dan hari libur perusahaan (total 77 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥300.000/bulan + tunjangan pengemudi ¥30.000/bulan (SIM semi-menengah) atau ¥50.000/bulan (SIM ukuran sedang). Total gaji ¥330.000/bulan (estimasi bersih ¥242.480/bulan).",
+      asrama: "Pengaturan tempat tinggal bersama tersedia. Biaya air dan listrik ditanggung sesuai pemakaian aktual. Semua peralatan dan pakaian kerja disediakan.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi yang saat ini sudah berada di Jepang / Kokunai (ID Lowongan: 15122)."
+    }
+  },
+  {
     id: "#15115 - Konstruksi Eksterior (Chiba & Tokyo)",
     kode: "Kyujin #15115",
     kategori: "indo",
