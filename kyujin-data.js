@@ -32,6 +32,60 @@ const KYUJIN_LIST = [
     }
   },
   {
+    id: "#00194 - Pertanian Cocok Tanam Vegecoop (Tokyo)",
+    kode: "Kyujin #00194",
+    kategori: "indo",
+    gambar: "./images/kyujin-pertanian-negi.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Chuo-ku, Tsukiji, Tokyo",
+    judul: "Pertanian / Cocok Tanam (Vegecoop, Inc.)",
+    deskripsi: "Bidang Pertanian (Cocok Tanam) di Chuo-ku, Tsukiji, Tokyo bersama Vegecoop, Inc. Gaji pokok ¥1.000/jam (kotor ±¥200.000/bln, bersih ±¥138.698/bln).",
+    gaji: "¥200.000 (Bersih ~¥138.698)",
+    syarat: "SSW Pertanian + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Bekerja di perusahaan pertanian Vegecoop, Inc. berlokasi di Chuo-ku, Tsukiji, Tokyo.",
+        "Kontrak dapat diperbarui (peluang kontrak jangka panjang) dengan kenaikan gaji 1× setahun (April, ¥10–¥50/jam sesuai kinerja).",
+        "Asuransi lengkap (Kesehatan, Ketenagakerjaan, Kecelakaan Kerja & Pensiun) serta gaji ditransfer langsung ke rekening bank.",
+        "Terbuka untuk Pria & Wanita, baik dari Indonesia maupun yang sudah berada di Jepang."
+      ],
+      jamKerja: "05:00 – 18:00 JST (8 jam kerja/hari, istirahat 60 menit). Hari kerja 6 hari/minggu (25 hari/bulan). Libur 65 hari/tahun (sesuai shift) + cuti tahunan berbayar 10 hari (setelah 6 bulan).",
+      gajiRinci: "Gaji pokok ¥1.000/jam (perkiraan gaji kotor ±¥200.000/bulan). Perkiraan gaji bersih (Take Home Pay) ±¥138.698/bulan setelah potongan pajak, asuransi, tempat tinggal ±¥18.000 & utilitas ±¥7.000.",
+      asrama: "Tempat tinggal / asrama tersedia (potongan sewa ±¥18.000/bulan & utilitas ±¥7.000/bulan).",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Pertanian (Cocok Tanam), memiliki sertifikat SSW Pertanian serta JFT-Basic A2 atau JLPT N4. Terbuka untuk Pria dan Wanita (Indonesia & Jepang)."
+    }
+  },
+  {
+    id: "#14880 - Pemasangan Ubin / Keramik Tairu (Gifu, Aichi, Mie)",
+    kode: "Kyujin #14880",
+    kategori: "indo",
+    gambar: "./images/kyujin-14880-tairu-chubu.jpg",
+    status: "Open • Bisa dari Indonesia",
+    prefektur: "Gifu, Aichi, Mie",
+    judul: "Konstruksi Pemasangan Ubin / Keramik (Tairu)",
+    deskripsi: "Pemasangan ubin/keramik dinding luar (100% ubin) & kedap air di Gifu, Aichi, Mie. Gaji pokok ¥270.000/bln (bersih ~¥190.223), asrama ¥5.000/bln (1 kamar/orang).",
+    gaji: "¥270.000 (Bersih ~¥190.223)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan pemasangan ubin / pelapis keramik dinding luar (100% ubin) dan konstruksi kedap air.",
+        "Proyek meliputi konstruksi baru, perbaikan (renovasi), kondominium, ruang penyewa, dan toko di Gifu, Aichi, Mie.",
+        "Asrama sangat hemat: biaya sewa hanya ¥5.000/bulan dengan fasilitas 1 kamar per orang.",
+        "Terdaftar Asosiasi Asuransi Kesehatan Jepang (Kesehatan, Pensiun Karyawan, Ketenagakerjaan, Kecelakaan Kerja)."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 60 menit). Libur hari Minggu, hari libur nasional, Golden Week, liburan musim panas, Obon, dan Tahun Baru (total 105 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥270.000/bulan (estimasi gaji bersih ¥190.223/bulan). Terdaftar asuransi lengkap.",
+      asrama: "Asrama tersedia dengan biaya sewa ¥5.000/bulan, 1 kamar per orang.",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi — Pemasangan Ubin / Keramik (Tairu) (ID Lowongan: 14880). Terbuka untuk Pria & Wanita dari Indonesia maupun Jepang."
+    }
+  },
+  {
     id: "#15119 - Pembuatan Kapal & Pengelasan Pipa (Nagasaki)",
     kode: "Kyujin #15119",
     kategori: "indo",
