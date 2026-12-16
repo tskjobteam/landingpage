@@ -34,10 +34,9 @@ const KYUJIN_LIST = [
   {
     id: "#SSW-16 - Budidaya Tomat Greenhouse (Aomori)",
     kode: "Kyujin #SSW-16",
-    urgent: true,
     kategori: "indo",
     gambar: "./images/kyujin-tomat-aomori.jpg",
-    status: "🔥 URGENT • Kuota 2 Wanita",
+    status: "Open • Kuota 2 Wanita",
     prefektur: "Aomori, Jepang",
     judul: "Pertanian Budidaya Tomat (Greenhouse)",
     deskripsi: "Budidaya tomat di greenhouse (Aomori). Gaji pokok ¥188.934/bln (bersih ~¥142.292), upah ¥1.090/jam. Mensetsu offline 19 Desember (CV maks 17 Desember).",
