@@ -32,34 +32,6 @@ const KYUJIN_LIST = [
     }
   },
   {
-    id: "#00194 - Pertanian Cocok Tanam Vegecoop (Tokyo)",
-    kode: "Kyujin #00194",
-    urgent: true,
-    kategori: "indo",
-    gambar: "./images/kyujin-pertanian-negi.jpg",
-    status: "🔥 URGENT • Bisa dari Indonesia",
-    prefektur: "Chuo-ku, Tsukiji, Tokyo",
-    judul: "Pertanian / Cocok Tanam (Vegecoop, Inc.)",
-    deskripsi: "Bidang Pertanian (Cocok Tanam) di Chuo-ku, Tsukiji, Tokyo bersama Vegecoop, Inc. Gaji pokok ¥1.000/jam (kotor ±¥200.000/bln, bersih ±¥138.698/bln).",
-    gaji: "¥200.000 (Bersih ~¥138.698)",
-    syarat: "SSW Pertanian + JFT/N4",
-    gender: "Pria / Wanita",
-    target: "Indo & Jepang",
-    presetLokasi: "",
-    detail: {
-      poinUnggulan: [
-        "Bekerja di perusahaan pertanian Vegecoop, Inc. berlokasi di Chuo-ku, Tsukiji, Tokyo.",
-        "Kontrak dapat diperbarui (peluang kontrak jangka panjang) dengan kenaikan gaji 1× setahun (April, ¥10–¥50/jam sesuai kinerja).",
-        "Asuransi lengkap (Kesehatan, Ketenagakerjaan, Kecelakaan Kerja & Pensiun) serta gaji ditransfer langsung ke rekening bank.",
-        "Terbuka untuk Pria & Wanita, baik dari Indonesia maupun yang sudah berada di Jepang."
-      ],
-      jamKerja: "05:00 – 18:00 JST (8 jam kerja/hari, istirahat 60 menit). Hari kerja 6 hari/minggu (25 hari/bulan). Libur 65 hari/tahun (sesuai shift) + cuti tahunan berbayar 10 hari (setelah 6 bulan).",
-      gajiRinci: "Gaji pokok ¥1.000/jam (perkiraan gaji kotor ±¥200.000/bulan). Perkiraan gaji bersih (Take Home Pay) ±¥138.698/bulan setelah potongan pajak, asuransi, tempat tinggal ±¥18.000 & utilitas ±¥7.000.",
-      asrama: "Tempat tinggal / asrama tersedia (potongan sewa ±¥18.000/bulan & utilitas ±¥7.000/bulan).",
-      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Pertanian (Cocok Tanam), memiliki sertifikat SSW Pertanian serta JFT-Basic A2 atau JLPT N4. Terbuka untuk Pria dan Wanita (Indonesia & Jepang)."
-    }
-  },
-  {
     id: "#14784 - Sopir Truk / Transportasi (Miyagi)",
     kode: "Kyujin #14784",
     kategori: "jepang",
