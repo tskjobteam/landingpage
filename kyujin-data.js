@@ -4,8 +4,8 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
-    id: "#00195 - Pengolahan & Produksi Makanan (Ibaraki)",
-    kode: "Kyujin #00195",
+    id: "Pengolahan & Produksi Makanan (Ibaraki)",
+    kode: "Kyujin Custom",
     kategori: "indo",
     gambar: "./images/kyujin-food-ibaraki.jpg",
     status: "Open • Kuota 2 (Pria & Wanita)",
@@ -31,8 +31,8 @@ const KYUJIN_LIST = [
     }
   },
   {
-    id: "#SSW-16 - Budidaya Tomat Greenhouse (Aomori)",
-    kode: "Kyujin #SSW-16",
+    id: "Budidaya Tomat Greenhouse (Aomori)",
+    kode: "Kyujin Custom",
     kategori: "indo",
     gambar: "./images/kyujin-tomat-aomori.jpg",
     status: "Open • Kuota 2 Wanita",
