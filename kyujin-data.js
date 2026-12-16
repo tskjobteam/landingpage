@@ -1,5 +1,5 @@
 // GANTI NOMOR WHATSAPP DI SINI (format 628xxx tanpa tanda + atau spasi)
-const ADMIN_WHATSAPP = "6285692237050";
+const ADMIN_WHATSAPP = "6281916252230";
 
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
