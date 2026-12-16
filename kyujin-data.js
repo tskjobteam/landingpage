@@ -4,6 +4,34 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#00195 - Pengolahan & Produksi Makanan (Ibaraki)",
+    kode: "Kyujin #00195",
+    urgent: true,
+    kategori: "indo",
+    gambar: "./images/kyujin-food-ibaraki.jpg",
+    status: "🔥 OPEN • Kuota 2 (Pria & Wanita)",
+    prefektur: "Ibaraki",
+    judul: "Pengolahan & Produksi Makanan (Ibaraki)",
+    deskripsi: "Pengolahan & pemotongan sayuran (kubis), pengemasan, dan pengangkutan di Ibaraki. Gaji Pria ¥196.922 / Wanita ¥201.922, libur Sabtu & Minggu (105 hari/thn), asrama tersedia.",
+    gaji: "Pria ¥196.922 • Wanita ¥201.922",
+    syarat: "JFT A2/N4 + Pengalaman Makanan",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan: Pengolahan makanan, memotong sayuran (contoh: kubis), pengemasan, dan pengangkutan.",
+        "Kuota 2 orang (terbuka untuk Pria & Wanita, usia 22–35 tahun).",
+        "Libur Sabtu & Minggu (total 105 hari/tahun; jika masuk Sabtu dihitung lembur).",
+        "Tersedia kelas Bahasa Jepang online 1×/minggu serta asuransi sosial lengkap."
+      ],
+      jamKerja: "08:30 – 18:00 JST (8 jam kerja efektif/hari, istirahat total 90 menit: 10:00 15 mnt, siang 60 mnt, 15:00 15 mnt). 260 hari kerja/tahun. Libur Sabtu & Minggu (105 hari/tahun).",
+      gajiRinci: "Gaji Pria ¥196.922/bulan • Gaji Wanita ¥201.922/bulan. Bonus umumnya tidak ada (tersedia uang apresiasi/sunshi ¥10.000–¥20.000 tergantung kinerja perusahaan). Asuransi sosial lengkap (Kesehatan, Pensiun, Ketenagakerjaan & Kecelakaan Kerja).",
+      asrama: "Asrama tersedia (biaya sewa Pria ¥15.000/bulan, Wanita ¥10.000/bulan; air, listrik, dan gas ditanggung sendiri sesuai pemakaian).",
+      syaratLengkap: "Warga Negara Indonesia, usia 22–35 tahun, memiliki pengalaman kerja pengolahan makanan dan terbiasa menggunakan pisau, fisik kuat, sehat jasmani & rohani. Minimal JFT-Basic A2 / JLPT N4 serta lulus SSW Pengolahan Makanan (atau lulus magang terkait). Terbuka untuk kandidat di Indonesia maupun di Jepang."
+    }
+  },
+  {
     id: "#SSW-16 - Budidaya Tomat Greenhouse (Aomori)",
     kode: "Kyujin #SSW-16",
     urgent: true,
