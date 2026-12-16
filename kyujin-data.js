@@ -42,7 +42,7 @@ const KYUJIN_LIST = [
     judul: "Pertanian Budidaya Tomat (Greenhouse)",
     deskripsi: "Budidaya tomat di greenhouse (Aomori). Gaji pokok ¥188.934/bln (bersih ~¥142.292), upah ¥1.090/jam. Mensetsu offline 19 Desember (CV maks 17 Desember).",
     gaji: "¥188.934 (Bersih ~¥142.292)",
-    syarat: "Wanita 22–28 th • B. Inggris dasar",
+    syarat: "Usia 22–28 th • B. Inggris dasar",
     gender: "Wanita",
     target: "Di Indonesia",
     presetLokasi: "Di Indonesia",
