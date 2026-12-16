@@ -6,10 +6,9 @@ const KYUJIN_LIST = [
   {
     id: "#00195 - Pengolahan & Produksi Makanan (Ibaraki)",
     kode: "Kyujin #00195",
-    urgent: true,
     kategori: "indo",
     gambar: "./images/kyujin-food-ibaraki.jpg",
-    status: "🔥 OPEN • Kuota 2 (Pria & Wanita)",
+    status: "Open • Kuota 2 (Pria & Wanita)",
     prefektur: "Ibaraki",
     judul: "Pengolahan & Produksi Makanan (Ibaraki)",
     deskripsi: "Pengolahan & pemotongan sayuran (kubis), pengemasan, dan pengangkutan di Ibaraki. Gaji Pria ¥196.922 / Wanita ¥201.922, libur Sabtu & Minggu (105 hari/thn), asrama tersedia.",
