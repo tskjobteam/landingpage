@@ -4,6 +4,34 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#SSW-16 - Budidaya Tomat Greenhouse (Aomori)",
+    kode: "Kyujin #SSW-16",
+    urgent: true,
+    kategori: "indo",
+    gambar: "./images/kyujin-tomat-aomori.jpg",
+    status: "🔥 URGENT • Kuota 2 Wanita",
+    prefektur: "Aomori, Jepang",
+    judul: "Pertanian Budidaya Tomat (Greenhouse)",
+    deskripsi: "Budidaya tomat di greenhouse (Aomori). Gaji pokok ¥188.934/bln (bersih ~¥142.292), upah ¥1.090/jam. Mensetsu offline 19 Desember (CV maks 17 Desember).",
+    gaji: "¥188.934 (Bersih ~¥142.292)",
+    syarat: "Wanita 22–28 th • B. Inggris dasar",
+    gender: "Wanita",
+    target: "Di Indonesia",
+    presetLokasi: "Di Indonesia",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan budidaya tomat di dalam greenhouse (ハウス内でトマトの栽培) di Prefektur Aomori, Jepang.",
+        "Kuota 2 orang wanita; kontrak kerja resmi 5 tahun (rencana masuk Jepang April 2027).",
+        "Terdaftar asuransi sosial lengkap (Shakai Hoken: Kesehatan, Pensiun, Ketenagakerjaan, Kecelakaan Kerja).",
+        "Mensetsu Offline tanggal 19 Desember (penerimaan CV paling lambat 17 Desember)."
+      ],
+      jamKerja: "08:00 – 17:00 JST (jam kerja efektif 8 jam/hari, istirahat 90 menit dengan istirahat siang 60 menit). Lembur 10–30 jam/bulan. Libur tidak tetap (sistem shift), total 107 hari/tahun (belum termasuk cuti berbayar).",
+      gajiRinci: "Upah per jam ¥1.090. Gaji pokok (Kihonkyu) ¥188.934/bulan (gaji kotor). Perkiraan gaji bersih (Tedori) ¥142.292/bulan (belum termasuk lemburan).",
+      asrama: "Tersedia tempat tinggal / asrama (biaya sewa ¥15.000/bulan; listrik, air, dan gas sesuai pemakaian aktual).",
+      syaratLengkap: "Wanita usia 22–28 tahun, tinggi badan minimal 160 cm, berat badan minimal 55 kg, memiliki sikap yang bertanggung jawab, mampu bekerja sama dengan baik, memiliki kemampuan dasar Bahasa Inggris dan memahami kosakata sederhana, sehat jasmani dan rohani, serta bersedia bekerja sesuai ketentuan perusahaan."
+    }
+  },
+  {
     id: "#00193 - Peternakan Sapi Perah (Hokkaido)",
     kode: "Kyujin #00193",
     urgent: true,
