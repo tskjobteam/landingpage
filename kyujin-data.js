@@ -5,7 +5,7 @@ const ADMIN_WHATSAPP = "6281916252230";
 const KYUJIN_LIST = [
   {
     id: "Perawatan Lansia / Kaigo (Kodaira, Tokyo)",
-    kode: "Kyujin Kaigo • Tokyo",
+    kode: "Kyujin Custom",
     kategori: "indo",
     gambar: "./images/kyujin-kaigo.jpg",
     status: "Open • Tokyo (Kontrak Langsung)",
@@ -32,7 +32,7 @@ const KYUJIN_LIST = [
   },
   {
     id: "Manufaktur Machining Center (Nagano)",
-    kode: "Kyujin Manufaktur • Nagano",
+    kode: "Kyujin Custom",
     kategori: "indo",
     gambar: "./images/kyujin-machining-nagano.jpg",
     status: "Open • Kuota 1 Pria (Segera)",
@@ -40,7 +40,7 @@ const KYUJIN_LIST = [
     judul: "Pemesinan & Machining Center (Manufaktur)",
     deskripsi: "Operator Machining Center di Nagano (tanpa pengalaman OK, max 25 thn). Libur 116 hari/thn, asrama ¥20.000/bln, lembur ±30 jam/bln.",
     gaji: "¥1.117/jam (Est. ~¥219rb/bln)",
-    syarat: "SSW Manufaktur / Ex-Magang • SMA/SMK",
+    syarat: "Tanpa syarat (Lebih bagus ada JFT)",
     gender: "Pria",
     target: "Indonesia (Online Mensetsu)",
     presetLokasi: "Di Indonesia",
@@ -54,7 +54,7 @@ const KYUJIN_LIST = [
       jamKerja: "08:20 – 17:00 JST (7 jam 40 menit/hari; istirahat total 60 menit: 12:00–12:50 & 15:00–15:10). Lembur rata-rata ±30 jam/bulan. Libur Sabtu, Minggu, Tahun Baru, Obon & kalender perusahaan (total 116 hari/tahun).",
       gajiRinci: "Upah per jam ¥1.117 (jam kerja normal 1.910 jam/tahun ≈ ¥177.800/bulan + estimasi lembur 30 jam/bulan ≈ ¥41.800 → estimasi kotor ±¥219.600/bulan). Kenaikan gaji & bonus: Tidak ada. Tutup buku tgl 20, gajian akhir bulan berikutnya.",
       asrama: "Tersedia tempat tinggal dengan biaya sewa ¥20.000/bulan. Biaya listrik, air, gas, dan WiFi dibayar sesuai pemakaian aktual.",
-      syaratLengkap: "Pria warga negara Indonesia, maksimal usia 25 tahun, minimal lulusan SMA/SMK (tanpa pengalaman OK). Diutamakan menguasai hitungan dasar (penjumlahan, perkalian, pembagian) serta pernah mempelajari trigonometri. Menyiapkan CV berfoto dan hasil ujian seleksi."
+      syaratLengkap: "Tanpa syarat khusus (lebih bagus jika ada JFT). Pria warga negara Indonesia, maksimal usia 25 tahun, minimal lulusan SMA/SMK (tanpa pengalaman OK). Diutamakan menguasai hitungan dasar (penjumlahan, perkalian, pembagian) serta pernah mempelajari trigonometri. Menyiapkan CV berfoto dan hasil ujian seleksi."
     }
   },
   {
