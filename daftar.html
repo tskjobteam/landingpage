@@ -177,16 +177,24 @@
             </div>
 
             <div class="min-w-0">
-              <label class="block text-sm font-bold text-slate-700 mb-1.5" for="bidang">Bidang Pekerjaan yang Diminati</label>
+              <label class="block text-sm font-bold text-slate-700 mb-1.5" for="bidang">Bidang SSW</label>
               <select id="bidang" required class="w-full max-w-full min-w-0 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy text-sm transition">
-                <option value="Konstruksi">Konstruksi (Kensetsu)</option>
-                <option value="Restoran / Jasa Makanan">Restoran / Jasa Makanan (Gaishoku)</option>
-                <option value="Perkapalan">Perkapalan (Zousen)</option>
-                <option value="Peternakan / Pertanian">Peternakan / Pertanian</option>
-                <option value="Pengolahan Makanan">Pengolahan Makanan (Inshokuryo)</option>
-                <option value="Perawat Lansia">Perawat Lansia (Kaigo)</option>
-                <option value="Manufaktur / Pabrik">Manufaktur / Pabrik (Seizou)</option>
-                <option value="Bidang SSW Lainnya">Bidang SSW Lainnya (Konsultasi)</option>
+                <option value="Perawat Lansia (Kaigo / 介護)">1. Perawat Lansia (Kaigo / 介護)</option>
+                <option value="Pembersihan Gedung (Building Cleaning / ビルクリーニング)">2. Pembersihan Gedung (Building Cleaning / ビルクリーニング)</option>
+                <option value="Manufaktur Produk Industri (工業製品製造業)">3. Manufaktur Produk Industri (工業製品製造業)</option>
+                <option value="Konstruksi (Kensetsu / 建設)">4. Konstruksi (Kensetsu / 建設)</option>
+                <option value="Perkapalan & Kelautan (Zousen / 造船・舶用工業)">5. Perkapalan &amp; Kelautan (Zousen / 造船・舶用工業)</option>
+                <option value="Perawatan Otomotif (Jidosha Seibi / 自動車整備)">6. Perawatan Otomotif (Jidosha Seibi / 自動車整備)</option>
+                <option value="Penerbangan (Koukuu / 航空)">7. Penerbangan (Koukuu / 航空)</option>
+                <option value="Perhotelan / Akomodasi (Shukuhaku / 宿泊)">8. Perhotelan / Akomodasi (Shukuhaku / 宿泊)</option>
+                <option value="Transportasi Jalan / Sopir (自動車運送業)">9. Transportasi Jalan / Sopir (自動車運送業)</option>
+                <option value="Perkeretaapian (Tetsudou / 鉄道)">10. Perkeretaapian (Tetsudou / 鉄道)</option>
+                <option value="Pertanian & Peternakan (Nougyou / 農業)">11. Pertanian &amp; Peternakan (Nougyou / 農業)</option>
+                <option value="Perikanan & Akuakultur (Gyogyou / 漁業)">12. Perikanan &amp; Akuakultur (Gyogyou / 漁業)</option>
+                <option value="Pengolahan Makanan & Minuman (Inshokuryou / 飲食料品製造業)">13. Pengolahan Makanan &amp; Minuman (Inshokuryou / 飲食料品製造業)</option>
+                <option value="Restoran / Jasa Makanan (Gaishoku / 外食業)">14. Restoran / Jasa Makanan (Gaishoku / 外食業)</option>
+                <option value="Kehutanan (Ringyou / 林業)">15. Kehutanan (Ringyou / 林業)</option>
+                <option value="Industri Kayu (Mokuzai Sangyou / 木材産業)">16. Industri Kayu (Mokuzai Sangyou / 木材産業)</option>
               </select>
             </div>
           </div>
@@ -288,14 +296,23 @@
 
     function detectBidangCategory(kyujinId) {
       const s = String(kyujinId || "").toLowerCase();
-      if (/restoran|gaishoku|makanan|kafe/.test(s) && !/pengolahan/.test(s)) return "Restoran / Jasa Makanan";
-      if (/perkapalan|zousen|kapal/.test(s)) return "Perkapalan";
-      if (/peternakan|pertanian|rakunou|naganegi|sapi/.test(s)) return "Peternakan / Pertanian";
-      if (/pengolahan makanan|inshokuryo|hasil laut/.test(s)) return "Pengolahan Makanan";
-      if (/kaigo|lansia/.test(s)) return "Perawat Lansia";
-      if (/manufaktur|pabrik|seizou/.test(s)) return "Manufaktur / Pabrik";
-      if (/konstruksi|waterproofing|bousui|alat berat|pembongkaran|kaitai|tobi|scaffolding|pembesian|tekkin|las|yosetsu|tukang kayu|daiku|tanah|dokou/.test(s)) return "Konstruksi";
-      return "Bidang SSW Lainnya";
+      if (/kaigo|lansia/.test(s)) return "Perawat Lansia (Kaigo / 介護)";
+      if (/cleaning|pembersihan/.test(s)) return "Pembersihan Gedung (Building Cleaning / ビルクリーニング)";
+      if (/pengolahan makanan|produksi makanan|inshokuryo|hasil laut/.test(s)) return "Pengolahan Makanan & Minuman (Inshokuryou / 飲食料品製造業)";
+      if (/restoran|jasa makanan|gaishoku|kafe/.test(s)) return "Restoran / Jasa Makanan (Gaishoku / 外食業)";
+      if (/perkapalan|zousen|kapal/.test(s)) return "Perkapalan & Kelautan (Zousen / 造船・舶用工業)";
+      if (/otomotif|bengkel|seibi/.test(s)) return "Perawatan Otomotif (Jidosha Seibi / 自動車整備)";
+      if (/penerbangan|bandara|koukuu/.test(s)) return "Penerbangan (Koukuu / 航空)";
+      if (/hotel|akomodasi|shukuhaku/.test(s)) return "Perhotelan / Akomodasi (Shukuhaku / 宿泊)";
+      if (/truk|sopir|transportasi|unsou/.test(s)) return "Transportasi Jalan / Sopir (自動車運送業)";
+      if (/kereta|tetsudou/.test(s)) return "Perkeretaapian (Tetsudou / 鉄道)";
+      if (/peternakan|pertanian|tomat|greenhouse|rakunou|naganegi|sapi/.test(s)) return "Pertanian & Peternakan (Nougyou / 農業)";
+      if (/perikanan|ikan|nelayan|gyogyou/.test(s)) return "Perikanan & Akuakultur (Gyogyou / 漁業)";
+      if (/kehutanan|ringyou/.test(s)) return "Kehutanan (Ringyou / 林業)";
+      if (/mokuzai|industri kayu/.test(s)) return "Industri Kayu (Mokuzai Sangyou / 木材産業)";
+      if (/manufaktur|pabrik|seizou/.test(s)) return "Manufaktur Produk Industri (工業製品製造業)";
+      if (/konstruksi|waterproofing|bousui|alat berat|pembongkaran|kaitai|tobi|scaffolding|pembesian|tekkin|las|yosetsu|tukang kayu|daiku|tanah|dokou|keramik|ubin|tairu|pengecatan|eksterior|bekisting/.test(s)) return "Konstruksi (Kensetsu / 建設)";
+      return "Konstruksi (Kensetsu / 建設)";
     }
 
     function updateSubmitState() {
@@ -410,7 +427,7 @@
         `• Usia: ${encodeURIComponent(usia)} tahun%0A` +
         `• Domisili: ${encodeURIComponent(lokasi)}%0A` +
         `• Status Sertifikat: ${encodeURIComponent(sertifikat)}%0A` +
-        `• Bidang Diminati: ${encodeURIComponent(bidangUtama)}%0A` +
+        `• Bidang SSW: ${encodeURIComponent(bidangUtama)}%0A` +
         `• Kyujin Aktif Dipilih: ${encodeURIComponent(selectedKyujin)}%0A` +
         `• Pengalaman Kerja: ${encodeURIComponent(pengalaman)}%0A` +
         `• Status Kerja Saat Ini: ${encodeURIComponent(infoKerja)}%0A%0A` +
