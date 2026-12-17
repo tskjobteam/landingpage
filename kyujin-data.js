@@ -4,6 +4,168 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#13476 - Konstruksi Waterproofing & Pengecatan (Kanagawa)",
+    kode: "Kyujin #13476",
+    kategori: "indo",
+    gambar: "./images/kyujin-13476-waterproof-paint-kanagawa.jpg",
+    status: "Open • Tiket Pesawat Ditanggung",
+    prefektur: "Kanagawa",
+    judul: "Waterproofing & Pengecatan (Bousui & Tosou)",
+    deskripsi: "Pekerjaan waterproofing, pengecatan eksterior/atap & sealing (80%) di Kanagawa. Gaji ¥295.000/bln + tiket pesawat & alat kerja ditanggung.",
+    gaji: "¥295.000 (Bersih ~¥214.000)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan waterproofing, sealing (80%), dan pengecatan dinding luar/atap untuk apartemen, rumah tinggal, pabrik, dan sekolah di Kanagawa.",
+        "Terbuka untuk kandidat dari Indonesia dengan tiket pesawat keberangkatan ditanggung perusahaan.",
+        "Seluruh alat dan seragam kerja disediakan perusahaan, serta tersedia kenaikan gaji tahunan.",
+        "Terdaftar lengkap asuransi sosial (Kenko Hoken, Kousei Nenkin, Koyo Hoken, Rosai)."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 90 menit). Libur hari Minggu dan sesuai kalender tahunan (87 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥290.000/bulan + tunjangan rajin ¥5.000/bulan (jika tidak terlambat/absen 1 bulan). Total gaji kotor ¥295.000/bulan (gaji bersih ±¥214.000/bulan).",
+      asrama: "Tersedia tempat tinggal bersama. Biaya air dan listrik sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Waterproofing / Pengecatan). Tidak ada syarat lisensi khusus."
+    }
+  },
+  {
+    id: "#13385 - Konstruksi Alat Berat (Hokkaido)",
+    kode: "Kyujin #13385",
+    kategori: "indo",
+    gambar: "./images/kyujin-13385-machinery-hokkaido.jpg",
+    status: "Open • Bonus & Tunjangan Musim Dingin",
+    prefektur: "Hokkaido",
+    judul: "Konstruksi Alat Berat & Sipil (Kensetsu Kikai)",
+    deskripsi: "Pekerjaan fondasi & perbaikan tanah (jalan, pabrik, gudang) di Hokkaido. Gaji ¥280.000 + tunjangan lapangan, bonus & tunjangan musim dingin ¥50rb.",
+    gaji: "¥280.000 (Bersih ~¥202.306)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan teknik sipil & alat berat (fondasi, perbaikan tanah) di proyek jalan, gudang, dan pabrik di Hokkaido.",
+        "Terbuka untuk kandidat dari Indonesia dengan tiket pesawat ditanggung perusahaan, kenaikan gaji, bonus, dan tunjangan pensiun.",
+        "Tersedia tunjangan musim dingin (Kanreichi Teate) ¥50.000 setiap Desember + tunjangan lapangan ¥1.000–¥3.000/hari.",
+        "Seluruh alat & seragam kerja disediakan perusahaan serta terdaftar asuransi sosial lengkap."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Libur Minggu, Sabtu berselang, tanggal merah, dan kalender perusahaan (105 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥280.000/bulan (bersih ±¥202.306/bulan), belum termasuk tunjangan lapangan ¥1.000–¥3.000/hari, dinas luar ¥1.000–¥2.500/hari, dan tunjangan musim dingin ¥50.000/tahun.",
+      asrama: "Tersedia asrama perusahaan (rencana rumah tapak). Biaya listrik, gas, dan air sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Alat Berat / Teknik Sipil / Tobi). Tidak ada syarat lisensi khusus."
+    }
+  },
+  {
+    id: "#15133 - Pemasangan Keramik (Tokyo & Kanagawa)",
+    kode: "Kyujin #15133",
+    kategori: "indo",
+    gambar: "./images/kyujin-15133-tile-tokyo.jpg",
+    status: "Open • Tiket Pesawat Ditanggung",
+    prefektur: "Tokyo, Kanagawa",
+    judul: "Pemasangan Keramik & Dinding Luar (Tile)",
+    deskripsi: "Pekerjaan 100% pemasangan keramik & pelapis dinding luar (siding) untuk rumah baru, apartemen, dan toko di Tokyo & Kanagawa. Gaji kotor ¥300.000/bln.",
+    gaji: "¥300.000 (Bersih ~¥220.630)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan 100% pemasangan keramik & pelapis dinding luar (siding) untuk rumah baru, apartemen, dan toko di Tokyo & Kanagawa.",
+        "Tim kerja muda & ramah, seluruh alat dan seragam kerja disediakan perusahaan.",
+        "Terbuka untuk kandidat dari Indonesia dengan tiket pesawat ditanggung perusahaan & kenaikan gaji tahunan.",
+        "Terdaftar jaminan sosial (Kousei Nenkin, Koyo Hoken, Rosai)."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Estimasi lembur ±10 jam/bulan. Libur Minggu, Golden Week, Tahun Baru, dan Obon (68 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥300.000/bulan (gaji bersih ±¥220.630/bulan). Bonus: Tidak ada.",
+      asrama: "Tersedia asrama perusahaan (hunian bersama). Biaya air dan listrik sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Pemasangan Keramik / Tile). Tidak ada syarat lisensi khusus."
+    }
+  },
+  {
+    id: "#14228 - Konstruksi Scaffolding (Chiba)",
+    kode: "Kyujin #14228",
+    kategori: "indo",
+    gambar: "./images/kyujin-14228-tobi-chiba.jpg",
+    status: "Open • Libur 105 Hari/Thn",
+    prefektur: "Chiba",
+    judul: "Konstruksi Scaffolding (Tobi)",
+    deskripsi: "Perakitan & pembongkaran scaffolding (rumah & apartemen rendah) di Chiba. Sudah ada pekerja Indonesia + bonus & tiket pesawat ditanggung.",
+    gaji: "¥270.000 – ¥280.000",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan perakitan (50%) & pembongkaran (50%) scaffolding tipe kusabi untuk rumah tinggal dan apartemen rendah di Chiba (minim kerja ketinggian ekstrem).",
+        "Sudah ada pekerja SSW dan pemagang asal Indonesia di perusahaan.",
+        "Terbuka untuk kandidat dari Indonesia dengan tiket pesawat ditanggung perusahaan, kenaikan gaji & bonus.",
+        "Seluruh alat & seragam kerja disediakan perusahaan serta terdaftar asuransi sosial lengkap."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 60 menit). Estimasi lembur ±10 jam/bulan. Libur setiap Minggu, tanggal merah, dan hari libur perusahaan (105 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥250.000 – ¥260.000/bulan + tunjangan jabatan ¥20.000/bulan. Total gaji kotor ¥270.000 – ¥280.000/bulan (bersih ±¥194.900 – ¥204.900/bulan).",
+      asrama: "Tersedia asrama perusahaan (hunian bersama). Biaya asrama/utilitas sekitar ¥7.000/bulan (detail dikonfirmasi saat mensetsu).",
+      syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Scaffolding / Tobi). Tidak ada syarat lisensi khusus."
+    }
+  },
+  {
+    id: "#13510 - Tukang Kayu Finishing & Renovasi (Tokyo)",
+    kode: "Kyujin #13510",
+    kategori: "indo",
+    gambar: "./images/kyujin-13510-daiku-tokyo.jpg",
+    status: "Open • Tiket Pesawat Ditanggung",
+    prefektur: "Tokyo",
+    judul: "Tukang Kayu Finishing & Renovasi (Zousaku Daiku)",
+    deskripsi: "Renovasi & perbaikan interior apartemen (ganti lantai, lemari/oshiire, finishing kayu) 100% di Tokyo. Gaji ¥285.000 + tanpa lembur.",
+    gaji: "¥285.000 (Bersih ~¥207.235)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan 100% renovasi & perbaikan interior apartemen/kondominium di Tokyo (penggantian lantai, pembuatan lemari/oshiire, Zousaku Daiku).",
+        "Jam kerja teratur tanpa lembur (rata-rata lembur 0 jam).",
+        "Terbuka untuk kandidat dari Indonesia dengan tiket pesawat ditanggung perusahaan.",
+        "Diutamakan yang berpengalaman pertukangan kayu (Zousaku Daiku) dan siap mengurus SIM Jepang setelah bekerja."
+      ],
+      jamKerja: "08:30 – 17:00 JST (istirahat 120 menit). Rata-rata lembur 0 jam. Libur setiap Minggu, Golden Week, Tahun Baru, libur musim panas/dingin, dan tanggal merah (80 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥245.000/bulan + tunjangan lembur tetap ¥40.000 (20 jam). Total gaji kotor ¥285.000/bulan (gaji bersih ±¥207.235/bulan).",
+      asrama: "Tersedia hunian bersama (detail biaya diinformasikan saat mensetsu).",
+      syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Tukang Kayu / Zousaku Daiku) dan mampu berkomuter naik kereta secara mandiri."
+    }
+  },
+  {
+    id: "#14401 - Konstruksi Waterproofing (Kanagawa)",
+    kode: "Kyujin #14401",
+    kategori: "indo",
+    gambar: "./images/kyujin-14401-waterproof-kanagawa.jpg",
+    status: "Open • Tiket Pesawat Ditanggung",
+    prefektur: "Kanagawa",
+    judul: "Konstruksi Waterproofing & Sealing (Bousui)",
+    deskripsi: "Pekerjaan sealing (80%) & aspal/waterproofing (20%) di Kanagawa. Sudah ada pekerja Indonesia + bonus & tiket pesawat ditanggung.",
+    gaji: "¥290.000 (Bersih ~¥209.500)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Pekerjaan kedap air: sealing (80%) dan waterproofing aspal/urethane/PVC (20%) pada gedung baru maupun renovasi di Kanagawa.",
+        "Sudah ada rekan kerja asal Indonesia di perusahaan. Alat & seragam kerja disediakan seluruhnya.",
+        "Terbuka untuk kandidat dari Indonesia dengan tiket pesawat ditanggung perusahaan, kenaikan gaji & bonus.",
+        "Terdaftar lengkap asuransi sosial (Kousei Nenkin, Kenko Hoken, Koyo Hoken, Rosai)."
+      ],
+      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Libur hari Minggu dan hari libur perusahaan (68 hari/tahun).",
+      gajiRinci: "Gaji pokok ¥280.000/bulan + tunjangan rajin ¥10.000/bulan (jika tidak terlambat/absen 1 bulan). Total gaji kotor ¥290.000/bulan (gaji bersih ±¥209.500/bulan).",
+      asrama: "Tersedia asrama perusahaan (hunian bersama). Biaya air dan listrik sesuai pemakaian aktual.",
+      syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Waterproofing / Sealing). Tidak ada syarat lisensi khusus."
+    }
+  },
+  {
     id: "Pengolahan & Produksi Makanan (Ibaraki)",
     kode: "Kyujin Custom",
     kategori: "indo",
