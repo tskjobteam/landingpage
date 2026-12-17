@@ -8,13 +8,13 @@ const KYUJIN_LIST = [
     kode: "Kyujin Custom",
     kategori: "indo",
     gambar: "./images/kyujin-kaigo.jpg",
-    status: "Open • Tokyo (Kontrak Langsung)",
+    status: "Open • Tokyo (Khusus Wanita)",
     prefektur: "Kodaira, Tokyo",
     judul: "Perawatan Lansia / Kaigo (Kodaira, Tokyo)",
     deskripsi: "Perawatan lansia (Kaigo) di Hanamonogatari Kodaira, Tokyo. Kontrak langsung, gaji ¥1.280/jam (bersih ~¥182.451/bln + tunjangan shift malam ¥6.000/shift).",
     gaji: "¥1.280/jam (Bersih ~¥182.451)",
     syarat: "SSW Kaigo + JFT/N4",
-    gender: "Pria / Wanita",
+    gender: "Wanita",
     target: "Indo & Jepang",
     presetLokasi: "",
     detail: {
@@ -27,7 +27,7 @@ const KYUJIN_LIST = [
       jamKerja: "Sistem 4 shift: (1) 07:00–16:00, (2) 08:30–17:30, (3) 11:00–20:00 (kerja 8 jam, istirahat 60 menit), dan (4) Shift malam 17:00–10:00 (kerja 15 jam, istirahat 120 menit). Rata-rata 40 jam/minggu (172 jam/bulan, 2.064 jam/tahun). Libur 107 hari/tahun (Minggu, hari libur nasional, + 2 hari tidak tetap/minggu). Cuti berbayar (Yukyu) 10 hari setelah 6 bulan.",
       gajiRinci: "Upah per jam ¥1.280 (estimasi kotor ¥220.160/bulan). Potongan wajib ~¥37.709/bulan (pajak ~¥5.480, asuransi sosial ~¥31.129, asuransi ketenagakerjaan ~¥1.100) → estimasi gaji bersih ~¥182.451/bulan (belum termasuk lembur +25%/+50%, tunjangan shift malam ¥6.000/shift, & tunjangan akhir pekan ¥30/jam). Gajian tanggal 25 via transfer bank. Kenaikan gaji & bonus: Tidak ada.",
       asrama: "Biaya tempat tinggal & utilitas belum dirinci di slip potongan (informasi asrama dikonfirmasi saat proses seleksi).",
-      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Perawatan Lansia / Kaigo (JFT Basic A2 / JLPT N4 + sertifikat SSW Kaigo), baik yang berada di Indonesia maupun di Jepang. Tugas utama meliputi perawatan fisik lansia (Shintai Kaigo) dan pendampingan aktivitas harian."
+      syaratLengkap: "Khusus kandidat wanita bidang Tokutei Ginou (SSW) Perawatan Lansia / Kaigo (JFT Basic A2 / JLPT N4 + sertifikat SSW Kaigo), baik yang berada di Indonesia maupun di Jepang. Tugas utama meliputi perawatan fisik lansia (Shintai Kaigo) dan pendampingan aktivitas harian."
     }
   },
   {
