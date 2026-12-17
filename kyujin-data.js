@@ -329,33 +329,6 @@ const KYUJIN_LIST = [
     }
   },
   {
-    id: "#15133 - Pemasangan Ubin / Tairu (Tokyo & Kanagawa)",
-    kode: "Kyujin #15133",
-    kategori: "indo",
-    gambar: "./images/kyujin-15115-exterior-chiba-tokyo.jpg",
-    status: "NEW! • Bisa dari Indonesia",
-    prefektur: "Tokyo & Kanagawa",
-    judul: "Konstruksi Pemasangan Ubin (Tairu)",
-    deskripsi: "Pemasangan ubin/keramik dinding luar (100% ubin) untuk rumah tinggal, apartemen, kondominium & toko di Tokyo & Kanagawa. Gaji ¥300.000/bln (bersih ~¥220.630).",
-    gaji: "¥300.000 (Bersih ~¥220.630)",
-    syarat: "SSW Konstruksi + JFT/N4",
-    gender: "Pria / Wanita",
-    target: "Indo & Jepang",
-    presetLokasi: "",
-    detail: {
-      poinUnggulan: [
-        "Pekerjaan pemasangan ubin / pelapis keramik dinding luar (100% pekerjaan ubin).",
-        "Lokasi proyek di Tokyo dan Kanagawa (bangunan baru, rumah tinggal, apartemen rendah, kondominium, dan toko).",
-        "Gaji pokok ¥300.000/bulan (estimasi gaji bersih ¥220.630/bulan).",
-        "Terbuka untuk kandidat dari Indonesia maupun yang sudah berada di Jepang."
-      ],
-      jamKerja: "08:00 – 17:00 JST (istirahat 120 menit). Libur hari Minggu, Golden Week, Tahun Baru, Obon, dan hari libur perusahaan (total 68 hari/tahun).",
-      gajiRinci: "Gaji pokok ¥300.000/bulan (estimasi gaji bersih ¥220.630/bulan). Terdaftar asuransi pensiun karyawan, ketenagakerjaan, dan kompensasi pekerja.",
-      asrama: "Pengaturan tempat tinggal bersama tersedia. Biaya air dan listrik ditanggung sesuai pemakaian aktual.",
-      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Konstruksi — Pemasangan Ubin / Tairu (ID Lowongan: 15133)."
-    }
-  },
-  {
     id: "#15125 - Pengecatan Bangunan (Saitama)",
     kode: "Kyujin #15125",
     kategori: "indo",
@@ -466,17 +439,17 @@ const KYUJIN_LIST = [
   {
     id: "#14623 - Perawatan Lansia / Kaigo (Seluruh Jepang)",
     kode: "Kyujin #14623",
-    kategori: "indo",
+    kategori: "jepang",
     gambar: "./images/kyujin-14623-kaigo-japan.jpg",
-    status: "Open • Bisa dari Indonesia",
-    prefektur: "Seluruh Jepang (Info saat proses)",
+    status: "Open • Khusus di Jepang",
+    prefektur: "Kanagawa / Seluruh Jepang",
     judul: "Perawatan Lansia (Kaigo)",
-    deskripsi: "Bidang Perawatan Lansia (Kaigo) penempatan seluruh Jepang dengan sistem shift bulanan. Total gaji ¥241.440/bulan (bersih ~¥151.543).",
+    deskripsi: "Bidang Perawatan Lansia (Kaigo) khusus kandidat yang sudah berada di Jepang (Kokunai/Tenshoku). Total gaji ¥241.440/bln (bersih ~¥151.543).",
     gaji: "¥241.440 (Bersih ~¥151.543)",
     syarat: "SSW Kaigo + JFT/N4",
     gender: "Pria / Wanita",
-    target: "Indo & Jepang",
-    presetLokasi: "",
+    target: "Sudah di Jepang (Kokunai)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
     detail: {
       poinUnggulan: [
         "Bidang Perawatan Lansia (Kaigo) dengan penempatan di seluruh Jepang (informasi lokasi rinci diberikan saat proses).",
