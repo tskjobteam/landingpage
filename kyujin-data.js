@@ -4,6 +4,60 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "Perawatan Lansia / Kaigo (Kodaira, Tokyo)",
+    kode: "Kyujin Kaigo • Tokyo",
+    kategori: "indo",
+    gambar: "./images/kyujin-kaigo.jpg",
+    status: "Open • Tokyo (Kontrak Langsung)",
+    prefektur: "Kodaira, Tokyo",
+    judul: "Perawatan Lansia / Kaigo (Kodaira, Tokyo)",
+    deskripsi: "Perawatan lansia (Kaigo) di Hanamonogatari Kodaira, Tokyo. Kontrak langsung, gaji ¥1.280/jam (bersih ~¥182.451/bln + tunjangan shift malam ¥6.000/shift).",
+    gaji: "¥1.280/jam (Bersih ~¥182.451)",
+    syarat: "SSW Kaigo + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Fasilitas perawatan lansia Hanamonogatari Kodaira (Japan Amenity Life Association Co., Ltd.) di Kodaira-shi, Tokyo.",
+        "Kontrak kerja langsung (Chokusetsu Koyou) 1 tahun dengan perpanjangan otomatis hingga total maksimal 5 tahun.",
+        "Tunjangan shift malam ¥6.000/shift (~15 jam) dan tunjangan akhir pekan/hari libur ¥30/jam (di luar gaji pokok).",
+        "Terdaftar lengkap asuransi sosial & ketenagakerjaan (Kousei Nenkin, Kenko Hoken, Koyo Hoken, dan Rosai Hoken)."
+      ],
+      jamKerja: "Sistem 4 shift: (1) 07:00–16:00, (2) 08:30–17:30, (3) 11:00–20:00 (kerja 8 jam, istirahat 60 menit), dan (4) Shift malam 17:00–10:00 (kerja 15 jam, istirahat 120 menit). Rata-rata 40 jam/minggu (172 jam/bulan, 2.064 jam/tahun). Libur 107 hari/tahun (Minggu, hari libur nasional, + 2 hari tidak tetap/minggu). Cuti berbayar (Yukyu) 10 hari setelah 6 bulan.",
+      gajiRinci: "Upah per jam ¥1.280 (estimasi kotor ¥220.160/bulan). Potongan wajib ~¥37.709/bulan (pajak ~¥5.480, asuransi sosial ~¥31.129, asuransi ketenagakerjaan ~¥1.100) → estimasi gaji bersih ~¥182.451/bulan (belum termasuk lembur +25%/+50%, tunjangan shift malam ¥6.000/shift, & tunjangan akhir pekan ¥30/jam). Gajian tanggal 25 via transfer bank. Kenaikan gaji & bonus: Tidak ada.",
+      asrama: "Biaya tempat tinggal & utilitas belum dirinci di slip potongan (informasi asrama dikonfirmasi saat proses seleksi).",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Perawatan Lansia / Kaigo (JFT Basic A2 / JLPT N4 + sertifikat SSW Kaigo), baik yang berada di Indonesia maupun di Jepang. Tugas utama meliputi perawatan fisik lansia (Shintai Kaigo) dan pendampingan aktivitas harian."
+    }
+  },
+  {
+    id: "Manufaktur Machining Center (Nagano)",
+    kode: "Kyujin Manufaktur • Nagano",
+    kategori: "indo",
+    gambar: "./images/kyujin-machining-nagano.jpg",
+    status: "Open • Kuota 1 Pria (Segera)",
+    prefektur: "Nagano",
+    judul: "Pemesinan & Machining Center (Manufaktur)",
+    deskripsi: "Operator Machining Center di Nagano (tanpa pengalaman OK, max 25 thn). Libur 116 hari/thn, asrama ¥20.000/bln, lembur ±30 jam/bln.",
+    gaji: "¥1.117/jam (Est. ~¥219rb/bln)",
+    syarat: "SSW Manufaktur / Ex-Magang • SMA/SMK",
+    gender: "Pria",
+    target: "Indonesia (Online Mensetsu)",
+    presetLokasi: "Di Indonesia",
+    detail: {
+      poinUnggulan: [
+        "Bidang Pemesinan (Kikai Kakou) — pengoperasian mesin Machining Center di perusahaan area Nagano.",
+        "Terbuka untuk kandidat asal Indonesia (tanpa pengalaman OK), wawancara online (Video Call), masuk kerja segera setelah lolos.",
+        "Tato diperbolehkan di bagian tubuh yang tidak terlihat (tertutup seragam).",
+        "Terdaftar lengkap asuransi sosial (Koyo Hoken, Rosai, Kenko Hoken, dan Kousei Nenkin)."
+      ],
+      jamKerja: "08:20 – 17:00 JST (7 jam 40 menit/hari; istirahat total 60 menit: 12:00–12:50 & 15:00–15:10). Lembur rata-rata ±30 jam/bulan. Libur Sabtu, Minggu, Tahun Baru, Obon & kalender perusahaan (total 116 hari/tahun).",
+      gajiRinci: "Upah per jam ¥1.117 (jam kerja normal 1.910 jam/tahun ≈ ¥177.800/bulan + estimasi lembur 30 jam/bulan ≈ ¥41.800 → estimasi kotor ±¥219.600/bulan). Kenaikan gaji & bonus: Tidak ada. Tutup buku tgl 20, gajian akhir bulan berikutnya.",
+      asrama: "Tersedia tempat tinggal dengan biaya sewa ¥20.000/bulan. Biaya listrik, air, gas, dan WiFi dibayar sesuai pemakaian aktual.",
+      syaratLengkap: "Pria warga negara Indonesia, maksimal usia 25 tahun, minimal lulusan SMA/SMK (tanpa pengalaman OK). Diutamakan menguasai hitungan dasar (penjumlahan, perkalian, pembagian) serta pernah mempelajari trigonometri. Menyiapkan CV berfoto dan hasil ujian seleksi."
+    }
+  },
+  {
     id: "#13476 - Konstruksi Waterproofing & Pengecatan (Kanagawa)",
     kode: "Kyujin #13476",
     kategori: "indo",
