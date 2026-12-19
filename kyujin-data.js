@@ -40,7 +40,7 @@ const KYUJIN_LIST = [
     judul: "Pemesinan & Machining Center (Manufaktur)",
     deskripsi: "Operator Machining Center di Nagano (tanpa pengalaman OK, max 25 thn). Libur 116 hari/thn, asrama ¥20.000/bln, lembur ±30 jam/bln.",
     gaji: "¥1.117/jam (Est. ~¥219rb/bln)",
-    syarat: "Tanpa syarat (Lebih bagus ada JFT)",
+    syarat: "Khusus Magang • Bahasa Jepang Dasar JFT-Basic A2/N4",
     gender: "Pria",
     target: "Indonesia (Online Mensetsu)",
     presetLokasi: "Di Indonesia",
@@ -54,7 +54,7 @@ const KYUJIN_LIST = [
       jamKerja: "08:20 – 17:00 JST (7 jam 40 menit/hari; istirahat total 60 menit: 12:00–12:50 & 15:00–15:10). Lembur rata-rata ±30 jam/bulan. Libur Sabtu, Minggu, Tahun Baru, Obon & kalender perusahaan (total 116 hari/tahun).",
       gajiRinci: "Upah per jam ¥1.117 (jam kerja normal 1.910 jam/tahun ≈ ¥177.800/bulan + estimasi lembur 30 jam/bulan ≈ ¥41.800 → estimasi kotor ±¥219.600/bulan). Kenaikan gaji & bonus: Tidak ada. Tutup buku tgl 20, gajian akhir bulan berikutnya.",
       asrama: "Tersedia tempat tinggal dengan biaya sewa ¥20.000/bulan. Biaya listrik, air, gas, dan WiFi dibayar sesuai pemakaian aktual.",
-      syaratLengkap: "Tanpa syarat khusus (lebih bagus jika ada JFT). Pria warga negara Indonesia, maksimal usia 25 tahun, minimal lulusan SMA/SMK (tanpa pengalaman OK). Diutamakan menguasai hitungan dasar (penjumlahan, perkalian, pembagian) serta pernah mempelajari trigonometri. Menyiapkan CV berfoto dan hasil ujian seleksi."
+      syaratLengkap: "Khusus program Magang (Ginou Jisshu). Syarat Bahasa Jepang Dasar JFT-Basic A2 / JLPT N4. Pria warga negara Indonesia, maksimal usia 25 tahun, minimal lulusan SMA/SMK (tanpa pengalaman OK). Diutamakan menguasai hitungan dasar (penjumlahan, perkalian, pembagian) serta pernah mempelajari trigonometri. Menyiapkan CV berfoto dan hasil ujian seleksi."
     }
   },
   {
@@ -229,7 +229,7 @@ const KYUJIN_LIST = [
     judul: "Pengolahan & Produksi Makanan (Ibaraki)",
     deskripsi: "Pengolahan & pemotongan sayuran (kubis), pengemasan, dan pengangkutan di Ibaraki. Gaji Pria ¥196.922 / Wanita ¥201.922, libur Sabtu & Minggu (105 hari/thn), asrama tersedia.",
     gaji: "Pria ¥196.922 • Wanita ¥201.922",
-    syarat: "JFT A2/N4 + Pengalaman Makanan",
+    syarat: "SSW Pengolahan Makanan + JFT A2/N4",
     gender: "Pria / Wanita",
     target: "Indo & Jepang",
     presetLokasi: "",
@@ -244,61 +244,6 @@ const KYUJIN_LIST = [
       gajiRinci: "Gaji Pria ¥196.922/bulan • Gaji Wanita ¥201.922/bulan. Bonus umumnya tidak ada (tersedia uang apresiasi/sunshi ¥10.000–¥20.000 tergantung kinerja perusahaan). Asuransi sosial lengkap (Kesehatan, Pensiun, Ketenagakerjaan & Kecelakaan Kerja).",
       asrama: "Asrama tersedia (biaya sewa Pria ¥15.000/bulan, Wanita ¥10.000/bulan; air, listrik, dan gas ditanggung sendiri sesuai pemakaian).",
       syaratLengkap: "Warga Negara Indonesia, usia 22–35 tahun, memiliki pengalaman kerja pengolahan makanan dan terbiasa menggunakan pisau, fisik kuat, sehat jasmani & rohani. Minimal JFT-Basic A2 / JLPT N4 serta lulus SSW Pengolahan Makanan (atau lulus magang terkait). Terbuka untuk kandidat di Indonesia maupun di Jepang."
-    }
-  },
-  {
-    id: "Budidaya Tomat Greenhouse (Aomori)",
-    kode: "Kyujin Custom",
-    kategori: "indo",
-    gambar: "./images/kyujin-tomat-aomori.jpg",
-    status: "Open • Kuota 2 Wanita",
-    prefektur: "Aomori, Jepang",
-    judul: "Pertanian Budidaya Tomat (Greenhouse)",
-    deskripsi: "Budidaya tomat di greenhouse (Aomori). Gaji pokok ¥188.934/bln (bersih ~¥142.292), upah ¥1.090/jam. Mensetsu offline 19 Desember (CV maks 17 Desember).",
-    gaji: "¥188.934 (Bersih ~¥142.292)",
-    syarat: "Usia 22–28 th • B. Inggris dasar",
-    gender: "Wanita",
-    target: "Di Indonesia",
-    presetLokasi: "Di Indonesia",
-    detail: {
-      poinUnggulan: [
-        "Pekerjaan budidaya tomat di dalam greenhouse (ハウス内でトマトの栽培) di Prefektur Aomori, Jepang.",
-        "Kuota 2 orang wanita; kontrak kerja resmi 5 tahun (rencana masuk Jepang April 2027).",
-        "Terdaftar asuransi sosial lengkap (Shakai Hoken: Kesehatan, Pensiun, Ketenagakerjaan, Kecelakaan Kerja).",
-        "Mensetsu Offline tanggal 19 Desember (penerimaan CV paling lambat 17 Desember)."
-      ],
-      jamKerja: "08:00 – 17:00 JST (jam kerja efektif 8 jam/hari, istirahat 90 menit dengan istirahat siang 60 menit). Lembur 10–30 jam/bulan. Libur tidak tetap (sistem shift), total 107 hari/tahun (belum termasuk cuti berbayar).",
-      gajiRinci: "Upah per jam ¥1.090. Gaji pokok (Kihonkyu) ¥188.934/bulan (gaji kotor). Perkiraan gaji bersih (Tedori) ¥142.292/bulan (belum termasuk lemburan).",
-      asrama: "Tersedia tempat tinggal / asrama (biaya sewa ¥15.000/bulan; listrik, air, dan gas sesuai pemakaian aktual).",
-      syaratLengkap: "Wanita usia 22–28 tahun, tinggi badan minimal 160 cm, berat badan minimal 55 kg, memiliki sikap yang bertanggung jawab, mampu bekerja sama dengan baik, memiliki kemampuan dasar Bahasa Inggris dan memahami kosakata sederhana, sehat jasmani dan rohani, serta bersedia bekerja sesuai ketentuan perusahaan."
-    }
-  },
-  {
-    id: "#00193 - Peternakan Sapi Perah (Hokkaido)",
-    kode: "Kyujin #00193",
-    urgent: true,
-    kategori: "jepang",
-    gambar: "./images/kyujin-rakunou.jpg",
-    status: "🔥 URGENT • Kuota 2 Pria",
-    prefektur: "Kamikawa-gun, Hokkaido",
-    judul: "Peternakan Sapi Perah (Rakunou)",
-    deskripsi: "Peternakan modern (900 ekor sapi, mesin perah & robot). Asrama ¥5.000/bln (include listrik/air/gas) + support SSW 2.",
-    gaji: "¥260.000 (Bersih ~¥210.000)",
-    syarat: "N4 + B. Inggris dasar",
-    gender: "Pria",
-    target: "Sudah di Jepang (Kokunai)",
-    presetLokasi: "Sudah di Jepang (Tenshoku)",
-    detail: {
-      poinUnggulan: [
-        "Peternakan sapi perah skala besar (900 ekor sapi, pemerahan ±420 ekor/hari).",
-        "Tersedia dukungan jalur karier ke visa Tokutei Ginou 2 (SSW Tipe 2).",
-        "Sebagian besar pekerjaan sudah menggunakan mesin (milking parlor & robot menyusui anak sapi).",
-        "Kuota 2 orang pria (terbuka untuk WNI, jadwal masuk kerja fleksibel)."
-      ],
-      jamKerja: "05:00 – 19:00 JST (total istirahat 300 menit / 5 jam di tengah hari). Libur 1 hari/minggu serta cuti berbayar (Yukyu) 10 hari di tahun pertama.",
-      gajiRinci: "Gaji kotor ¥260.000/bulan (upah per jam ¥1.131; estimasi 6 hari kerja, lembur 1 jam/hari, tunjangan malam 30 menit/hari). Gaji bersih (Tedori) ±¥210.000/bulan. Kenaikan gaji 1×/tahun (pekerja berprestasi bisa mencapai ¥400.000/bulan). Bonus: Tidak ada.",
-      asrama: "Asrama lajang (kamar ±6 jou; kamar mandi, toilet, dan dapur bersama). Biaya sewa ¥5.000/bulan sudah termasuk listrik, air, dan gas. Dilengkapi perabot, elektronik, serta pinjaman sepeda. Jarak 2 menit jalan kaki ke lokasi kerja. Diantar senior ke supermarket 1×/minggu, dan tersedia pinjaman mobil gratis bagi pemilik SIM Jepang.",
-      syaratLengkap: "Pria yang saat ini berdomisili di Jepang (Kokunai), kemampuan bahasa Jepang minimal setara JLPT N4, serta bahasa Inggris percakapan sehari-hari. Wajib mengikuti sesi konsultasi awal sebelum mensetsu."
     }
   },
   {
@@ -818,6 +763,32 @@ const KYUJIN_LIST = [
 
 // DAFTAR KYUJIN YANG TELAH DITUTUP (Kuota Terpenuhi) — untuk bukti rekam jejak di kyujin.html
 const CLOSED_KYUJIN_LIST = [
+  {
+    id: "Budidaya Tomat Greenhouse (Aomori)",
+    kode: "Kyujin Custom",
+    gambar: "./images/kyujin-tomat-aomori.jpg",
+    status: "Ditutup • Kuota Terpenuhi",
+    prefektur: "Aomori, Jepang",
+    judul: "Pertanian Budidaya Tomat (Greenhouse)",
+    deskripsi: "Budidaya tomat di greenhouse (Aomori), kontrak kerja resmi 5 tahun.",
+    gaji: "¥188.934 (Bersih ~¥142.292)",
+    syarat: "Usia 22–28 th • B. Inggris dasar",
+    target: "Di Indonesia (2 Wanita)",
+    closedDate: "Ditutup: Desember 2026"
+  },
+  {
+    id: "#00193 - Peternakan Sapi Perah (Hokkaido)",
+    kode: "Kyujin #00193",
+    gambar: "./images/kyujin-rakunou.jpg",
+    status: "Ditutup • Kuota Terpenuhi",
+    prefektur: "Kamikawa-gun, Hokkaido",
+    judul: "Peternakan Sapi Perah (Rakunou)",
+    deskripsi: "Peternakan modern (900 ekor sapi, mesin perah & robot) dengan asrama ¥5.000/bln.",
+    gaji: "¥260.000 (Bersih ~¥210.000)",
+    syarat: "N4 + B. Inggris dasar",
+    target: "Sudah di Jepang (2 Pria)",
+    closedDate: "Ditutup: Desember 2026"
+  },
   {
     id: "#00185 - Pengolahan Hasil Laut (Shizuoka)",
     kode: "Kyujin #00185",
