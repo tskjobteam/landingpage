@@ -4,6 +4,33 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "Pengolahan Nori Panggang (Chiba)",
+    kode: "Kyujin Custom",
+    kategori: "indo",
+    gambar: "./images/kyujin-food.jpg",
+    status: "Open • Kuota 1 Wanita",
+    prefektur: "Chiba, Jepang",
+    judul: "Pengolahan Nori Panggang (Chiba)",
+    deskripsi: "Pengolahan Nori Panggang (Nori Onigiri, Sushi, Yaki-Nori & Kizami-Nori) di Chiba. Gaji pokok ¥197.000/bln (bersih ~¥145.000). Seleksi offline 15 Jan 2027.",
+    gaji: "¥197.000 (Bersih ~¥145.000)",
+    syarat: "SSW Pengolahan Makanan + JFT/N4",
+    gender: "Wanita",
+    target: "Di Indonesia",
+    presetLokasi: "Di Indonesia",
+    detail: {
+      poinUnggulan: [
+        "Bidang Pengolahan Makanan (食品加工 / 水産加工) — pengolahan Nori Onigiri, Nori Sushi, Yaki-Nori, dan Kizami-Nori di Prefektur Chiba.",
+        "Kuota 1 orang wanita (visa Tokutei Ginou / SSW). Akses kerja menggunakan sepeda.",
+        "Batas kirim CV: 10 Januari 2027 • Seleksi Offline: 15 Januari 2027 • Rencana masuk Jepang: 28 Juni 2027.",
+        "Materi seleksi meliputi matematika dasar, Bahasa Jepang percakapan lancar, serta tes ketangkasan tangan (menyusun kartu & pemeriksaan jumlah lembar)."
+      ],
+      jamKerja: "08:00 – 17:30 JST. Hari libur: Minggu, tanggal merah, dan kalender perusahaan.",
+      gajiRinci: "Gaji pokok ¥197.000/bulan. Estimasi gaji bersih ¥145.000/bulan (belum termasuk lembur). Potongan: Pajak ¥3.000/bulan, Asuransi ¥17.000/bulan.",
+      asrama: "Tersedia asrama dengan biaya sewa ¥18.000/bulan (kamar kecil ¥13.000/bulan). Biaya listrik, air, dan gas dibagi rata sesuai pemakaian aktual.",
+      syaratLengkap: "Wanita usia 18–25 tahun, pendidikan minimal lulusan SMA/SMK, tinggi badan minimal 160 cm, penglihatan normal (1.0 ke atas, tidak boleh minus), jari tangan cekatan dan terampil, tidak ada gangguan pergerakan lengan dan jari tangan, serta tidak bau badan. Memiliki sertifikat SSW Pengolahan Makanan dan kemampuan Bahasa Jepang percakapan lancar (JFT-Basic A2 / JLPT N4)."
+    }
+  },
+  {
     id: "Perawatan Lansia / Kaigo (Kodaira, Tokyo)",
     kode: "Kyujin Custom",
     kategori: "indo",
