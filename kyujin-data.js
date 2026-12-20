@@ -4,6 +4,87 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#15097 - Transportasi & Logistik Truk (Tokyo)",
+    kode: "Kyujin #15097",
+    kategori: "indo",
+    gambar: "./images/kyujin-15097-transport-tokyo.jpg",
+    status: "Open • Bonus & Kenaikan Gaji",
+    prefektur: "Tokyo",
+    judul: "Transportasi & Logistik Truk (Tokyo)",
+    deskripsi: "Bidang Transportasi (Unsougyou) di Tokyo. Upah ¥1.300/jam + tunjangan lembur tetap ¥67.500, komisi penjualan, kenaikan gaji & bonus.",
+    gaji: "¥1.300/jam + Tunjangan & Bonus",
+    syarat: "SSW Transportasi + JFT/N4",
+    gender: "Pria / Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Bidang Transportasi (Unsougyou) di Tokyo dengan dukungan perolehan SIM gandeng (Ken'in Menkyo).",
+        "Diberikan pelatihan struktur & pengetahuan truk, perawatan mental pengemudi, serta dukungan back-office untuk rute awal.",
+        "Terbuka untuk kandidat dari Indonesia maupun yang sudah di Jepang (tiket pesawat tidak ditanggung perusahaan).",
+        "Tersedia kenaikan gaji, bonus, serta asuransi sosial lengkap (Kesehatan, Pensiun Karyawan, Ketenagakerjaan & Kecelakaan Kerja)."
+      ],
+      jamKerja: "09:00 – 18:00 JST (istirahat 60 menit). Libur 2 hari per minggu (Shukyuu Futsukasei).",
+      gajiRinci: "Upah dasar ¥1.300/jam + tunjangan lembur tetap ¥67.500/bulan (45 jam) + komisi (4%–8% omzet, kisaran ¥0–¥100.000/bulan) + tunjangan keluarga ¥5.000/tanggungan + tunjangan transport maks. ¥20.000/bulan. Tersedia kenaikan gaji & bonus; tidak ada pesangon.",
+      asrama: "Tersedia asrama perusahaan (rincian tipe kamar, sewa, dan utilitas dikonfirmasi saat proses seleksi).",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Transportasi (ID Lowongan: 15097). Tidak ada syarat lisensi khusus di tahap pendaftaran awal."
+    }
+  },
+  {
+    id: "#14637 - Restoran & Jasa Makanan (Kanto & Kansai)",
+    kode: "Kyujin #14637",
+    kategori: "jepang",
+    gambar: "./images/kyujin-14637-restaurant.jpg",
+    status: "Open • Khusus di Jepang",
+    prefektur: "Tokyo, Osaka, Kanagawa, Chiba, Saitama, Hyogo, Ibaraki, Tochigi, Gunma",
+    judul: "Restoran & Jasa Makanan (Kanto & Kansai)",
+    deskripsi: "Restoran di Kanto & Kansai tanpa pengalaman OK (Mikeiken OK), warna rambut bebas. Gaji ¥293.000–¥298.500 (bersih ~¥224rb–¥242rb) + bonus.",
+    gaji: "¥293.000 – ¥298.500 (Bersih ~¥242rb)",
+    syarat: "SSW Jasa Makanan + Kokunai",
+    gender: "Pria / Wanita",
+    target: "Sudah di Jepang (Kokunai)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    detail: {
+      poinUnggulan: [
+        "Bidang Jasa Makanan / Restoran (Gaishoku) dengan penempatan luas di Kanto & Kansai (Tokyo, Kanagawa, Chiba, Saitama, Ibaraki, Tochigi, Gunma, Osaka, Hyogo).",
+        "Terbuka tanpa pengalaman (Mikeiken OK), warna dan gaya rambut bebas, serta banyak peluang sebagai staf pembukaan toko baru.",
+        "Sudah ada staf senior pemegang visa SSW 1 & pelajar asing yang aktif bekerja di toko yang ramai.",
+        "Asuransi sosial lengkap (Kousei Nenkin, Kenko Hoken, Koyo Hoken & Rosai Hoken), ada kenaikan gaji dan bonus."
+      ],
+      jamKerja: "Shift antara 10:00 – 23:30 JST (sesuai lokasi penempatan, istirahat 60 menit). Libur 1–2 hari/minggu (105 hari/tahun).",
+      gajiRinci: "Gaji kotor ¥293.000 – ¥298.500/bulan (gaji pokok ¥225.000 – ¥225.375 + tunjangan lembur tetap 45 jam ¥68.000 – ¥73.125). Estimasi gaji bersih (Tedori) ¥224.635 – ¥242.048/bulan. Tersedia kenaikan gaji dan bonus.",
+      asrama: "Tidak tersedia asrama perusahaan (tempat tinggal mandiri).",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Jasa Makanan yang saat ini sudah berada di Jepang / Kokunai (ID Lowongan: 14637). Tanpa syarat pengalaman kerja sebelumnya."
+    }
+  },
+  {
+    id: "#14332 - Manufaktur Pengecatan Logam (Aichi)",
+    kode: "Kyujin #14332",
+    kategori: "jepang",
+    gambar: "./images/kyujin-14332-manufacturing-aichi.jpg",
+    status: "Open • Khusus di Jepang",
+    prefektur: "Chiryu-shi, Aichi",
+    judul: "Manufaktur Pengecatan Logam (Aichi)",
+    deskripsi: "Pengecatan logam di Chiryu-shi, Aichi (ada 5 pekerja Indonesia). Libur Sabtu & Minggu (121 hari/thn), gaji ¥213.400 (bersih ~¥139.200) + bonus.",
+    gaji: "¥213.400 (Bersih ~¥139.200)",
+    syarat: "SSW Manufaktur Industri + Kokunai",
+    gender: "Pria / Wanita",
+    target: "Sudah di Jepang (Kokunai)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    detail: {
+      poinUnggulan: [
+        "Bidang Manufaktur Produk Industri — pekerjaan pengecatan logam (Kinzoku Tosou) dengan penempatan di Kota Chiryu (Chiryu-shi), Aichi.",
+        "Sudah ada 5 karyawan asal Indonesia yang bekerja dengan lingkungan kerja kondusif dan banyak yang bertahan jangka panjang.",
+        "Seluruh alat dan seragam kerja disediakan perusahaan; libur rutin Sabtu & Minggu (121 hari/tahun).",
+        "Asuransi sosial lengkap (Kousei Nenkin, Kenko Hoken, Koyo Hoken & Rosai Hoken), ada kenaikan gaji dan bonus."
+      ],
+      jamKerja: "07:15 – 16:00 JST (istirahat 45 menit). Libur setiap Sabtu, Minggu, dan kalender perusahaan (121 hari/tahun).",
+      gajiRinci: "Gaji kotor ¥213.400/bulan (upah pokok ¥1.250/jam + tunjangan rajin ¥10.000/bulan). Estimasi gaji bersih (Tedori) ¥139.200/bulan. Tersedia kenaikan gaji dan bonus; tidak ada pesangon.",
+      asrama: "Tersedia asrama perusahaan (tinggal bersama; rincian biaya sewa & utilitas dikonfirmasi saat proses seleksi).",
+      syaratLengkap: "Kandidat bidang Tokutei Ginou (SSW) Manufaktur Produk Industri yang saat ini sudah berada di Jepang / Kokunai (ID Lowongan: 14332). Tanpa syarat lisensi khusus."
+    }
+  },
+  {
     id: "Pengolahan Nori Panggang (Chiba)",
     kode: "Kyujin Custom",
     kategori: "indo",
@@ -82,33 +163,6 @@ const KYUJIN_LIST = [
       gajiRinci: "Upah per jam ¥1.117 (jam kerja normal 1.910 jam/tahun ≈ ¥177.800/bulan + estimasi lembur 30 jam/bulan ≈ ¥41.800 → estimasi kotor ±¥219.600/bulan). Kenaikan gaji & bonus: Tidak ada. Tutup buku tgl 20, gajian akhir bulan berikutnya.",
       asrama: "Tersedia tempat tinggal dengan biaya sewa ¥20.000/bulan. Biaya listrik, air, gas, dan WiFi dibayar sesuai pemakaian aktual.",
       syaratLengkap: "Khusus program Magang (Ginou Jisshu). Syarat Bahasa Jepang Dasar JFT-Basic A2 / JLPT N4. Pria warga negara Indonesia, maksimal usia 25 tahun, minimal lulusan SMA/SMK (tanpa pengalaman OK). Diutamakan menguasai hitungan dasar (penjumlahan, perkalian, pembagian) serta pernah mempelajari trigonometri. Menyiapkan CV berfoto dan hasil ujian seleksi."
-    }
-  },
-  {
-    id: "#13476 - Konstruksi Waterproofing & Pengecatan (Kanagawa)",
-    kode: "Kyujin #13476",
-    kategori: "indo",
-    gambar: "./images/kyujin-13476-waterproof-paint-kanagawa.jpg",
-    status: "Open • Tiket Pesawat Ditanggung",
-    prefektur: "Kanagawa",
-    judul: "Waterproofing & Pengecatan (Bousui & Tosou)",
-    deskripsi: "Pekerjaan waterproofing, pengecatan eksterior/atap & sealing (80%) di Kanagawa. Gaji ¥295.000/bln + tiket pesawat & alat kerja ditanggung.",
-    gaji: "¥295.000 (Bersih ~¥214.000)",
-    syarat: "SSW Konstruksi + JFT/N4",
-    gender: "Pria / Wanita",
-    target: "Indo & Jepang",
-    presetLokasi: "",
-    detail: {
-      poinUnggulan: [
-        "Pekerjaan waterproofing, sealing (80%), dan pengecatan dinding luar/atap untuk apartemen, rumah tinggal, pabrik, dan sekolah di Kanagawa.",
-        "Terbuka untuk kandidat dari Indonesia dengan tiket pesawat keberangkatan ditanggung perusahaan.",
-        "Seluruh alat dan seragam kerja disediakan perusahaan, serta tersedia kenaikan gaji tahunan.",
-        "Terdaftar lengkap asuransi sosial (Kenko Hoken, Kousei Nenkin, Koyo Hoken, Rosai)."
-      ],
-      jamKerja: "08:00 – 17:00 JST (istirahat 90 menit). Libur hari Minggu dan sesuai kalender tahunan (87 hari/tahun).",
-      gajiRinci: "Gaji pokok ¥290.000/bulan + tunjangan rajin ¥5.000/bulan (jika tidak terlambat/absen 1 bulan). Total gaji kotor ¥295.000/bulan (gaji bersih ±¥214.000/bulan).",
-      asrama: "Tersedia tempat tinggal bersama. Biaya air dan listrik sesuai pemakaian aktual.",
-      syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Waterproofing / Pengecatan). Tidak ada syarat lisensi khusus."
     }
   },
   {
@@ -244,33 +298,6 @@ const KYUJIN_LIST = [
       gajiRinci: "Gaji pokok ¥280.000/bulan + tunjangan rajin ¥10.000/bulan (jika tidak terlambat/absen 1 bulan). Total gaji kotor ¥290.000/bulan (gaji bersih ±¥209.500/bulan).",
       asrama: "Tersedia asrama perusahaan (hunian bersama). Biaya air dan listrik sesuai pemakaian aktual.",
       syaratLengkap: "Kandidat dengan sertifikat/pengalaman SSW Konstruksi (Waterproofing / Sealing). Tidak ada syarat lisensi khusus."
-    }
-  },
-  {
-    id: "Pengolahan & Produksi Makanan (Ibaraki)",
-    kode: "Kyujin Custom",
-    kategori: "indo",
-    gambar: "./images/kyujin-food-ibaraki.jpg",
-    status: "Open • Kuota 2 (Pria & Wanita)",
-    prefektur: "Ibaraki",
-    judul: "Pengolahan & Produksi Makanan (Ibaraki)",
-    deskripsi: "Pengolahan & pemotongan sayuran (kubis), pengemasan, dan pengangkutan di Ibaraki. Gaji Pria ¥196.922 / Wanita ¥201.922, libur Sabtu & Minggu (105 hari/thn), asrama tersedia.",
-    gaji: "Pria ¥196.922 • Wanita ¥201.922",
-    syarat: "SSW Pengolahan Makanan + JFT A2/N4",
-    gender: "Pria / Wanita",
-    target: "Indo & Jepang",
-    presetLokasi: "",
-    detail: {
-      poinUnggulan: [
-        "Pekerjaan: Pengolahan makanan, memotong sayuran (contoh: kubis), pengemasan, dan pengangkutan.",
-        "Kuota 2 orang (terbuka untuk Pria & Wanita, usia 22–35 tahun).",
-        "Libur Sabtu & Minggu (total 105 hari/tahun; jika masuk Sabtu dihitung lembur).",
-        "Tersedia kelas Bahasa Jepang online 1×/minggu serta asuransi sosial lengkap."
-      ],
-      jamKerja: "08:30 – 18:00 JST (8 jam kerja efektif/hari, istirahat total 90 menit: 10:00 15 mnt, siang 60 mnt, 15:00 15 mnt). 260 hari kerja/tahun. Libur Sabtu & Minggu (105 hari/tahun).",
-      gajiRinci: "Gaji Pria ¥196.922/bulan • Gaji Wanita ¥201.922/bulan. Bonus umumnya tidak ada (tersedia uang apresiasi/sunshi ¥10.000–¥20.000 tergantung kinerja perusahaan). Asuransi sosial lengkap (Kesehatan, Pensiun, Ketenagakerjaan & Kecelakaan Kerja).",
-      asrama: "Asrama tersedia (biaya sewa Pria ¥15.000/bulan, Wanita ¥10.000/bulan; air, listrik, dan gas ditanggung sendiri sesuai pemakaian).",
-      syaratLengkap: "Warga Negara Indonesia, usia 22–35 tahun, memiliki pengalaman kerja pengolahan makanan dan terbiasa menggunakan pisau, fisik kuat, sehat jasmani & rohani. Minimal JFT-Basic A2 / JLPT N4 serta lulus SSW Pengolahan Makanan (atau lulus magang terkait). Terbuka untuk kandidat di Indonesia maupun di Jepang."
     }
   },
   {
@@ -790,6 +817,32 @@ const KYUJIN_LIST = [
 
 // DAFTAR KYUJIN YANG TELAH DITUTUP (Kuota Terpenuhi) — untuk bukti rekam jejak di kyujin.html
 const CLOSED_KYUJIN_LIST = [
+  {
+    id: "Pengolahan & Produksi Makanan (Ibaraki)",
+    kode: "Kyujin Custom",
+    gambar: "./images/kyujin-food-ibaraki.jpg",
+    status: "Ditutup • Kuota Terpenuhi",
+    prefektur: "Ibaraki",
+    judul: "Pengolahan & Produksi Makanan (Ibaraki)",
+    deskripsi: "Pengolahan & pemotongan sayuran (kubis), pengemasan, dan pengangkutan di Ibaraki.",
+    gaji: "Pria ¥196.922 • Wanita ¥201.922",
+    syarat: "SSW Pengolahan Makanan + JFT A2/N4",
+    target: "Indo & Jepang (2 Orang)",
+    closedDate: "Ditutup: Desember 2026"
+  },
+  {
+    id: "#13476 - Konstruksi Waterproofing & Pengecatan (Kanagawa)",
+    kode: "Kyujin #13476",
+    gambar: "./images/kyujin-13476-waterproof-paint-kanagawa.jpg",
+    status: "Ditutup • Kuota Indonesia Ditutup",
+    prefektur: "Kanagawa",
+    judul: "Waterproofing & Pengecatan (Bousui & Tosou)",
+    deskripsi: "Pekerjaan waterproofing, pengecatan eksterior/atap & sealing (80%) di Kanagawa.",
+    gaji: "¥295.000 (Bersih ~¥214.000)",
+    syarat: "SSW Konstruksi + JFT/N4",
+    target: "Indo & Jepang",
+    closedDate: "Ditutup: Desember 2026"
+  },
   {
     id: "Budidaya Tomat Greenhouse (Aomori)",
     kode: "Kyujin Custom",
