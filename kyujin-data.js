@@ -4,6 +4,33 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "Kaigo Rumah Sakit (Aichi)",
+    kode: "Kyujin Custom",
+    kategori: "jepang",
+    gambar: "./images/kyujin-kaigo-nagoya.jpg",
+    status: "Open • Kuota 2 Orang",
+    prefektur: "Aichi, Jepang",
+    judul: "Kaigo Rumah Sakit (Aichi)",
+    deskripsi: "Perawatan di rumah sakit (Kaigo Byouin) di Prefektur Aichi. Gaji total ¥238.197/bln (tunjangan medis, hadir penuh & shift malam ¥10.000/kali) + bonus.",
+    gaji: "¥238.197 (Termasuk Tunjangan)",
+    syarat: "SSW Kaigo / Hyoukachousou / Senmonkyuu • N4+",
+    gender: "Pria / Wanita",
+    target: "Sudah di Jepang (Kokunai)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    detail: {
+      poinUnggulan: [
+        "Bidang Perawatan Lansia / Rumah Sakit (特定技能・介護（病院）) di Prefektur Aichi, kuota 2 orang (Pria / Wanita).",
+        "Tugas perawatan di rumah sakit: bantuan makan, buang air, mandi, mobilisasi/pindah tempat, serta pemeliharaan lingkungan kerja (ganti sprei, pembersihan, dll).",
+        "Non-pengalaman dipersilakan mendaftar; tersedia kenaikan gaji dan bonus.",
+        "Asuransi lengkap: Asuransi Kesehatan, Pensiun, Ketenagakerjaan, dan Kecelakaan Kerja."
+      ],
+      jamKerja: "Sistem 3 shift: 07:00 – 15:45, 08:30 – 17:30, dan shift malam 16:00 – 09:45 JST (tunjangan shift malam ¥10.000/kali). Lembur rata-rata ±3 jam/bulan.",
+      gajiRinci: "Total gaji bulanan ¥238.197/bulan (sudah termasuk tunjangan): Gaji pokok ¥168.000/bulan + Tunjangan Khusus Medis ¥17.800/bulan + Tunjangan Kehadiran Penuh ¥12.000/bulan + Tunjangan Shift Malam ¥10.000/kali. Tersedia kenaikan gaji dan bonus.",
+      asrama: "Asrama (±¥20.000/bulan): pekerja Tokutei Ginou umumnya sewa mandiri, namun jika kamar asrama kosong boleh tinggal di asrama. Tersedia pinjaman sepeda & Wi-Fi.",
+      syaratLengkap: "Kandidat pria atau wanita yang sudah berada di Jepang (Kokunai), kemampuan Bahasa Jepang setara JLPT N4 atau lebih, memiliki sertifikat SSW Kaigo / Hyoukachousou / Senmonkyuu bidang Kaigo. Non-pengalaman dipersilakan mendaftar."
+    }
+  },
+  {
     id: "#15097 - Transportasi & Logistik Truk (Tokyo)",
     kode: "Kyujin #15097",
     kategori: "indo",
