@@ -4,6 +4,33 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#E922 - Mekanik Otomotif Dealer Honda (Mie)",
+    kode: "Kyujin #E922",
+    kategori: "jepang",
+    gambar: "./images/kyujin-e922-automotive-mie.jpg",
+    status: "Open • Kuota 1 Pria",
+    prefektur: "Tsu-shi, Mie",
+    judul: "Mekanik Otomotif Dealer Honda (Mie)",
+    deskripsi: "Mekanik otomotif di Dealer Honda, Tsu-shi, Mie (inspeksi, shaken & servis mobil). Gaji kotor ¥197.510/bln (bersih ±¥145.023), asrama ¥20.000/bln (jalan kaki).",
+    gaji: "¥197.510 (Bersih ~¥145.023)",
+    syarat: "SSW Otomotif + N4 • Ex-Magang (Kokunai)",
+    gender: "Pria",
+    target: "Sudah di Jepang (Kokunai)",
+    presetLokasi: "Sudah di Jepang (Tenshoku)",
+    detail: {
+      poinUnggulan: [
+        "Bidang Perawatan Mobil / Mekanik Otomotif (自動車整備) di Dealer Honda, Tsu-shi, Prefektur Mie (kuota 1 pria).",
+        "Tugas utama: inspeksi kendaraan, shaken (uji kelayakan), dan servis mobil. Karyawan kontrak 1 tahun (maksimal 5 tahun), tanpa masa percobaan, tanpa shift malam.",
+        "Sudah ada rekan kerja asal Vietnam & Filipina; asrama dekat tempat kerja (akses jalan kaki).",
+        "Terdaftar 4 asuransi lengkap (Kesehatan, Pensiun Kousei Nenkin, Ketenagakerjaan & Kecelakaan Kerja)."
+      ],
+      jamKerja: "08:30 – 17:45 JST (kerja efektif 8 jam, istirahat 75 menit), tanpa shift malam. Rata-rata lembur ±12 jam/bulan. Total 260 hari kerja/tahun; libur 105 hari/tahun (libur tetap setiap hari Rabu + sistem shift).",
+      gajiRinci: "Gaji kotor ¥197.510/bulan (belum termasuk lembur). Rincian potongan ±¥52.487/bulan (Asrama ¥20.000, Kousei Nenkin ±¥18.530, Asuransi Kesehatan ±¥9.770, Pajak Penghasilan/Shotokuzei ±¥3.200, Asuransi Ketenagakerjaan ±¥987) → estimasi gaji bersih (Tedori) ±¥145.023/bulan (belum termasuk lembur). Kenaikan gaji & bonus: Tidak ada.",
+      asrama: "Tersedia asrama perusahaan dengan biaya sewa ¥20.000/bulan (1 orang 1 kamar pribadi dalam unit berbagi berdua dengan rekan asal Vietnam). Biaya listrik, air & gas ditanggung sesuai pemakaian. Akses dari asrama ke tempat kerja jalan kaki.",
+      syaratLengkap: "Laki-laki berusia di bawah 30 tahun yang sudah berada di Jepang (Kokunai), lulus ujian SSW Otomotif (技能評価試験), Bahasa Jepang minimal JLPT N4, Ex-Magang / akan selesai masa magang. Pendidikan tidak dibatasi."
+    }
+  },
+  {
     id: "Kaigo Rumah Sakit (Aichi)",
     kode: "Kyujin Custom",
     kategori: "jepang",
