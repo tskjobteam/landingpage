@@ -4,6 +4,33 @@ const ADMIN_WHATSAPP = "6281916252230";
 // DAFTAR KYUJIN AKTIF — satu sumber data untuk index.html dan kyujin.html
 const KYUJIN_LIST = [
   {
+    id: "#J00002249 - Building Cleaning Rumah Sakit (Gunma)",
+    kode: "Kyujin #J00002249",
+    kategori: "indo",
+    gambar: "./images/kyujin-j00002249-cleaning-gunma.jpg",
+    status: "Open • Kuota 1 Wanita",
+    prefektur: "Gunma",
+    judul: "Building Cleaning Rumah Sakit (Gunma)",
+    deskripsi: "Pembersihan area dalam rumah sakit & sanitasi di Gunma (tiket pesawat ditanggung). Gaji kotor ¥190–210 rb/bln (bersih ±¥130.980), bonus 1×/thn & kenaikan gaji.",
+    gaji: "¥190.000 – ¥210.000 (Bersih ~¥130.980)",
+    syarat: "Ex-Magang Building Cleaning • JLPT N4",
+    gender: "Wanita",
+    target: "Indo & Jepang",
+    presetLokasi: "",
+    detail: {
+      poinUnggulan: [
+        "Bidang Building Cleaning (特定技能1号・ビルクリーニング) — pembersihan area dalam Rumah Sakit (病院内掃除) dan pekerjaan pencucian/sanitasi di lingkungan rumah sakit di Prefektur Gunma.",
+        "Kuota 1 orang wanita; tiket pesawat ditanggung perusahaan.",
+        "Tersedia kenaikan gaji (nominal belum ditentukan), bonus 1×/tahun (Desember, 0,5× gaji pokok), serta asuransi lengkap.",
+        "Terbuka untuk kandidat di Indonesia maupun di Jepang (biaya pengurusan dokumen izin tinggal/visa ditanggung sendiri oleh kandidat)."
+      ],
+      jamKerja: "2 shift: Shift 1 (07:00 – 15:00 JST) dan Shift 2 (18:00 – 20:30 JST). Lembur rata-rata ±12 jam/bulan (±¥16.800). Hari libur 104 hari/tahun (sesuai kalender perusahaan).",
+      gajiRinci: "Gaji kotor ¥190.000 – ¥210.000/bulan. Estimasi gaji bersih (Tedori) ±¥130.980/bulan (pokok bersih ¥114.180 + lembur ¥16.800). Bonus 1×/tahun (Desember, 0,5× gaji pokok) dan tersedia kenaikan gaji.",
+      asrama: "Asrama tersedia. Catatan: baik kandidat di Jepang maupun di Indonesia, biaya pengurusan dokumen izin tinggal/visa (在留手続) ditanggung sendiri oleh kandidat.",
+      syaratLengkap: "Wanita usia 20–40 tahun, Ex-Magang Building Cleaning (技能実習終了の女性), kemampuan Bahasa Jepang minimal JLPT N4, kewarganegaraan Indonesia / tidak dibatasi, visa Tokutei Ginou 1 (特定技能1号)."
+    }
+  },
+  {
     id: "#E922 - Mekanik Otomotif Dealer Honda (Mie)",
     kode: "Kyujin #E922",
     kategori: "indo",
